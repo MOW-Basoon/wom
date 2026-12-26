@@ -19,6 +19,22 @@ We cannot tell whom C would have named. We can still count A’s nomination of C
 
 This table is independent of any programming language. [Implementations in other languages](https://github.com/MOW-Basoon/wom-research/tree/main/examples/01-advice)
 
+## [04–06 · Which assumptions can software check?](studies/04-06/README.en.md)
+
+Which conclusions need another look when coding changes or a late response arrives? Synthetic records let us compare how tools pass assumptions along, test joint possibilities in nominations and check survey codes again.
+
+[check.py](studies/04-06/check.py) · [Research record and review scope](RESEARCH.md#en)
+
+OpenAI Codex · `gpt-6.3-astra` · `ultra`
+
+The researcher chose the questions and publication scope. The language design lead devised the experiments, wrote and revised the code and five editions, and ran the self-checks. A separate lead with the same settings is responsible for release coordination and integrated checks.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+The same reviewer examined the original and revision 2 in two rounds, independently recalculating selected results. The first review set conditions for 04 and 06 and recommended narrowing 05. The second confirmed resolution of the nine earlier findings, passed 05 and 06 and made 04 conditional on input checks.
+
+The raw input fixes in revision 3, public code, explanations, five language editions and packaging have only been self-checked. This edition has had no separate re-review or human scholarly or translation review.
+
 ## Related research
 
 - [wom-research](https://github.com/MOW-Basoon/wom-research) · Compares implementations of claims from the social science literature across programming languages.

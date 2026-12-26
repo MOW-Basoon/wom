@@ -19,6 +19,22 @@ Não sabemos quem C teria indicado. Ainda assim, podemos contabilizar a indicaç
 
 A tabela ilustra o problema sem recorrer à sintaxe de uma linguagem específica. [Implementações em outras linguagens](https://github.com/MOW-Basoon/wom-research/tree/main/examples/01-advice)
 
+## [04–06 · Quais pressupostos um programa consegue verificar?](studies/04-06/README.pt-BR.md)
+
+Quais conclusões precisam ser revistas quando a codificação muda ou chega uma resposta tardia? Com dados sintéticos, comparamos a transferência de pressupostos, a possibilidade de condições sobre indicações ocorrerem juntas e a nova verificação dos códigos.
+
+[check.py](studies/04-06/check.py) · [Registro da pesquisa e alcance da revisão](RESEARCH.md#pt-br)
+
+OpenAI Codex · `gpt-6.3-astra` · `ultra`
+
+A pessoa responsável pela pesquisa definiu as perguntas e o escopo da publicação. O responsável pelo projeto da linguagem elaborou os experimentos, o código, as correções e as cinco versões e fez as verificações internas. Outro responsável com a mesma configuração cuida da coordenação da publicação e das verificações de integração.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+O mesmo revisor examinou o original e a revisão 2 em duas rodadas e recalculou resultados selecionados separadamente. Na primeira, impôs condições a 04 e 06 e recomendou limitar as conclusões de 05. Na segunda, confirmou a resolução das nove observações anteriores, aprovou 05 e 06 e condicionou 04 a melhorias na validação das entradas.
+
+A correção da leitura do texto original na revisão 3, o código público, as explicações, as cinco versões linguísticas e a preparação dos arquivos passaram apenas por verificações internas. Esta edição não teve outra revisão independente nem revisão acadêmica ou linguística por pessoas.
+
 ## Pesquisas relacionadas
 
 - [wom-research](https://github.com/MOW-Basoon/wom-research) · Compara implementações de afirmações da literatura em ciências sociais em diferentes linguagens de programação.

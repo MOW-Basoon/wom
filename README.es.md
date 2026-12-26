@@ -19,6 +19,22 @@ Se desconoce a quién habría nombrado C. La nominación de C por parte de A sí
 
 La tabla ilustra el problema sin recurrir a la sintaxis de un lenguaje concreto. [Implementaciones en otros lenguajes](https://github.com/MOW-Basoon/wom-research/tree/main/examples/01-advice)
 
+## [04–06 · ¿Qué supuestos puede comprobar un programa?](studies/04-06/README.es.md)
+
+¿Qué conclusiones hay que revisar si cambia la codificación o llega una respuesta tardía? Usamos datos sintéticos para estudiar la transmisión de supuestos, la posibilidad de que varias condiciones de nominación se cumplan a la vez y la verificación de códigos.
+
+[check.py](studies/04-06/check.py) · [Registro de investigación y alcance de la revisión](RESEARCH.md#es)
+
+OpenAI Codex · `gpt-6.3-astra` · `ultra`
+
+La persona responsable de la investigación eligió las preguntas y el alcance de la publicación. El responsable del diseño del lenguaje preparó los experimentos, el código, las correcciones, las cinco versiones y las comprobaciones internas. Otro responsable con la misma configuración se encarga de coordinar la publicación y las pruebas de integración.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+El mismo revisor examinó el original y la revisión 2 en dos rondas y recalculó por separado resultados seleccionados. En la primera puso condiciones a 04 y 06 y recomendó acotar 05. En la segunda confirmó la resolución de las nueve observaciones previas, dio por válidos 05 y 06 y condicionó 04 a mejoras de la validación de entradas.
+
+La corrección de la lectura del texto original en la revisión 3, el código público, las explicaciones, las cinco versiones lingüísticas y la preparación de los archivos solo pasaron comprobaciones internas. Esta edición no ha recibido otra revisión independiente ni revisión académica o lingüística humana.
+
 ## Investigaciones relacionadas
 
 - [wom-research](https://github.com/MOW-Basoon/wom-research) · Compara las implementaciones de afirmaciones de la literatura de ciencias sociales en distintos lenguajes de programación.

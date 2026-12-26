@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite the revision you consulted and give the commit identifier."
+title: "wom: Programming language design for social science"
+type: software
+authors:
+  - name: "wom contributors"
+repository-code: "https://github.com/MOW-Basoon/wom"
+license: Apache-2.0
+keywords:
+  - social science
+  - language design
+  - research methods
+  - missing data

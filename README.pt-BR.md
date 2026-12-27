@@ -63,6 +63,10 @@ O mesmo revisor examinou o original e a revisão 2 em duas rodadas e recalculou 
 
 A correção da leitura do texto original na revisão 3, o código público, as explicações, as cinco versões linguísticas e a preparação dos arquivos passaram apenas por verificações internas. Esta edição não teve outra revisão independente nem revisão acadêmica ou linguística por pessoas.
 
+## [31 · O que se recupera ao reincluir uma versão?](studies/31-restoration/README.pt-BR.md)
+
+Apagar o número de uma versão do registro inicial durante uma exclusão temporária pode impedir que se determine se ela atendia aos critérios originais. Neste exemplo, manter o registro inicial separado da exclusão vigente permite saber se resta alguma versão elegível.
+
 ## Pesquisas relacionadas
 
 - [wom-research](https://github.com/MOW-Basoon/wom-research) · Compara implementações de afirmações da literatura em ciências sociais em diferentes linguagens de programação.

@@ -63,6 +63,10 @@ The same reviewer examined the original and revision 2 in two rounds, independen
 
 The raw input fixes in revision 3, public code, explanations, five language editions and packaging have only been self-checked. This edition has had no separate re-review or human scholarly or translation review.
 
+## [31 · What does reinstating a version restore?](studies/31-restoration/README.en.md)
+
+Deleting a version number from the initial record during a temporary exclusion can make its original eligibility impossible to recover. Keeping the initial record and the active exclusion separate lets us decide whether any eligible version remains in this example.
+
 ## Related research
 
 - [wom-research](https://github.com/MOW-Basoon/wom-research) · Compares implementations of claims from the social science literature across programming languages.

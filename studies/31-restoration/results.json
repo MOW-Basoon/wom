@@ -1,0 +1,133 @@
+{
+  "cases": [
+    {
+      "D": [
+        [
+          1
+        ],
+        [],
+        [
+          2
+        ]
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "first": [],
+      "input": [
+        "000",
+        "000"
+      ],
+      "observed": [
+        0,
+        0,
+        0
+      ],
+      "overwritten": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "D": [
+        [
+          1
+        ],
+        [],
+        [
+          2
+        ]
+      ],
+      "expected": [
+        0,
+        1,
+        1
+      ],
+      "first": [
+        1
+      ],
+      "input": [
+        "111",
+        "000"
+      ],
+      "observed": [
+        0,
+        1,
+        1
+      ],
+      "overwritten": [
+        [],
+        [],
+        []
+      ]
+    }
+  ],
+  "catalogs": 4680,
+  "columns": [
+    "stage",
+    "preserved",
+    "groups",
+    "ambiguous_groups",
+    "histories",
+    "ambiguous_histories"
+  ],
+  "distinct_final_catalog_and_j": 18048,
+  "rows": [
+    [
+      1,
+      0,
+      45,
+      0,
+      18056,
+      0
+    ],
+    [
+      1,
+      1,
+      75,
+      0,
+      18056,
+      0
+    ],
+    [
+      2,
+      0,
+      45,
+      10,
+      18056,
+      12272
+    ],
+    [
+      2,
+      1,
+      75,
+      0,
+      18056,
+      0
+    ],
+    [
+      3,
+      0,
+      62,
+      20,
+      52352,
+      40508
+    ],
+    [
+      3,
+      1,
+      182,
+      0,
+      52352,
+      0
+    ]
+  ],
+  "stages": [
+    "exclude i",
+    "restore i",
+    "exclude j different from i"
+  ]
+}

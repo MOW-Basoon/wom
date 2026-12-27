@@ -66,6 +66,18 @@ Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
 
 [← README](README.md)
 
+### [31 · 제외했던 판본을 다시 포함하면 무엇이 복원될까?](studies/31-restoration/README.md) · 2026-12-27
+
+개정 2에서 최초 기록과 현재 제외를 구분했다. Python과 SQLite가 세 단계의 여섯 행을 대조한다. 복원까지 지원하는 최소 저장량은 주장하지 않는다. 공개 예제는 복원 비교만 독립 실행할 수 있게 구성했다.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+설계 담당이 모의 자료, 구현, 번역과 자체 검산을 맡았다. 같은 설정의 별도 검토자가 연구 개정판을 대조했다. 공개용 파일 결합과 번역 전문은 별도 검토 범위로 구분했다. 사람 감수와 사용자 평가는 없었다.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+검토자가 이전 설명에서 복원 전제를 지적하고 개정판의 여섯 행을 다시 계산했다. 이번 공개용 코드 결합과 번역 전문은 그 뒤에 작성했다. 이 검토는 공개 승인과 별개다.
+
 <a name="en"></a>
 
 ## English · Research record
@@ -129,6 +141,18 @@ For the previous draft this reviewer recalculated the first table and compared t
 The data and code are original examples. Cite example 04 and the commit used. [wom contributors (2026)](CITATION.cff)
 
 [← README](README.en.md)
+
+### [31 · What does reinstating a version restore?](studies/31-restoration/README.en.md) · 2026-12-27
+
+Revision 2 separates the original record from the active exclusion. Python and SQLite cross-check six rows across three stages. No minimum storage claim covers reinstatement. The public example runs the reinstatement comparison on its own.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+The designer produced the synthetic inputs, implementation, translations and self-checks. A separate reviewer with the same settings checked the research revision. The packaged files and full translations form a separate review scope. No human review or user evaluation was conducted.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+The reviewer identified the reinstatement assumption in an earlier account and recomputed all six rows of the revision. Packaging and full translations followed that review. It did not confer publication approval.
 
 <a name="ja"></a>
 
@@ -194,6 +218,18 @@ Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
 
 [← README](README.ja.md)
 
+### [31 · 除外した版を戻すと何が復元できるか](studies/31-restoration/README.ja.md) · 2026-12-27
+
+改訂 2 では最初の記録と現在の除外を区別した。Python と SQLite で三段階の六行を照合する。復元を含む最小記憶量は主張しない。公開例では復元の比較だけを単独で実行できる。
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+設計担当が模擬入力、実装、翻訳、自己検証を担当した。同じ設定の別の担当が研究の改訂版を検証した。公開用ファイルの統合と全文翻訳は別の検証範囲とした。人による監修と利用者評価は未実施である。
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+検証担当が以前の説明における復元の前提を指摘し、改訂版の六行を再計算した。公開用の統合と全文翻訳はその後に行った。この検証は公開承認を意味しない。
+
 <a name="es"></a>
 
 ## Español · Registro de investigación
@@ -258,6 +294,18 @@ Los datos y el código son originales. Para citar, indica el ejemplo 04 y el com
 
 [← README](README.es.md)
 
+### [31 · ¿Qué se recupera al reincorporar una versión?](studies/31-restoration/README.es.md) · 2026-12-27
+
+La revisión 2 separa el registro inicial de la exclusión vigente. Python y SQLite cotejan seis filas de tres etapas. No se afirma un mínimo de almacenamiento con reincorporación. El ejemplo público permite ejecutar por separado la comparación de reincorporaciones.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+El responsable del diseño preparó los datos sintéticos, la implementación, las traducciones y las comprobaciones propias. Otro revisor con la misma configuración verificó la revisión del estudio. La integración para publicación y las traducciones completas tienen un alcance de revisión separado. No hubo revisión humana ni evaluación con usuarios.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+El revisor señaló el supuesto sobre la reincorporación en una versión anterior y recalculó las seis filas de la revisión. La integración y las traducciones completas son posteriores. La revisión no constituye una autorización para publicar.
+
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
@@ -321,3 +369,15 @@ No rascunho anterior, esse revisor recalculou a primeira tabela e comparou as de
 Os dados e o código são originais. Ao citar, indique o exemplo 04 e o commit. [wom contributors (2026)](CITATION.cff)
 
 [← README](README.pt-BR.md)
+
+### [31 · O que se recupera ao reincluir uma versão?](studies/31-restoration/README.pt-BR.md) · 2026-12-27
+
+A revisão 2 separa o registro inicial da exclusão vigente. Python e SQLite conferem seis linhas de três etapas. Não se afirma um mínimo de armazenamento com reinclusão. O exemplo público permite executar a comparação de reinclusão de forma independente.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+O responsável pelo projeto preparou os dados sintéticos, a implementação, as traduções e as verificações próprias. Outro revisor com a mesma configuração verificou a revisão do estudo. A integração dos arquivos para publicação e as traduções completas têm escopo de revisão separado. Não houve revisão humana nem avaliação com usuários.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+O revisor apontou a premissa da reinclusão em uma versão anterior e recalculou as seis linhas da revisão. A integração e as traduções completas vieram depois dessa análise, que não constitui autorização para publicar.

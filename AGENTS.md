@@ -26,3 +26,7 @@ Use [claims.tsv](examples/claims.tsv) from the repository root. Version 1 is UTF
 ## Reproducing example 04
 
 [Panel claims](examples/04-panel/claims.tsv) uses the same ten fields as the earlier index. Here module is the script containing the calculation. Its bytes are identified by sha256. Run execute from the repository root with Python 3.12 and SQLite available through the standard library. The basic command ends with `04 core OK`, the full one with `04 full OK`. See the [supplement](examples/04-panel/REPORT.md#en) for the distinction between field counts and reports. The simulated data and programs are local to this example.
+
+## Study 31
+
+Read [the study](studies/31-restoration/README.en.md) and [claims.json](studies/31-restoration/claims.json). Schema 1 uses one claim per stage. The two zero-based array paths select overwrite and preserve rows in that order. Check SHA-256 values for the three named files. From the repository root run `python -X utf8 -B studies/31-restoration/check.py` with Python 3.12 and compare the entire JSON with [results.json](studies/31-restoration/results.json). Keep the initial record and the active exclusion separate. A restoration never certifies eligibility. No additional packages or network access are needed.

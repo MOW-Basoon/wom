@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "study": "31-restoration",
+  "revision": 2,
+  "source": "synthetic",
+  "entry": "check.py",
+  "checksums": {
+    "check.py": "d3da9d6bd9fe7a5aab2c34d9f5a9af1cf792db9d960ee96b6be26344cbc11f05",
+    "restore.sql": "7c9a17c854fd6cf12bb94a8cc376ddb7a32584c856616c2199a4f4c8c7e57504",
+    "results.json": "b74f2d2e0027f7c6a43b0cede8bc4732ca044c1aa0f608a0b0db3ec781464b4f"
+  },
+  "columns": [
+    "stage",
+    "preserved",
+    "groups",
+    "ambiguous_groups",
+    "histories",
+    "ambiguous_histories"
+  ],
+  "claims": [
+    {
+      "id": "31.1",
+      "stage": 1,
+      "expected_paths": [
+        "/rows/0",
+        "/rows/1"
+      ]
+    },
+    {
+      "id": "31.2",
+      "stage": 2,
+      "expected_paths": [
+        "/rows/2",
+        "/rows/3"
+      ]
+    },
+    {
+      "id": "31.3",
+      "stage": 3,
+      "expected_paths": [
+        "/rows/4",
+        "/rows/5"
+      ]
+    }
+  ]
+}

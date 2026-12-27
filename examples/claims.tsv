@@ -1,0 +1,8 @@
+version	claim_id	module	input	assumptions	expected	limitation	source	execute	sha256
+1	02.1	ballots	CSV blank	response flag retained	{2,3} vs {2}	assumes C may name B	examples/02-evidence/check.py	python -B examples/02-evidence/check.py	6f05fc7093aa11b20f2212b08d554cb844acfb0bcf81e175d66fd266b06a7b5c
+1	02.2	joint	A B C D	two votes, no self, at most one each	54 total, 3 leader, 1 mutual, 0 both	counts are not probabilities	examples/02-evidence/check.py	python -B examples/02-evidence/check.py	6f05fc7093aa11b20f2212b08d554cb844acfb0bcf81e175d66fd266b06a7b5c
+1	02.3	coding	five respondents	first yes count 1, two binary form codes	+20 or +40 percentage points	only form B needed for exact change	examples/02-evidence/check.py	python -B examples/02-evidence/check.py	6f05fc7093aa11b20f2212b08d554cb844acfb0bcf81e175d66fd266b06a7b5c
+1	03.1	two	B - ? B	temporary vs persistent non-nomination	yes open no conflict	policy scope supplied	examples/03-corrections/check.py	python -B examples/03-corrections/check.py	4211d2c545176cb85a09e2fab51d0e93dc5672dc0abf6b908367b2548e3a8317
+1	03.2	outcomes	C in - A B D	A and D name B, B names nobody	2 2 3 2	count differs from sole leadership	examples/03-corrections/check.py	python -B examples/03-corrections/check.py	4211d2c545176cb85a09e2fab51d0e93dc5672dc0abf6b908367b2548e3a8317
+1	03.3	main	BAAB	order A B C D	A=2 B=2	tie	examples/03-corrections/check.py	python -B examples/03-corrections/check.py	4211d2c545176cb85a09e2fab51d0e93dc5672dc0abf6b908367b2548e3a8317
+1	03.4	total_rule	totals 0 1 2	no self, at most one each	no no open	total alone	examples/03-corrections/check.py	python -B examples/03-corrections/check.py	4211d2c545176cb85a09e2fab51d0e93dc5672dc0abf6b908367b2548e3a8317

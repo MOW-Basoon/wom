@@ -19,6 +19,20 @@ Não sabemos quem C teria indicado. Ainda assim, podemos contabilizar a indicaç
 
 A tabela ilustra o problema sem recorrer à sintaxe de uma linguagem específica. [Implementações em outras linguagens](https://github.com/MOW-Basoon/wom-research/tree/main/examples/01-advice)
 
+## Evidências e correções
+
+O que muda ao registrar a falta de resposta separadamente? Qual pressuposto deixa de valer quando chega uma resposta tardia? Dois exemplos em Python examinam os resultados possíveis e as contradições.
+
+[02 · Como preservar as respostas e as evidências](examples/02-evidence/README.pt-BR.md) · [03 · As evidências continuam válidas após uma correção?](examples/03-corrections/README.pt-BR.md) · [Índice de afirmações](examples/claims.tsv) · [Registro de pesquisa](RESEARCH.md#pt-br)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+O pesquisador definiu as perguntas e o escopo. O responsável pelo projeto criou os dados simulados, o código e as cinco versões e executou os testes. Outro revisor com a mesma configuração é responsável por verificar os exemplos e os links desta versão.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+Outro revisor recalculou os principais resultados dos rascunhos anteriores de 02 e 03 e comparou as cinco versões de 03. A integração e os ajustes de redação vieram após essa revisão. Não houve revisão acadêmica nem linguística por pessoas, nem avaliação com usuários.
+
 ## [04–06 · Quais pressupostos um programa consegue verificar?](studies/04-06/README.pt-BR.md)
 
 Quais conclusões precisam ser revistas quando a codificação muda ou chega uma resposta tardia? Com dados sintéticos, comparamos a transferência de pressupostos, a possibilidade de condições sobre indicações ocorrerem juntas e a nova verificação dos códigos.

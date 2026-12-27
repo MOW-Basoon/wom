@@ -19,6 +19,20 @@ Se desconoce a quién habría nombrado C. La nominación de C por parte de A sí
 
 La tabla ilustra el problema sin recurrir a la sintaxis de un lenguaje concreto. [Implementaciones en otros lenguajes](https://github.com/MOW-Basoon/wom-research/tree/main/examples/01-advice)
 
+## Evidencia y correcciones
+
+¿Qué cambia al registrar la falta de respuesta por separado? ¿Qué supuesto deja de aplicarse cuando llega una respuesta tardía? Dos ejemplos en Python examinan los resultados posibles y las contradicciones.
+
+[02 · Cómo conservar las respuestas y la evidencia](examples/02-evidence/README.es.md) · [03 · ¿Sigue siendo válida la evidencia tras una corrección?](examples/03-corrections/README.es.md) · [Índice de afirmaciones](examples/claims.tsv) · [Registro de investigación](RESEARCH.md#es)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+El investigador definió las preguntas y el alcance. El responsable del diseño preparó los datos simulados, el código y las cinco versiones y ejecutó las pruebas. Otro revisor con la misma configuración se encarga de comprobar los ejemplos y los enlaces de esta versión.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+Otro revisor recalculó los resultados principales de los borradores anteriores de 02 y 03 y cotejó las cinco versiones de 03. La integración y los cambios de redacción son posteriores a esa revisión. No hubo revisión académica ni lingüística por personas, ni estudios con usuarios.
+
 ## [04–06 · ¿Qué supuestos puede comprobar un programa?](studies/04-06/README.es.md)
 
 ¿Qué conclusiones hay que revisar si cambia la codificación o llega una respuesta tardía? Usamos datos sintéticos para estudiar la transmisión de supuestos, la posibilidad de que varias condiciones de nominación se cumplan a la vez y la verificación de códigos.

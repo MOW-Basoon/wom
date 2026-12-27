@@ -19,6 +19,20 @@ We cannot tell whom C would have named. We can still count A’s nomination of C
 
 This table is independent of any programming language. [Implementations in other languages](https://github.com/MOW-Basoon/wom-research/tree/main/examples/01-advice)
 
+## Evidence and corrections
+
+What changes if we record nonresponse separately? Which assumption expires when a late reply arrives? Two Python examples check possible outcomes and conflicting conditions.
+
+[02 · Passing on responses and evidence](examples/02-evidence/README.en.md) · [03 · Does the evidence still hold after a correction?](examples/03-corrections/README.en.md) · [Claim index](examples/claims.tsv) · [Research record](RESEARCH.md#en)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+The researcher chose the questions and scope. The design lead created the synthetic data, code and five editions and ran the checks. A separate reviewer with the same settings is responsible for checking the examples and documentation links in this revision.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+A separate reviewer recalculated key results for the earlier drafts of 02 and 03 and compared the five editions of 03. Integration and wording changes followed that review. No human scholarly review, translation review or user study was conducted.
+
 ## [04–06 · Which assumptions can software check?](studies/04-06/README.en.md)
 
 Which conclusions need another look when coding changes or a late response arrives? Synthetic records let us compare how tools pass assumptions along, test joint possibilities in nominations and check survey codes again.

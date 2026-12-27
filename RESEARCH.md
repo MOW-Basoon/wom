@@ -32,6 +32,22 @@ Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
 
 개정 3의 원문 검사 수정, 공개 코드와 설명, 다섯 언어판과 파일 구성은 자체 검사만 했다. 이 판본의 별도 재검토와 사람의 학술·번역 감수는 없었다.
 
+### 정정과 응답의 근거 · 02–03 · 2026-12-27
+
+무응답을 따로 기록하면 무엇이 달라질까? 어떤 가정이 늦은 응답과 함께 효력을 잃을까? 두 예제는 Python으로 가능한 경우와 서로 모순되는 조건을 확인한다.
+
+[02 · 응답과 근거를 넘길 때](examples/02-evidence/README.md) · [03 · 정정 뒤에도 근거가 남는가](examples/03-corrections/README.md) · [주장 색인](examples/claims.tsv)
+
+자료와 코드는 이 예제를 위해 만들었다. 인용할 때 예제 번호와 사용한 커밋을 밝힌다. [wom contributors (2026)](CITATION.cff)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+연구자가 질문과 공개 범위를 정했다. 설계 담당이 가상 자료와 코드, 다섯 언어 설명을 작성하고 실행해 대조했다. 같은 설정의 다른 검토자가 이 판본의 예제와 문서 연결을 별도로 검사하는 역할을 맡았다.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+별도 검토자는 이전 초안의 02·03 주요 수치를 다시 계산하고 03의 다섯 언어 설명을 대조했다. 이번 문서 결합과 변경된 문구는 그 검토 이후에 작성했다. 사람의 학술·번역 감수와 사용자 평가는 없었다.
+
 [← README](README.md)
 
 <a name="en"></a>
@@ -63,6 +79,22 @@ Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
 The same reviewer examined the original and revision 2 in two rounds, independently recalculating selected results. The first review set conditions for 04 and 06 and recommended narrowing 05. The second confirmed resolution of the nine earlier findings, passed 05 and 06 and made 04 conditional on input checks.
 
 The raw input fixes in revision 3, public code, explanations, five language editions and packaging have only been self-checked. This edition has had no separate re-review or human scholarly or translation review.
+
+### Evidence and corrections · 02–03 · 2026-12-27
+
+What changes if we record nonresponse separately? Which assumption expires when a late reply arrives? Two Python examples check possible outcomes and conflicting conditions.
+
+[02 · Passing on responses and evidence](examples/02-evidence/README.en.md) · [03 · Does the evidence still hold after a correction?](examples/03-corrections/README.en.md) · [Claim index](examples/claims.tsv)
+
+The data and code were created for these examples. Cite the example number and the commit used. [wom contributors (2026)](CITATION.cff)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+The researcher chose the questions and scope. The design lead created the synthetic data, code and five editions and ran the checks. A separate reviewer with the same settings is responsible for checking the examples and documentation links in this revision.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+A separate reviewer recalculated key results for the earlier drafts of 02 and 03 and compared the five editions of 03. Integration and wording changes followed that review. No human scholarly review, translation review or user study was conducted.
 
 [← README](README.en.md)
 
@@ -96,6 +128,22 @@ Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
 
 改訂第3版の入力原文の検査修正、公開コードと解説、5言語版とファイル構成は自己点検のみ。本版の別途の再検証および人による学術的検証・翻訳監修は受けていない。
 
+### 回答の根拠と訂正 · 02–03 · 2026-12-27
+
+無回答を区別して記録すると何が変わるか。遅れて回答が届くと、どの仮定が適用されなくなるか。二つの例で可能な結果と条件の矛盾を Python で調べる。
+
+[02 · 回答と判断の根拠を引き継ぐとき](examples/02-evidence/README.ja.md) · [03 · 訂正後も判断の根拠は残るか](examples/03-corrections/README.ja.md) · [主張の索引](examples/claims.tsv)
+
+データとコードはこの例のために作成した。引用時には例の番号と使用したコミットを記す。 [wom contributors (2026)](CITATION.cff)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+研究者が問いと公開範囲を定めた。設計担当が仮想データ、コード、五言語の解説を作成し、実行して照合した。同じ設定の別の検証担当が、この版の例と文書のつながりを検査する役割を担う。
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+別の検証担当が旧稿の 02・03 の主要な数値を再計算し、03 の五言語の解説を照合した。今回の文書の統合と表現の変更はその後に行った。人による学術的査読・翻訳の校閲と利用者評価は行っていない。
+
 [← README](README.ja.md)
 
 <a name="es"></a>
@@ -128,6 +176,22 @@ El mismo revisor examinó el original y la revisión 2 en dos rondas y recalcul�
 
 La corrección de la lectura del texto original en la revisión 3, el código público, las explicaciones, las cinco versiones lingüísticas y la preparación de los archivos solo pasaron comprobaciones internas. Esta edición no ha recibido otra revisión independiente ni revisión académica o lingüística humana.
 
+### Evidencia y correcciones · 02–03 · 2026-12-27
+
+¿Qué cambia al registrar la falta de respuesta por separado? ¿Qué supuesto deja de aplicarse cuando llega una respuesta tardía? Dos ejemplos en Python examinan los resultados posibles y las contradicciones.
+
+[02 · Cómo conservar las respuestas y la evidencia](examples/02-evidence/README.es.md) · [03 · ¿Sigue siendo válida la evidencia tras una corrección?](examples/03-corrections/README.es.md) · [Índice de afirmaciones](examples/claims.tsv)
+
+Los datos y el código se crearon para estos ejemplos. Al citarlos, indica el número del ejemplo y el commit utilizado. [wom contributors (2026)](CITATION.cff)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+El investigador definió las preguntas y el alcance. El responsable del diseño preparó los datos simulados, el código y las cinco versiones y ejecutó las pruebas. Otro revisor con la misma configuración se encarga de comprobar los ejemplos y los enlaces de esta versión.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+Otro revisor recalculó los resultados principales de los borradores anteriores de 02 y 03 y cotejó las cinco versiones de 03. La integración y los cambios de redacción son posteriores a esa revisión. No hubo revisión académica ni lingüística por personas, ni estudios con usuarios.
+
 [← README](README.es.md)
 
 <a name="pt-br"></a>
@@ -159,5 +223,21 @@ Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
 O mesmo revisor examinou o original e a revisão 2 em duas rodadas e recalculou resultados selecionados separadamente. Na primeira, impôs condições a 04 e 06 e recomendou limitar as conclusões de 05. Na segunda, confirmou a resolução das nove observações anteriores, aprovou 05 e 06 e condicionou 04 a melhorias na validação das entradas.
 
 A correção da leitura do texto original na revisão 3, o código público, as explicações, as cinco versões linguísticas e a preparação dos arquivos passaram apenas por verificações internas. Esta edição não teve outra revisão independente nem revisão acadêmica ou linguística por pessoas.
+
+### Evidências e correções · 02–03 · 2026-12-27
+
+O que muda ao registrar a falta de resposta separadamente? Qual pressuposto deixa de valer quando chega uma resposta tardia? Dois exemplos em Python examinam os resultados possíveis e as contradições.
+
+[02 · Como preservar as respostas e as evidências](examples/02-evidence/README.pt-BR.md) · [03 · As evidências continuam válidas após uma correção?](examples/03-corrections/README.pt-BR.md) · [Índice de afirmações](examples/claims.tsv)
+
+Os dados e o código foram criados para estes exemplos. Ao citar, indique o número do exemplo e o commit utilizado. [wom contributors (2026)](CITATION.cff)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+O pesquisador definiu as perguntas e o escopo. O responsável pelo projeto criou os dados simulados, o código e as cinco versões e executou os testes. Outro revisor com a mesma configuração é responsável por verificar os exemplos e os links desta versão.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+Outro revisor recalculou os principais resultados dos rascunhos anteriores de 02 e 03 e comparou as cinco versões de 03. A integração e os ajustes de redação vieram após essa revisão. Não houve revisão acadêmica nem linguística por pessoas, nem avaliação com usuários.
 
 [← README](README.pt-BR.md)

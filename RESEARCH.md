@@ -78,6 +78,18 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 검토자가 이전 설명에서 복원 전제를 지적하고 개정판의 여섯 행을 다시 계산했다. 이번 공개용 코드 결합과 번역 전문은 그 뒤에 작성했다. 이 검토는 공개 승인과 별개다.
 
+### [34 · 규칙을 바꿔도 이전 판정을 쓸 수 있을까?](studies/34-transition/README.md) · 2026-12-27
+
+개정 1은 규칙을 바꾸는 시점과 허용 순서를 구분한다. 첫 정정 뒤에는 최초 부호를 보유하지 않는 모형이다. Python과 SQLite로 조건을 대조하는 예제만 독립 실행하도록 구성했다.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+설계 담당이 모의 자료, 구현, 번역과 자체 검산을 맡았다. 같은 설정의 별도 검토자가 연구 개정판을 대조했다. 공개용 파일 결합과 번역 전문은 별도 검사 대상이다. 사람 감수와 사용자 평가는 없었다.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+검토자가 첫 정정 전후의 차이를 지적하고 개정판에서 전환 수와 지정값별 조건을 다시 계산했다. 공개용 코드 결합과 번역 전문은 그 뒤에 작성했다. 이 검토는 공개 승인과 별개다.
+
 <a name="en"></a>
 
 ## English · Research record
@@ -153,6 +165,18 @@ The designer produced the synthetic inputs, implementation, translations and sel
 Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 The reviewer identified the reinstatement assumption in an earlier account and recomputed all six rows of the revision. Packaging and full translations followed that review. It did not confer publication approval.
+
+### [34 · Can a decision survive a change in correction rules?](studies/34-transition/README.en.md) · 2026-12-27
+
+Revision 1 distinguishes when the rules change and which order is permitted. The model drops the initial code after the first correction. The standalone example compares conditions in Python and SQLite.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+The designer created the data, implemented the experiment, translated the text and ran self-checks. Another reviewer with the same settings checked the research revision. Assembly for publication and full translations have a separate verification scope. No human review or user evaluation took place.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+The reviewer identified the timing issue and recomputed the transition counts and conditions for each assigned value in the revision. Assembly for publication and full translations came later. This review did not authorize publication.
 
 <a name="ja"></a>
 
@@ -230,6 +254,18 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 検証担当が以前の説明における復元の前提を指摘し、改訂版の六行を再計算した。公開用の統合と全文翻訳はその後に行った。この検証は公開承認を意味しない。
 
+### [34 · 規則が変わっても以前の判定を使えるか](studies/34-transition/README.ja.md) · 2026-12-27
+
+改訂 1 では、規則を変える時点と許可される順序を区別した。最初の訂正後に初期符号を保持しない。Python と SQLite で条件を比較する例だけを独立に実行できるようにした。
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+設計担当が模擬データ作成、実装、翻訳、自己点検を行った。同じ設定の別の検討者が研究の改訂版を照合した。公開用のファイル構成と翻訳全文は別の検査対象である。人による監修や利用者評価はない。
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+検討者が最初の訂正の前後の違いを指摘し、改訂版の遷移数と指定値ごとの条件を再計算した。公開用コードの構成と翻訳全文はその後に作成した。この検討は公開承認とは別である。
+
 <a name="es"></a>
 
 ## Español · Registro de investigación
@@ -306,6 +342,18 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 El revisor señaló el supuesto sobre la reincorporación en una versión anterior y recalculó las seis filas de la revisión. La integración y las traducciones completas son posteriores. La revisión no constituye una autorización para publicar.
 
+### [34 · ¿Puede conservarse una decisión al cambiar las reglas de corrección?](studies/34-transition/README.es.md) · 2026-12-27
+
+La revisión 1 distingue el momento de cambio de las reglas y el orden permitido. Se descarta el código inicial tras la primera corrección. El ejemplo autónomo se limita a comparar las condiciones con Python y SQLite.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+El responsable del diseño creó los datos, implementó el experimento, tradujo los textos y efectuó las comprobaciones internas. Otro revisor con la misma configuración cotejó la revisión del estudio. El conjunto de archivos para publicación y las traducciones completas se verifican por separado. No hubo revisión humana ni evaluación con usuarios.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+El revisor señaló la importancia del momento de la primera corrección y volvió a calcular los recuentos de transiciones y las condiciones por valor asignado. El código para publicación y las traducciones completas se prepararon después. Esta revisión no autorizó la publicación.
+
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
@@ -381,3 +429,15 @@ O responsável pelo projeto preparou os dados sintéticos, a implementação, as
 Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 O revisor apontou a premissa da reinclusão em uma versão anterior e recalculou as seis linhas da revisão. A integração e as traduções completas vieram depois dessa análise, que não constitui autorização para publicar.
+
+### [34 · É possível manter a decisão quando mudam as regras de correção?](studies/34-transition/README.pt-BR.md) · 2026-12-27
+
+A revisão 1 distingue o momento da mudança das regras e a ordem permitida. O modelo descarta o código inicial após a primeira correção. O exemplo autônomo se limita à comparação das condições em Python e SQLite.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+O responsável pelo desenho do estudo criou os dados, implementou o experimento, traduziu os textos e realizou as verificações internas. Outro revisor com as mesmas configurações conferiu a revisão do estudo. A montagem dos arquivos para publicação e as traduções integrais são verificadas separadamente. Não houve revisão humana nem avaliação com usuários.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+O revisor apontou a importância do momento da primeira correção e recalculou as contagens de transições e as condições por valor atribuído. A montagem do código para publicação e as traduções integrais vieram depois. Essa revisão não autorizou a publicação.

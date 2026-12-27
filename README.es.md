@@ -67,6 +67,10 @@ La corrección de la lectura del texto original en la revisión 3, el código p�
 
 Borrar el número de una versión del registro inicial al excluirla temporalmente puede impedir saber si cumplía los criterios al principio. En este ejemplo, conservar por separado el registro inicial y la exclusión vigente permite determinar si queda alguna versión admisible.
 
+## [34 · ¿Puede conservarse una decisión al cambiar las reglas de corrección?](studies/34-transition/README.es.md)
+
+Invertir el orden de las correcciones permitidas puede dar dos respuestas para un mismo registro. El estudio 34 compara qué registros se pueden transferir a otra regla antes e inmediatamente después de la primera corrección.
+
 ## Investigaciones relacionadas
 
 - [wom-research](https://github.com/MOW-Basoon/wom-research) · Compara las implementaciones de afirmaciones de la literatura de ciencias sociales en distintos lenguajes de programación.

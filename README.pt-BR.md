@@ -67,6 +67,10 @@ A correção da leitura do texto original na revisão 3, o código público, as 
 
 Apagar o número de uma versão do registro inicial durante uma exclusão temporária pode impedir que se determine se ela atendia aos critérios originais. Neste exemplo, manter o registro inicial separado da exclusão vigente permite saber se resta alguma versão elegível.
 
+## [34 · É possível manter a decisão quando mudam as regras de correção?](studies/34-transition/README.pt-BR.md)
+
+Inverter a ordem permitida das correções pode gerar duas respostas para o mesmo registro. O estudo 34 compara quais registros podem ser transferidos para uma nova regra antes e logo depois da primeira correção.
+
 ## Pesquisas relacionadas
 
 - [wom-research](https://github.com/MOW-Basoon/wom-research) · Compara implementações de afirmações da literatura em ciências sociais em diferentes linguagens de programação.

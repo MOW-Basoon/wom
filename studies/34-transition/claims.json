@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "study": "34-transition",
+  "revision": 1,
+  "source": "synthetic",
+  "entry": "check.py",
+  "checksums": {
+    "machine.py": "2607aaa2b8355fc093517ddb425ed7478e66bcca878390319ea20669af8956dd",
+    "transfer.py": "3b7bda6f1bff14cc7537e62f82da69d7386693df9fa9657cfd44a8964812f8b8",
+    "check.py": "93b0f13ae183c23b149dc173dec9ded297fe4ccb55e70b430e453cb3c705c7d8",
+    "step.sql": "f4513d5fc4b97b110b79a8c30a8e9a65504989e4a394742de3773779b37e73a7",
+    "results.json": "61fc431e8e7413c122c2e87c7146b6787dd3ab83d99e5a140d87aac80ffa270b"
+  },
+  "columns": [
+    "field",
+    "source",
+    "destination",
+    "safe_if_zero",
+    "safe_if_one"
+  ],
+  "claims": [
+    {
+      "id": "34.1",
+      "expected_paths": [
+        "/counts",
+        "/sql"
+      ]
+    },
+    {
+      "id": "34.2",
+      "expected_paths": [
+        "/rows",
+        "/zero_one",
+        "/by_value"
+      ]
+    },
+    {
+      "id": "34.3",
+      "expected_paths": [
+        "/cases/0",
+        "/cases/1"
+      ]
+    }
+  ]
+}

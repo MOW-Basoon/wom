@@ -67,6 +67,10 @@ The raw input fixes in revision 3, public code, explanations, five language edit
 
 Deleting a version number from the initial record during a temporary exclusion can make its original eligibility impossible to recover. Keeping the initial record and the active exclusion separate lets us decide whether any eligible version remains in this example.
 
+## [34 · Can a decision survive a change in correction rules?](studies/34-transition/README.en.md)
+
+Reversing the permitted order of corrections can produce two answers from the same record. Study 34 compares what can be transferred to a new rule before and just after the first correction.
+
 ## Related research
 
 - [wom-research](https://github.com/MOW-Basoon/wom-research) · Compares implementations of claims from the social science literature across programming languages.

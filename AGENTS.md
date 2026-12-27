@@ -30,3 +30,7 @@ Use [claims.tsv](examples/claims.tsv) from the repository root. Version 1 is UTF
 ## Study 31
 
 Read [the study](studies/31-restoration/README.en.md) and [claims.json](studies/31-restoration/claims.json). Schema 1 uses one claim per stage. The two zero-based array paths select overwrite and preserve rows in that order. Check SHA-256 values for the three named files. From the repository root run `python -X utf8 -B studies/31-restoration/check.py` with Python 3.12 and compare the entire JSON with [results.json](studies/31-restoration/results.json). Keep the initial record and the active exclusion separate. A restoration never certifies eligibility. No additional packages or network access are needed.
+
+## Study 34
+
+Read [the study](studies/34-transition/README.en.md) and [claims.json](studies/34-transition/claims.json). Schema 1 maps each claim ID to JSON Pointer paths in [results.json](studies/34-transition/results.json). Verify the five SHA-256 entries. Run `python -X utf8 -B studies/34-transition/check.py` from the repository root with Python 3.12 and compare the entire JSON. Preserve the direction of each permission and distinguish before from after the first correction. No additional packages or network access are needed.

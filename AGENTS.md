@@ -38,3 +38,7 @@ Read [the study](studies/34-transition/README.en.md) and [claims.json](studies/3
 ## Study 49
 
 Read [the study](studies/49-preconditions/README.en.md) and [claims.json](studies/49-preconditions/claims.json). Schema 1 links claims to JSON Pointer paths in [results.json](studies/49-preconditions/results.json). Verify the three SHA-256 entries. Run `python -X utf8 -B studies/49-preconditions/check.py` from the repository root with Python 3.12. The script compares its full output with [results.json](studies/49-preconditions/results.json) before printing. It accepts LF or CRLF and exits with status 1 on a mismatch. Only the fixed generator is in scope. Do not execute the generated examples. Keep unsupported cases distinct from detected defects. Both checks share a path reader. No additional packages or network access are needed.
+
+## Public checks
+
+Run `python -X utf8 -B tools/verify_public.py all` from the repository root. Read [the scope](docs/ci.md#en) and keep the indexes and saved results aligned. When adding an example or study, include it in the reproduction checks.

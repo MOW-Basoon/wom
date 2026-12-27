@@ -1,0 +1,215 @@
+"""Offline reproduction and structural cross-checks for the public editions."""
+import argparse
+import ast
+import csv
+import hashlib
+import json
+from pathlib import Path
+import re
+import sqlite3
+import subprocess
+import sys
+from urllib.parse import unquote, urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+LANGS = ("ko", "en", "ja", "es", "pt-br")
+EDITIONS = ("README.md", "README.en.md", "README.ja.md", "README.es.md", "README.pt-BR.md")
+PANEL = "examples/04-panel"
+COMPARISON = "studies/04-06"
+INDEXED = ("31-restoration", "34-transition", "49-preconditions")
+TARGETS = {
+    "31-restoration": [[f"/rows/{2*i}", f"/rows/{2*i+1}"] for i in range(3)],
+    "34-transition": [["/counts", "/sql"], ["/rows", "/zero_one", "/by_value"], ["/cases/0", "/cases/1"]],
+    "49-preconditions": [["/cases/16", "/cases/38"], ["/aggregate/allow", "/aggregate/reject"], ["/transfer"]],
+}
+EXAMPLES = ("examples/02-evidence", "examples/03-corrections", PANEL)
+GROUPS = (*EXAMPLES, COMPARISON, *("studies/" + name for name in INDEXED))
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def read(name):
+    return (ROOT / name).read_text(encoding="utf-8")
+
+
+def sha(name):
+    return hashlib.sha256((ROOT / name).read_bytes()).hexdigest()
+
+
+def unique(items):
+    data = {}
+    for name, value in items:
+        require(name not in data, "Duplicate JSON key")
+        data[name] = value
+    return data
+
+
+def parse(name):
+    return json.loads(read(name), object_pairs_hook=unique)
+
+
+def pointer(data, path):
+    require(path.startswith("/") and not re.search(r"~(?![01])", path), path)
+    for part in path[1:].split("/"):
+        key = part.replace("~1", "/").replace("~0", "~")
+        if isinstance(data, list):
+            require(re.fullmatch("0|[1-9][0-9]*", key), path)
+            data = data[int(key)]
+        else:
+            require(isinstance(data, dict) and key in data, path)
+            data = data[key]
+    return data
+
+
+def indexes():
+    columns = "version claim_id module input assumptions expected limitation source execute sha256".split()
+    ids = set()
+    for index in ("examples/claims.tsv", PANEL + "/claims.tsv"):
+        rows = csv.DictReader(read(index).splitlines(), delimiter="\t")
+        require(rows.fieldnames == columns, index)
+        for row in rows:
+            require(None not in row and all(v and v.strip() for v in row.values()), index)
+            cid = row["claim_id"]
+            require(cid not in ids and row["version"] == "1", cid)
+            ids.add(cid)
+            source = row["source"]
+            folder = dict(zip(("02", "03", "04"), EXAMPLES))[cid.split(".")[0]]
+            require(str(Path(source).parent.as_posix()) == folder, cid)
+            require(sha(source) == row["sha256"], source)
+            module = row["module"]
+            expected = f"python -B {folder}/check.py"
+            if folder == PANEL:
+                require(source == f"{PANEL}/{module}", cid)
+                if cid in ("04.3", "04.4"):
+                    expected += " --full"
+                if cid == "04.6":
+                    expected = f"python -B {PANEL}/crosscheck.py"
+                if cid == "04.7":
+                    expected = f"python -B {PANEL}/report.py"
+            else:
+                names = {f.name for f in ast.parse(read(source)).body if isinstance(f, ast.FunctionDef)}
+                require(source == folder + "/check.py" and module in names, cid)
+            require(row["execute"] == expected, cid)
+    require(ids == {f"{k}.{i+1}" for k, n in (("02", 3), ("03", 4), ("04", 7))
+                    for i in range(n)}, "Incomplete example index")
+    paths = 0
+    for name in INDEXED:
+        folder = Path("studies") / name
+        spec = parse(folder / "claims.json")
+        require(type(spec["schema"]) is int and spec["schema"] == 1 and spec["source"] == "synthetic"
+                and spec["study"] == name and spec["entry"] == "check.py", name)
+        files = {p.name for p in (ROOT / folder).iterdir() if p.suffix in (".py", ".sql")}
+        require(set(spec["checksums"]) == files | {"results.json"}, name)
+        for target, pin in spec["checksums"].items():
+            require(sha(folder / target) == pin, target)
+        result = parse(folder / "results.json")
+        claims = spec["claims"]
+        require([c["id"] for c in claims] == [name[:2] + "." + str(i) for i in (1, 2, 3)], name)
+        seen = set()
+        for claim, targets in zip(claims, TARGETS[name], strict=True):
+            require(claim["expected_paths"] == targets, claim["id"])
+            for path in claim["expected_paths"]:
+                require(path not in seen and pointer(result, path) is not None, path)
+                seen.add(path)
+        paths += len(seen)
+    print(f"{len(ids)} example claims, {len(INDEXED)} result indexes, {paths} result pointers")
+
+
+def documents():
+    links = 0
+    docs = [*ROOT.glob("*.md")]
+    for folder in ("docs", "examples", "studies"):
+        docs.extend((ROOT / folder).rglob("*.md"))
+    for file in docs:
+        content = read(file)
+        require(content.strip() and "\ufffd" not in content, file.name)
+        for ref in re.findall(r"\]\(([^)]+)\)", content):
+            url = urlsplit(ref)
+            if url.scheme in ("http", "https", "mailto"):
+                continue
+            require(not url.scheme and not url.netloc, ref)
+            target = (file.parent / unquote(url.path)).resolve() if url.path else file
+            require(target.is_relative_to(ROOT) and target.is_file(), f"{file.name}: {ref}")
+            if url.fragment:
+                anchor = unquote(url.fragment)
+                require(f'name="{anchor}"' in read(target) or f'id="{anchor}"' in read(target), ref)
+            links += 1
+    for name in ("CONTRIBUTING.md", "RESEARCH.md", "LICENSING.md", "docs/design.md",
+                 "docs/ci.md", PANEL + "/REPORT.md"):
+        parts = re.split(r'<a name="([^"]+)"></a>', read(name))
+        require(tuple(parts[1::2]) == LANGS and all(s.strip() for s in parts[2::2]), name)
+    actual = {p.parent.relative_to(ROOT).as_posix() for root in ("examples", "studies")
+              for p in (ROOT / root).rglob("check.py")}
+    require(actual == set(GROUPS), "Check the list of public examples and studies")
+    for group in (".", *GROUPS):
+        versions = [read(Path(group) / name) for name in EDITIONS]
+        for name, text in zip(EDITIONS, versions):
+            require(all(f"]({p})" in text for p in EDITIONS), f"{group}/{name}")
+            if group != ".":
+                require(f"]({group}/{name})" in read(name), f"Missing root link: {group}/{name}")
+        tables = [[[re.findall("[0-9]+", cell) for cell in line.split("|")]
+                   for line in s.splitlines() if line.startswith("|") and re.search("[0-9]", line)]
+                  for s in versions]
+        if group != ".":
+            require(all(t == tables[0] for t in tables), f"Table mismatch: {group}")
+        if group in EXAMPLES:
+            digits = [sorted(re.findall("[0-9]{2,}", s)) for s in versions]
+            require(all(ns == digits[0] for ns in digits), f"Multi-digit numbers differ: {group}")
+        if group.split("/")[-1] in INDEXED:
+            numbers = [re.findall("[0-9]+", text) for text in versions]
+            require(all(ns == numbers[0] for ns in numbers), f"Numbers differ: {group}")
+    require('repository-code: "https://github.com/MOW-Basoon/wom"' in read("CITATION.cff"), "citation")
+    print(f"{len(docs)} documents, {links} local links, five language editions")
+
+
+def metadata():
+    for folder in ("tools", "examples", "studies"):
+        for file in (ROOT / folder).rglob("*.py"):
+            compile(read(file), file.name, "exec")
+    subprocess.run(["node", "--check", "studies/04-06/receiver.mjs"], cwd=ROOT, check=True)
+    documents()
+    indexes()
+
+
+def run(script, *args):
+    print("Running", script, *args, flush=True)
+    output = subprocess.check_output([sys.executable, "-X", "utf8", "-B", script, *args],
+                                     cwd=ROOT, encoding="utf-8", timeout=240)
+    require(output.strip(), f"No output: {script}")
+    return output
+
+
+def examples():
+    first = run(EXAMPLES[0] + "/check.py")
+    require("no_reply={2,3}" in first and "total=54" in first and "change_pp={+20,+40}" in first, "02")
+    second = run(EXAMPLES[1] + "/check.py")
+    require("A=2 B=2" in second and "0:no 1:no 2:open" in second, "03")
+    require(run(PANEL + "/check.py").endswith("04 core OK\n"), "04 core")
+    require(run(PANEL + "/check.py", "--full").endswith("04 full OK\n"), "04 full")
+    require("separate score by metadata" in run(PANEL + "/crosscheck.py"), "04 field checks")
+    require(run(PANEL + "/report.py") == read(PANEL + "/report-results.txt"), "04 saved report")
+    print("Examples 02, 03 and 04, field checks and complete report match")
+
+
+def studies():
+    output = run(COMPARISON + "/check.py")
+    require(output.endswith("04-06 OK\n") and output.count("SQL + JS / 1792") == 3, "04-06")
+    for name in INDEXED:
+        folder = f"studies/{name}"
+        require(run(folder + "/check.py") == read(folder + "/results.json"), name)
+    print("Studies 04-06 and all three saved results match")
+
+
+if __name__ == "__main__":
+    if not __debug__:
+        raise SystemExit("Enable assertions")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("part", choices=("metadata", "examples", "studies", "all"), default="all", nargs="?")
+    args = parser.parse_args()
+    print("Python", sys.version.split()[0], "SQLite", sqlite3.sqlite_version, flush=True)
+    for action in (metadata, examples, studies):
+        if args.part in ("all", action.__name__):
+            action()

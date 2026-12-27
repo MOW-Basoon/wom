@@ -6,6 +6,12 @@
 
 ## 한국어 · 연구 기록
 
+### [CI · 공개 자료 재현 검사](docs/ci.md#ko)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+구현 담당이 검사와 다섯 언어 안내를 작성하고 정상·오류 사례를 자체 검사했다. 같은 설정의 별도 검토자 범위는 이 변경분이다. 사람 감수와 사용자 평가는 없었다.
+
 ### 01 · 2026-12-26
 
 무응답 사례의 두 표현을 비교하고 보존할 정보와 미결 사항을 정리했다. 언어 구현체는 없다.
@@ -125,6 +131,12 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 <a name="en"></a>
 
 ## English · Research record
+
+### [CI · Reproducing the public examples and studies](docs/ci.md#en)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+The implementer wrote the checks and the five language editions and tested valid and faulty cases. A separate reviewer with the same settings covers this change. There was no human review or user evaluation.
 
 ### 01 · 2026-12-26
 
@@ -246,6 +258,12 @@ The reviewer read the research sources and checked decisions with a separately w
 
 ## 日本語 · 研究記録
 
+### [CI · 公開資料の再現性の確認](docs/ci.md#ja)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+実装担当が検査と各言語版の説明を作成し、正常例と異常例を自己検査した。設定が同じ別の検証担当の対象は今回の変更である。人による監修と利用者評価は行っていない。
+
 ### 01 · 2026-12-26
 
 無回答の二つの表現を比較し、保持すべき情報と未解決の論点を整理した。言語処理系は未実装である。
@@ -366,6 +384,12 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 ## Español · Registro de investigación
 
+### [CI · Reproducción de los ejemplos y estudios públicos](docs/ci.md#es)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+La sesión de implementación preparó las comprobaciones y las cinco versiones lingüísticas y ensayó casos válidos y erróneos. Otra sesión con la misma configuración revisa este cambio. No hubo revisión humana ni evaluación con usuarios.
+
 ### 01 · 2026-12-26
 
 Se compararon dos formas de representar la falta de respuesta. Se documentaron la información que debe conservarse y las cuestiones abiertas. El lenguaje aún no está implementado.
@@ -485,6 +509,12 @@ El revisor leyó los programas del estudio y cotejó las decisiones con un anali
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
+
+### [CI · Reprodução dos exemplos e estudos públicos](docs/ci.md#pt-br)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+A sessão de implementação preparou as verificações e as cinco versões linguísticas e testou casos válidos e incorretos. Outra sessão com a mesma configuração revisa esta alteração. Não houve revisão humana nem avaliação com usuários.
 
 ### 01 · 2026-12-26
 

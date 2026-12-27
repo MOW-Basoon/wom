@@ -2,92 +2,52 @@
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-wom(옴)은 사회과학 연구에서 사용하는 개념과 측정 규칙, 추론의 전제를 명시하고 검증하기 위해 설계 중인 프로그래밍 언어다. 아직 문법을 확정하지 않았으며 인터프리터나 컴파일러 등 언어 구현체도 없다.
+wom(옴)은 사회과학 연구의 측정 규칙과 추론에 필요한 전제를 표현하기 위해 설계 중인 프로그래밍 언어다. 문법은 미정이며 아직 실행기는 없다.
 
-[설계안](docs/design.md#ko)
+[전체 목록](INDEX.md) · [documents.tsv](documents.tsv) · [wom-research](https://github.com/MOW-Basoon/wom-research/blob/main/README.md) · [Black Box et al.](https://github.com/MOW-Basoon/black-box-et-al/blob/main/README.md)
 
-## 무응답과 명시적 비지명
+## 예제
 
-조언을 구한 상대를 묻는 조사에서 A는 B와 C를 지명했다. 응답자별로 지명한 사람 수를 집계하려면 다음 두 기록을 구별해야 한다.
+가상 조사에서 두 사람이 B를 지명했다. C도 B를 지명할 수 있었지만 C의 응답란은 비어 있다.
 
-| 응답자 | 응답 | 지명한 사람 수 |
-| --- | --- | --- |
-| B | 아무에게도 조언을 구하지 않았다고 응답 | 0 |
-| C | 무응답 | 알 수 없음 |
+저장소 최상위에서 Python 3.12로 실행한다.
 
-C가 누구를 지명했을지는 알 수 없지만, A가 C를 지명했다는 기록은 집계에 쓸 수 있다. 무응답을 0으로 처리하려면 어떤 가정을 명시해야 할까? 이 질문은 언어 설계에서 검토할 문제 중 하나다.
+```sh
+python -B examples/02-evidence/check.py
+```
 
-이 표는 특정 언어의 문법에 의존하지 않는 예다. [다른 언어로 구현한 예제](https://github.com/MOW-Basoon/wom-research/tree/main/examples/01-advice)
+첫 번째 예제에서 C가 무응답이면 B가 받은 지명 수는 2회 또는 3회다. C가 아무도 지명하지 않았다고 답했다면 2회로 확정된다.
 
-## 정정과 응답의 근거
+[응답과 근거를 넘길 때](examples/02-evidence/README.md) · [claims.tsv](examples/claims.tsv)
 
-무응답을 따로 기록하면 무엇이 달라질까? 어떤 가정이 늦은 응답과 함께 효력을 잃을까? 두 예제는 Python으로 가능한 경우와 서로 모순되는 조건을 확인한다.
+## 연구 자료
 
-[02 · 응답과 근거를 넘길 때](examples/02-evidence/README.md) · [03 · 정정 뒤에도 근거가 남는가](examples/03-corrections/README.md) · [주장 색인](examples/claims.tsv) · [연구 기록](RESEARCH.md#ko)
+- [설계안](docs/design.md#ko)
+- [정정 뒤에도 근거가 남는가](examples/03-corrections/README.md)
+- [67–75 · 미리 물어볼 수 있는 것과 나중에 확인할 수 있는 것](studies/67-75/README.md)
 
-OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+## 기록과 기여
 
-연구자가 질문과 공개 범위를 정했다. 설계 담당이 가상 자료와 코드, 다섯 언어 설명을 작성하고 실행해 대조했다. 같은 설정의 다른 검토자가 이 판본의 예제와 문서 연결을 별도로 검사하는 역할을 맡았다.
+[연구 기록과 AI 기여](RESEARCH.md#ko) · [인용](CITATION.cff) · [기여 방법](CONTRIBUTING.md#ko) · [이용 조건](LICENSING.md#ko) · [AI 작업 지침](AGENTS.md)
 
-Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+<details>
+<summary>예제와 검사</summary>
 
-별도 검토자는 이전 초안의 02·03 주요 수치를 다시 계산하고 03의 다섯 언어 설명을 대조했다. 이번 문서 결합과 변경된 문구는 그 검토 이후에 작성했다. 사람의 학술·번역 감수와 사용자 평가는 없었다.
+- [04 · 식별 표시가 비었을 때, 언제 다시 물어야 할까?](examples/04-panel/README.md) · [claims.tsv](examples/04-panel/claims.tsv) · [check.py](examples/04-panel/check.py)
+- [04–06 · 전제는 어디까지 자동으로 확인할 수 있을까?](studies/04-06/README.md) · [check.py](studies/04-06/check.py)
+- [31 · 제외했던 판본을 다시 포함하면 무엇이 복원될까?](studies/31-restoration/README.md) · [claims.json](studies/31-restoration/claims.json) · [check.py](studies/31-restoration/check.py)
+- [34 · 규칙을 바꿔도 이전 판정을 쓸 수 있을까?](studies/34-transition/README.md) · [claims.json](studies/34-transition/claims.json) · [check.py](studies/34-transition/check.py)
+- [49 · 빠뜨린 전제를 실행 전에 찾을 수 있을까?](studies/49-preconditions/README.md) · [claims.json](studies/49-preconditions/claims.json) · [check.py](studies/49-preconditions/check.py)
 
-## [04 · 식별 표시가 비었을 때, 언제 다시 물어야 할까?](examples/04-panel/README.md)
+[보고서](examples/04-panel/REPORT.md#ko) · [같은 설문을 여러 언어로 비교](https://github.com/MOW-Basoon/wom-research/blob/main/examples/01-advice/README.md) · [CI](docs/ci.md#ko)
 
-응답이 정정되면 두 행이 같은 사람을 가리키는지, 두 시점의 ‘예’ 부호가 무엇인지 언제 다시 물어야 할까? 가상 조사에서 증가 여부와 정확한 변화량에 필요한 확인을 따로 센다.
+</details>
 
-[확인 항목을 공유한 보고서](examples/04-panel/REPORT.md#ko) · [주장 색인](examples/04-panel/claims.tsv) · [check.py](examples/04-panel/check.py)
+<details>
+<summary>기존 연구의 AI 기여</summary>
 
-OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+[기존 연구의 AI 기여](RESEARCH.md#ko) · OpenAI Codex `gpt-6.3-astra` (`ultra`) · Anthropic Claude Code `claude-opus-5-6` (`high`)
 
-연구자가 질문과 공개 범위를 정했다. 설계 담당이 가상 자료와 프로그램을 작성하고 본문과 보충 보고의 다섯 언어 전문을 대조했다. 같은 설정의 다른 검토자가 결합판의 재현과 문서 대조를 맡았다.
+</details>
 
-Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
-
-이전 초안에서 첫 표를 다시 계산하고 다섯 언어의 정의·첫 표·첫 해석을 대조했다. 본문 후반과 보충 보고를 끝까지 읽은 언어는 한국어뿐이었다. 사람의 학술·번역 감수와 사용자 실험은 없었다. wom 문법은 미정이다.
-
-## [04–06 · 전제는 어디까지 자동으로 확인할 수 있을까?](studies/04-06/README.md)
-
-조사표의 부호가 바뀌거나 응답이 뒤늦게 확인되면 어느 결론을 다시 계산해야 할까? 합성 자료로 전제 전달, 지명의 공동 성립, 부호 재확인을 비교했다. 기존 도구에서 구현한 범위와 남은 한계를 함께 제시한다.
-
-[check.py](studies/04-06/check.py) · [연구 기록과 검토 범위](RESEARCH.md#ko)
-
-OpenAI Codex · `gpt-6.3-astra` · `ultra`
-
-연구자가 질문과 공개 범위를 정했다. 언어 설계 담당이 실험·코드·수정·다섯 언어 작성과 자체 검산을 맡았다. 같은 설정의 별도 담당이 공개 범위 조율과 통합 검사를 맡는다.
-
-Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
-
-같은 검토자가 원판과 개정 2를 두 차례에 걸쳐 검토하고 주요 수치를 별도 계산했다. 첫 검토에서 04·06에 조건을 달고 05의 결론 범위를 좁히도록 권고했다. 두 번째에는 기존 지적 9건의 해결을 확인했고 05·06을 통과로, 04를 입력 검사 보완 조건부로 판단했다.
-
-개정 3의 원문 검사 수정, 공개 코드와 설명, 다섯 언어판과 파일 구성은 자체 검사만 했다. 이 판본의 별도 재검토와 사람의 학술·번역 감수는 없었다.
-
-## [31 · 제외했던 판본을 다시 포함하면 무엇이 복원될까?](studies/31-restoration/README.md)
-
-한 판본을 잠시 제외할 때 최초 기록에서 그 번호를 지우면, 제외를 철회해도 어떤 판본이 처음에 조건을 만족했는지 확인하기 어려워진다. 최초 기록과 현재 제외한 번호를 따로 두면 이 예제에서는 조건을 만족하는 판본이 남아 있는지 판정할 수 있다.
-
-## [34 · 규칙을 바꿔도 이전 판정을 쓸 수 있을까?](studies/34-transition/README.md)
-
-정정을 허용하는 순서를 뒤집으면 같은 기록에서 서로 다른 답이 나올 수 있다. 연구 34는 첫 정정 전과 직후에 어떤 기록을 새 규칙으로 옮겨 쓸 수 있는지 비교한다.
-
-## [49 · 빠뜨린 전제를 실행 전에 찾을 수 있을까?](studies/49-preconditions/README.md)
-
-같은 프로그램도 연구 계획에 따라 빠진 검사가 있을 수 있다. 연구 49에서는 Python으로 작성한 검사기와 SQLite로 표현한 wom 설계 후보가 같은 누락을 찾았다. 두 방식 모두 읽지 못한 프로그램도 있었다.
-
-## [67–75 · 미리 물어볼 수 있는 것과 나중에 확인할 수 있는 것](studies/67-75/README.md)
-
-정정 뒤에도 예전 판정을 쓸 수 있을까? 같은 결론의 근거가 바뀌기도 하고, 두 답씩은 맞아도 세 답을 함께 설명할 수 없는 경우도 있다. 가상 전달 규칙과 지목 조사로 확인한다.
-
-## 관련 연구
-
-- [wom-research](https://github.com/MOW-Basoon/wom-research) · 사회과학 문헌의 주장을 여러 언어로 구현하고 비교한다.
-- [Black Box et al.](https://github.com/MOW-Basoon/black-box-et-al) · 논문 간 의미적 유사성과 인용 관계의 연관성을 연구한다.
-
-[기여 방법](CONTRIBUTING.md#ko) · [이용 조건](LICENSING.md#ko) · [인용 정보](CITATION.cff) · [작업 지침](AGENTS.md)
-
-### [01판 · 연구 기록](RESEARCH.md#ko)
-
-OpenAI Codex · `gpt-6.3-astra` · `ultra`
-
-주 세션이 저장소 설정, 설계안 작성과 자체 검사를 맡았다. 같은 설정의 보조 세션 1개가 다섯 언어로 README 초안을 작성했다. 독립적인 학술 검토와 번역 감수는 아직 받지 않았다.
+[첫 화면과 색인](RESEARCH.md#ko) · OpenAI Codex `gpt-6.3-astra` (`high`) · 별도 검토 없음

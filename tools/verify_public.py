@@ -182,6 +182,14 @@ def documents():
               for p in (ROOT / root).rglob("check.py")}
     nested = {f"{SERIES}/study-{i}" for i in range(69, 76)}
     require(actual == set(GROUPS) | nested, "Check the list of public examples and studies")
+    indexes = {name.replace("README", "INDEX") for name in EDITIONS}
+    for name in EDITIONS:
+        index = name.replace("README", "INDEX")
+        root_links = set(re.findall(r"\]\(([^)]+)\)", read(name)))
+        index_links = set(re.findall(r"\]\(([^)]+)\)", read(index)))
+        require({index, "documents.tsv"} <= root_links, f"Missing index: {name}")
+        entries = {f"{group}/{name}" for group in GROUPS}
+        require(indexes | entries | {name, "documents.tsv"} <= index_links, f"Incomplete index: {index}")
     for group in (".", *GROUPS):
         versions = [read(Path(group) / name) for name in EDITIONS]
         for name, text in zip(EDITIONS, versions):

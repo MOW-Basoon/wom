@@ -2,92 +2,52 @@
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-wom は、社会科学研究の概念、測定規則、推論の前提を明示し、検証できるようにするために設計中のプログラミング言語である。文法は未確定で、インタプリタやコンパイラを含め、言語はまだ実装されていない。
+wom は、社会科学の研究における測定規則と推論の前提を表現するために設計中のプログラミング言語である。構文は未確定で、実行系はまだない。
 
-[設計案](docs/design.md#ja)
+[一覧](INDEX.ja.md) · [documents.tsv](documents.tsv) · [wom-research](https://github.com/MOW-Basoon/wom-research/blob/main/README.ja.md) · [Black Box et al.](https://github.com/MOW-Basoon/black-box-et-al/blob/main/README.ja.md)
 
-## 調査における無回答と「該当者なし」という回答
+## 実行例
 
-相談相手を尋ねる調査で、AはBとCを挙げた。回答者ごとに挙げた人数を集計するには、次の二つの記録を区別する必要がある。
+架空の調査で2人がBを指名した。CもBを指名できるが、Cの回答欄は空白である。Bが指名された回数をどこまで特定できるか。
 
-| 回答者 | 回答 | 相談相手として挙げた人数 |
-| --- | --- | --- |
-| B | 誰にも相談しなかったと明記 | 0 |
-| C | 無回答 | 不明 |
+リポジトリのルートで Python 3.12 を使って実行する。
 
-Cが回答していたら誰を挙げたかはわからない。それでも、AがCを挙げたという記録は集計に使える。無回答を0として扱うにはどのような仮定を明示すべきかが、言語設計上の検討課題となる。
+```sh
+python -B examples/02-evidence/check.py
+```
 
-この表は特定の言語に依存しない例である。 [他の言語による実装例](https://github.com/MOW-Basoon/wom-research/tree/main/examples/01-advice)
+Pythonによる最初の例では、Cが無回答ならBの被指名回数は2回または3回となる。Cが「該当者なし」と回答した場合は2回に確定する。
 
-## 回答の根拠と訂正
+[回答と判断の根拠を引き継ぐとき](examples/02-evidence/README.ja.md) · [claims.tsv](examples/claims.tsv)
 
-無回答を区別して記録すると何が変わるか。遅れて回答が届くと、どの仮定が適用されなくなるか。二つの例で可能な結果と条件の矛盾を Python で調べる。
+## 研究資料
 
-[02 · 回答と判断の根拠を引き継ぐとき](examples/02-evidence/README.ja.md) · [03 · 訂正後も判断の根拠は残るか](examples/03-corrections/README.ja.md) · [主張の索引](examples/claims.tsv) · [研究記録](RESEARCH.md#ja)
+- [設計案](docs/design.md#ja)
+- [訂正後も判断の根拠は残るか](examples/03-corrections/README.ja.md)
+- [67–75 · 事前に尋ねられることと後から確認できること](studies/67-75/README.ja.md)
 
-OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+## 記録と貢献
 
-研究者が問いと公開範囲を定めた。設計担当が仮想データ、コード、五言語の解説を作成し、実行して照合した。同じ設定の別の検証担当が、この版の例と文書のつながりを検査する役割を担う。
+[研究記録とAIの貢献](RESEARCH.md#ja) · [引用方法](CITATION.cff) · [貢献方法](CONTRIBUTING.md#ja) · [利用条件](LICENSING.md#ja) · [AIエージェント向け手引き](AGENTS.md)
 
-Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+<details>
+<summary>実行例と検証</summary>
 
-別の検証担当が旧稿の 02・03 の主要な数値を再計算し、03 の五言語の解説を照合した。今回の文書の統合と表現の変更はその後に行った。人による学術的査読・翻訳の校閲と利用者評価は行っていない。
+- [04 · 識別子が空欄のとき、再確認が必要になるのはいつか](examples/04-panel/README.ja.md) · [claims.tsv](examples/04-panel/claims.tsv) · [check.py](examples/04-panel/check.py)
+- [04–06 · 前提をどこまで自動で確認できるか](studies/04-06/README.ja.md) · [check.py](studies/04-06/check.py)
+- [31 · 除外した版を戻すと何が復元できるか](studies/31-restoration/README.ja.md) · [claims.json](studies/31-restoration/claims.json) · [check.py](studies/31-restoration/check.py)
+- [34 · 規則が変わっても以前の判定を使えるか](studies/34-transition/README.ja.md) · [claims.json](studies/34-transition/claims.json) · [check.py](studies/34-transition/check.py)
+- [49 · プログラムの実行前に前提の抜けを見つけられるか](studies/49-preconditions/README.ja.md) · [claims.json](studies/49-preconditions/claims.json) · [check.py](studies/49-preconditions/check.py)
 
-## [04 · 識別子が空欄のとき、再確認が必要になるのはいつか](examples/04-panel/README.ja.md)
+[報告書](examples/04-panel/REPORT.md#ja) · [同じ調査の実装を言語間で比較](https://github.com/MOW-Basoon/wom-research/blob/main/examples/01-advice/README.ja.md) · [CI](docs/ci.md#ja)
 
-訂正後、同一人物の対応や両時点の「はい」の符号をいつ再確認する必要があるか。架空の調査で増加の判定と変化量の特定に必要な確認を分けて数える。
+</details>
 
-[確認結果の共有](examples/04-panel/REPORT.md#ja) · [主張の索引](examples/04-panel/claims.tsv) · [check.py](examples/04-panel/check.py)
+<details>
+<summary>既存研究へのAIの貢献</summary>
 
-OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+[既存研究へのAIの貢献](RESEARCH.md#ja) · OpenAI Codex `gpt-6.3-astra` (`ultra`) · Anthropic Claude Code `claude-opus-5-6` (`high`)
 
-研究者が問いと公開範囲を定めた。設計担当が仮想データとプログラムを作成し、本文と補足の全文を五言語で照合した。同じ設定の別の検証担当が統合版の再現と文書の照合を担当する。
+</details>
 
-Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
-
-この検証担当は旧稿で最初の表を再計算し、定義と最初の表・解釈を五言語で照合した。本文後半と補足を最後まで読んだのは韓国語版だけである。人による学術的査読・翻訳の校閲や利用者実験は行っていない。wom の構文は未確定である。
-
-## [04–06 · 前提をどこまで自動で確認できるか](studies/04-06/README.ja.md)
-
-調査票の符号が変わったり、回答が後から判明したりしたとき、どの結論を再検討する必要があるか。人工データを使い、前提の引き継ぎ、指名関係の同時成立、符号の再確認を比較した。
-
-[check.py](studies/04-06/check.py) · [研究記録と検証範囲](RESEARCH.md#ja)
-
-OpenAI Codex · `gpt-6.3-astra` · `ultra`
-
-研究者が問いと公開範囲を決めた。言語設計担当が実験設計、コードと各言語版の作成、修正、自己点検を行った。同じ設定の別の担当が公開範囲の調整と統合検査を担う。
-
-Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
-
-同一の検証担当が原版と改訂第2版を計2回検証し、主要な数値を別途計算した。初回は04・06に条件を付け、05は結論の範囲を限定するよう勧めた。2回目は従来の指摘9件の解消を確認し、05・06を合格、04を入力検査の改善を条件に合格とした。
-
-改訂第3版の入力原文の検査修正、公開コードと解説、5言語版とファイル構成は自己点検のみ。本版の別途の再検証および人による学術的検証・翻訳監修は受けていない。
-
-## [31 · 除外した版を戻すと何が復元できるか](studies/31-restoration/README.ja.md)
-
-ある版を一時的に除外する際に最初の記録からその番号を消すと、除外を取り消しても元の適格性を判定できなくなることがある。この例では、最初の記録と現在除外中の番号を分けておけば、条件を満たす版が残っているかを判定できる。
-
-## [34 · 規則が変わっても以前の判定を使えるか](studies/34-transition/README.ja.md)
-
-許可される訂正の順序を逆にすると、同じ記録から異なる答えが生じうる。研究 34 では、最初の訂正の前と直後で、どの記録を新しい規則に移せるかを比較する。
-
-## [49 · プログラムの実行前に前提の抜けを見つけられるか](studies/49-preconditions/README.ja.md)
-
-どの確認が欠けているかは研究計画によって変わる。研究 49 では、Python の検査器と SQLite で表現した wom の規則案が同じ抜けを検出した。両方とも読み取れないプログラムもあった。
-
-## [67–75 · 事前に尋ねられることと後から確認できること](studies/67-75/README.ja.md)
-
-訂正後も以前の判定を使えるだろうか。結論が同じでも根拠が変わることがある。また、どの二つの回答も整合するのに三つ同時には成り立たない場合もある。仮想の情報伝達規則と指名調査で調べる。
-
-## 関連研究
-
-- [wom-research](https://github.com/MOW-Basoon/wom-research) · 社会科学の文献における主張を複数のプログラミング言語で実装し、比較する。
-- [Black Box et al.](https://github.com/MOW-Basoon/black-box-et-al) · 学術論文間の意味的類似性と引用関係の関連を研究する。
-
-[貢献の手引き](CONTRIBUTING.md#ja) · [利用条件](LICENSING.md#ja) · [引用情報](CITATION.cff) · [作業指針](AGENTS.md)
-
-### [第01版 · 研究記録](RESEARCH.md#ja)
-
-OpenAI Codex · `gpt-6.3-astra` · `ultra`
-
-主セッションがリポジトリの設定、設計案の作成、内部検証を担当した。同じ設定の補助セッション1件が5言語のREADMEの草案を作成した。独立した学術的検討と翻訳の監修はまだ受けていない。
+[トップページと索引](RESEARCH.md#ja) · OpenAI Codex `gpt-6.3-astra` (`high`) · 独立検証なし

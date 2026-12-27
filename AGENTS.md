@@ -1,5 +1,7 @@
 # wom · Working agreement
 
+Browse [the index](INDEX.en.md) or read [documents.tsv](documents.tsv) at the same revision. Each row identifies one entry by its repository-relative directory. Follow the language column for the guide or, for a code-only example, the program. Optional columns point to a claim table or input and a check script. A blank field makes no assertion about coverage. Read the guide and dependencies before running code. Preserve document IDs and check all five routes after moving a file.
+
 Start with [README](README.en.md), [contribution guidance](CONTRIBUTING.md#en), [research record](RESEARCH.md#en) and [licensing](LICENSING.md#en). Codex and Claude share these instructions.
 
 Keep **wom** lowercase. Work on language design here. Use the research archive for existing implementations. Label every construct as proposed, specified or implemented. Avoid presenting illustrative notation as accepted syntax. Keep observations, transformations, claims and assumptions distinct. Test proposed rules with a worked case, an edge case and a counterexample.

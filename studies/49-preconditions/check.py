@@ -157,4 +157,8 @@ def run(db):
 
 if __name__=='__main__':
     with closing(sqlite3.connect(':memory:')) as db:
-        print(json.dumps(run(db),sort_keys=True,indent=2))
+        output=json.dumps(run(db),sort_keys=True,indent=2)
+    saved=(ROOT/'results.json').read_bytes().replace(b'\r\n',b'\n')
+    if saved!=(output+'\n').encode('utf-8'):
+        raise SystemExit('results.json differs from the computed output')
+    print(output)

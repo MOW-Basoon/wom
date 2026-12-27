@@ -43,7 +43,7 @@ Comparamos apenas verificações anteriores à execução em programas simulados
 
 ## Reprodução
 
-Execute na raiz do repositório com Python 3.12. O código gerado é compilado e analisado sem executar as funções de exemplo. Compare toda a saída com results.json. `cases` contém os exemplos iniciais e `transfer` os adicionais. Os pares de decisões seguem a ordem Python, SQLite. Em `aggregate`, `native` indica a compilação e as contagens seguem a ordem aceitar, rejeitar, fora do escopo. Os caminhos em claims.json indicam os resultados de cada seção.
+Execute na raiz do repositório com Python 3.12. O código gerado é compilado e analisado sem executar as funções de exemplo. Antes de exibir o resultado, check.py compara toda a saída calculada com results.json. São aceitas as quebras de linha LF e CRLF. Se houver qualquer outra diferença, o programa termina com o código 1 sem exibir o resultado. `cases` contém os exemplos iniciais e `transfer` os adicionais. Os pares de decisões seguem a ordem Python, SQLite. Em `aggregate`, `native` indica a compilação e as contagens seguem a ordem aceitar, rejeitar, fora do escopo. Os caminhos em claims.json indicam os resultados de cada seção.
 
 ```sh
 python -X utf8 -B studies/49-preconditions/check.py

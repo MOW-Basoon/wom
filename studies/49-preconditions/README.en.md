@@ -43,7 +43,7 @@ Only pre-execution checks on purpose-built programs were compared. Adding a chec
 
 ## Reproduction
 
-Run at the repository root with Python 3.12. The script compiles and parses the generated sources without running the example functions. Compare the complete output with results.json. `cases` contains the initial examples and `transfer` the later examples. Paired decisions are ordered Python, SQLite. In `aggregate`, `native` denotes compilation and counts are ordered allow, reject, unsupported. The paths in claims.json locate results by section.
+Run at the repository root with Python 3.12. The script compiles and parses the generated sources without running the example functions. Before printing, check.py compares the complete computed output with results.json. It accepts LF and CRLF line endings. Any other difference results in exit status 1 without printing the result. `cases` contains the initial examples and `transfer` the later examples. Paired decisions are ordered Python, SQLite. In `aggregate`, `native` denotes compilation and counts are ordered allow, reject, unsupported. The paths in claims.json locate results by section.
 
 ```sh
 python -X utf8 -B studies/49-preconditions/check.py

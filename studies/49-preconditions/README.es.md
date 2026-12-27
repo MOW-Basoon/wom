@@ -43,7 +43,7 @@ Solo se compararon comprobaciones previas a la ejecución en programas simulados
 
 ## Reproducción
 
-Ejecutar desde la raíz del repositorio con Python 3.12. El código generado se compila y analiza sin ejecutar las funciones de ejemplo. Comparar toda la salida con results.json. `cases` contiene los ejemplos iniciales y `transfer` los adicionales. Las decisiones se presentan en el orden Python, SQLite. En `aggregate`, `native` indica la compilación y los recuentos siguen el orden admitir, rechazar, fuera de alcance. Las rutas de claims.json localizan los resultados por sección.
+Ejecutar desde la raíz del repositorio con Python 3.12. El código generado se compila y analiza sin ejecutar las funciones de ejemplo. Antes de mostrar el resultado, check.py compara toda la salida calculada con results.json. Se admiten los finales de línea LF y CRLF. Ante cualquier otra diferencia, el programa termina con el código 1 sin mostrar el resultado. `cases` contiene los ejemplos iniciales y `transfer` los adicionales. Las decisiones se presentan en el orden Python, SQLite. En `aggregate`, `native` indica la compilación y los recuentos siguen el orden admitir, rechazar, fuera de alcance. Las rutas de claims.json localizan los resultados por sección.
 
 ```sh
 python -X utf8 -B studies/49-preconditions/check.py

@@ -43,7 +43,7 @@ def report(row):
 
 ## 재현
 
-저장소 루트에서 Python 3.12로 실행한다. 생성한 소스를 컴파일하고 읽기만 한다. 예시 함수는 실행하지 않는다. 전체 출력을 results.json과 대조한다. `cases`는 기본 사례, `transfer`는 추가 사례다. 각 단계의 두 판정은 Python, SQLite 순이다. `aggregate`에서 `native`는 기본 컴파일이며 수치는 허용·거절·범위 밖 순이다. claims.json은 절별 결과 위치를 연결한다.
+저장소 루트에서 Python 3.12로 실행한다. 생성한 소스를 컴파일하고 읽기만 한다. 예시 함수는 실행하지 않는다. check.py는 출력 전에 계산 결과 전체를 results.json과 대조한다. 줄바꿈은 LF와 CRLF를 허용한다. 그 밖의 차이가 있으면 결과를 출력하지 않고 종료 코드 1을 반환한다. `cases`는 기본 사례, `transfer`는 추가 사례다. 각 단계의 두 판정은 Python, SQLite 순이다. `aggregate`에서 `native`는 기본 컴파일이며 수치는 허용·거절·범위 밖 순이다. claims.json은 절별 결과 위치를 연결한다.
 
 ```sh
 python -X utf8 -B studies/49-preconditions/check.py

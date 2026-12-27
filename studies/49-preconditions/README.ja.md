@@ -43,7 +43,7 @@ def report(row):
 
 ## 再現方法
 
-リポジトリのルートで Python 3.12 を用いて実行する。生成されたソースはコンパイルと解析だけを行い、例の関数は実行しない。出力全体を results.json と比較する。`cases` は当初の例、`transfer` は追加例である。判定は Python、SQLite の順で、`aggregate` の `native` は通常のコンパイル、集計は許可・拒否・対象外の順である。claims.json に各節の結果の位置を示す。
+リポジトリのルートで Python 3.12 を用いて実行する。生成されたソースはコンパイルと解析だけを行い、例の関数は実行しない。check.py は出力前に計算結果全体を results.json と照合する。改行は LF と CRLF を認める。それ以外の相違があれば、結果を出力せずに終了コード 1 を返す。`cases` は当初の例、`transfer` は追加例である。判定は Python、SQLite の順で、`aggregate` の `native` は通常のコンパイル、集計は許可・拒否・対象外の順である。claims.json に各節の結果の位置を示す。
 
 ```sh
 python -X utf8 -B studies/49-preconditions/check.py

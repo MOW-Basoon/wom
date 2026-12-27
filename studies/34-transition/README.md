@@ -35,7 +35,7 @@
 
 ## 재현
 
-저장소 루트에서 Python 3.12로 실행한다. Python은 상태에 정정을 적용하고 SQLite는 정정 직후의 가능한 상태를 별도로 구성한다. 두 방식의 행과 전환 집계를 비교한다. 출력 전체를 results.json과 대조한다. claims.json은 각 절에서 확인할 결과 위치를 가리킨다.
+저장소 루트에서 Python 3.12로 실행한다. Python은 상태에 정정을 적용하고 SQLite는 정정 직후의 가능한 상태를 별도로 구성한다. 두 방식의 행과 전환 집계를 비교한다. check.py는 출력 전에 계산 결과 전체를 results.json과 대조한다. 줄바꿈은 LF와 CRLF를 허용한다. 그 밖의 차이가 있으면 결과를 출력하지 않고 종료 코드 1을 반환한다. claims.json은 각 절에서 확인할 결과 위치를 가리킨다.
 
 ```sh
 python -X utf8 -B studies/34-transition/check.py

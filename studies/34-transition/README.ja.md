@@ -35,7 +35,7 @@
 
 ## 再現方法
 
-リポジトリのルートで Python 3.12 を使って実行する。Python では各状態に訂正を適用し、SQLite では訂正直後に可能な状態を別に構成する。両方式の行と遷移の集計を照合する。出力全体を results.json と比較する。claims.json は各節に対応する結果の位置を示す。
+リポジトリのルートで Python 3.12 を使って実行する。Python では各状態に訂正を適用し、SQLite では訂正直後に可能な状態を別に構成する。両方式の行と遷移の集計を照合する。check.py は出力前に計算結果全体を results.json と照合する。改行は LF と CRLF を認める。それ以外の相違があれば、結果を出力せずに終了コード 1 を返す。claims.json は各節に対応する結果の位置を示す。
 
 ```sh
 python -X utf8 -B studies/34-transition/check.py

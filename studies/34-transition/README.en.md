@@ -35,7 +35,7 @@ The version, both tables, the corrected field and its value are taken as accurat
 
 ## Reproduction
 
-Run from the repository root with Python 3.12. Python applies corrections to states. SQLite constructs the possible states immediately after correction separately. The two methods compare rows and transition totals. Compare the entire output with results.json. The paths in claims.json locate the results for each section.
+Run from the repository root with Python 3.12. Python applies corrections to states. SQLite constructs the possible states immediately after correction separately. The two methods compare rows and transition totals. Before printing, check.py compares the complete computed output with results.json. It accepts LF and CRLF line endings. Any other difference results in exit status 1 without printing the result. The paths in claims.json locate the results for each section.
 
 ```sh
 python -X utf8 -B studies/34-transition/check.py

@@ -90,6 +90,16 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 검토자가 첫 정정 전후의 차이를 지적하고 개정판에서 전환 수와 지정값별 조건을 다시 계산했다. 공개용 코드 결합과 번역 전문은 그 뒤에 작성했다. 이 검토는 공개 승인과 별개다.
 
+### 31·34 · 저장 결과 자동 대조 · 2026-12-27
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+설계 담당이 두 예제에 전체 출력 대조를 추가하고 다섯 언어 안내를 고쳤다. 정상 출력과 저장값을 바꾼 경우의 실패를 자체 검사했다. 계산식과 저장 결과는 유지했다. 사람 감수와 사용자 평가는 없었다.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+검토자가 이전 공개판에서 저장값 변경을 프로그램이 감지하지 못함을 확인하고 자동 대조를 권고했다. 변경한 코드는 이 검토의 범위 밖이다.
+
 ### [49 · 빠뜨린 전제를 실행 전에 찾을 수 있을까?](studies/49-preconditions/README.md) · 2026-12-27
 
 실행 전 검사의 기본 사례와 추가 반례만 묶었다. 같은 경로를 받는 Python과 SQLite를 비교한다. 읽지 못한 표현은 범위 밖으로 남긴다. 실제 프로그램 실행과 사용자 효과는 이 예제에서 다루지 않는다.
@@ -189,6 +199,16 @@ The designer created the data, implemented the experiment, translated the text a
 Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 The reviewer identified the timing issue and recomputed the transition counts and conditions for each assigned value in the revision. Assembly for publication and full translations came later. This review did not authorize publication.
+
+### 31 and 34 · Automatic comparison with saved results · 2026-12-27
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+The designer added full output checks to both examples, revised the instructions in five languages and tested normal output and failure after changing a saved value. The calculations and saved results are unchanged. No human review or user evaluation took place.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+The reviewer found that the earlier public scripts did not detect a changed value in the saved results and recommended automatic comparison. That review did not cover the revised code.
 
 ### [49 · Can we catch a missing premise before running a program?](studies/49-preconditions/README.en.md) · 2026-12-27
 
@@ -290,6 +310,16 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 検討者が最初の訂正の前後の違いを指摘し、改訂版の遷移数と指定値ごとの条件を再計算した。公開用コードの構成と翻訳全文はその後に作成した。この検討は公開承認とは別である。
 
+### 31・34 · 保存結果との自動照合 · 2026-12-27
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+設計担当が両例に出力全体の照合を追加し、五言語の手順を改訂した。正常時の出力と保存値を変更した際の異常終了を自ら検証した。計算式と保存結果は変更していない。人による査読と利用者評価は行っていない。
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+検証担当は従来の公開版が保存値の変更を検出できないことを確認し、自動照合を勧めた。修正後のコードはその検証の対象外である。
+
 ### [49 · プログラムの実行前に前提の抜けを見つけられるか](studies/49-preconditions/README.ja.md) · 2026-12-27
 
 当初の実行前検査と追加の反例を収録した。同じ経路を用いる Python と SQLite を比較し、未対応の表現は対象外とした。公開例では模擬プログラムの実行や利用者への効果測定は行わない。
@@ -390,6 +420,16 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 El revisor señaló la importancia del momento de la primera corrección y volvió a calcular los recuentos de transiciones y las condiciones por valor asignado. El código para publicación y las traducciones completas se prepararon después. Esta revisión no autorizó la publicación.
 
+### 31 y 34 · Comparación automática con los resultados guardados · 2026-12-27
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+El responsable del diseño añadió la comprobación de la salida completa a ambos ejemplos, revisó las instrucciones en cinco lenguas y comprobó la salida normal y el fallo al modificar un valor guardado. Los cálculos y los resultados guardados se mantuvieron intactos. No hubo revisión humana ni evaluación con usuarios.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+El revisor comprobó que los programas publicados anteriormente no detectaban cambios en los valores guardados y recomendó la comparación automática. Esa revisión no incluyó el código modificado.
+
 ### [49 · ¿Puede detectarse una premisa omitida antes de ejecutar un programa?](studies/49-preconditions/README.es.md) · 2026-12-27
 
 Se incluyen los casos iniciales y los contraejemplos posteriores de la verificación previa. Python y SQLite usan las mismas rutas. Las construcciones no reconocidas quedan fuera de alcance. El ejemplo público no ejecuta los programas ni mide los efectos en usuarios.
@@ -489,6 +529,16 @@ O responsável pelo desenho do estudo criou os dados, implementou o experimento,
 Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 O revisor apontou a importância do momento da primeira correção e recalculou as contagens de transições e as condições por valor atribuído. A montagem do código para publicação e as traduções integrais vieram depois. Essa revisão não autorizou a publicação.
+
+### 31 e 34 · Comparação automática com os resultados salvos · 2026-12-27
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+O responsável pelo projeto acrescentou a verificação da saída completa aos dois exemplos, revisou as instruções em cinco idiomas e verificou a saída normal e a falha após alterar um valor salvo. Os cálculos e os resultados salvos permanecem iguais. Não houve revisão humana nem avaliação com usuários.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+O revisor constatou que os programas publicados anteriormente não detectavam alterações nos valores salvos e recomendou a comparação automática. Essa revisão não abrangeu o código modificado.
 
 ### [49 · É possível detectar uma premissa omitida antes de executar o programa?](studies/49-preconditions/README.pt-BR.md) · 2026-12-27
 

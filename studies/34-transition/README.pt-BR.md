@@ -35,7 +35,7 @@ Pressupõe-se que a versão, as duas tabelas e os dados sobre o campo corrigido 
 
 ## Reprodução
 
-Execute na raiz do repositório com Python 3.12. O Python aplica as correções aos estados e o SQLite constrói separadamente os estados possíveis logo após a correção. Comparam-se as linhas e os totais de transições. Compare toda a saída com results.json. Os caminhos em claims.json indicam os resultados de cada seção.
+Execute na raiz do repositório com Python 3.12. O Python aplica as correções aos estados e o SQLite constrói separadamente os estados possíveis logo após a correção. Comparam-se as linhas e os totais de transições. Antes de exibir o resultado, check.py compara toda a saída calculada com results.json. São aceitas as quebras de linha LF e CRLF. Se houver qualquer outra diferença, o programa termina com o código 1 sem exibir o resultado. Os caminhos em claims.json indicam os resultados de cada seção.
 
 ```sh
 python -X utf8 -B studies/34-transition/check.py

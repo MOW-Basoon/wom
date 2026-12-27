@@ -18,7 +18,7 @@ The numerator counts groups in which the same received record is compatible with
 
 At most one version can be excluded at once, so the first two qualifying numbers cannot both be lost. If only one was recorded, it was the only qualifying version. The preserved record supports existence and the identification of one remaining version. The test does not establish an exact remaining count, simultaneous exclusions, reordered delivery or minimum storage with reinstatement. Existing tools handle the example. The need for a separate language remains open.
 
-Run Python 3.12 from the repository root. Python enumerates catalogs and SQLite generates the same catalogs separately and groups them. Compare the entire output with results.json. Each stage in claims.json points to two rows in overwrite and preserve order.
+Run Python 3.12 from the repository root. Python enumerates catalogs and SQLite generates the same catalogs separately and groups them. Before printing, check.py compares the complete computed output with results.json. It accepts LF and CRLF line endings. Any other difference results in exit status 1 without printing the result. Each stage in claims.json points to two rows in overwrite and preserve order.
 
 ```sh
 python -X utf8 -B studies/31-restoration/check.py

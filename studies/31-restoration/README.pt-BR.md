@@ -18,7 +18,7 @@ O numerador conta os grupos em que o mesmo registro recebido é compatível tant
 
 Apenas uma exclusão é permitida por vez, portanto não se podem perder os dois números iniciais ao mesmo tempo. Se apenas um foi registrado, era o único elegível. O registro preservado permite determinar se resta alguma versão elegível e indicar uma delas. Não foram verificados o total exato restante, exclusões simultâneas, avisos fora de ordem nem o armazenamento mínimo com reinclusão. As ferramentas existentes resolvem o exemplo. A necessidade de uma linguagem independente continua em aberto.
 
-Execute com Python 3.12 na raiz do repositório. Python enumera os catálogos e SQLite gera os mesmos catálogos separadamente e os agrupa. Compare toda a saída com results.json. Para cada etapa, claims.json aponta para duas linhas na ordem de sobrescrita e preservação.
+Execute com Python 3.12 na raiz do repositório. Python enumera os catálogos e SQLite gera os mesmos catálogos separadamente e os agrupa. Antes de exibir o resultado, check.py compara toda a saída calculada com results.json. São aceitas as quebras de linha LF e CRLF. Se houver qualquer outra diferença, o programa termina com o código 1 sem exibir o resultado. Para cada etapa, claims.json aponta para duas linhas na ordem de sobrescrita e preservação.
 
 ```sh
 python -X utf8 -B studies/31-restoration/check.py

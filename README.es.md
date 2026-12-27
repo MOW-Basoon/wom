@@ -71,6 +71,10 @@ Borrar el número de una versión del registro inicial al excluirla temporalment
 
 Invertir el orden de las correcciones permitidas puede dar dos respuestas para un mismo registro. El estudio 34 compara qué registros se pueden transferir a otra regla antes e inmediatamente después de la primera corrección.
 
+## [49 · ¿Puede detectarse una premisa omitida antes de ejecutar un programa?](studies/49-preconditions/README.es.md)
+
+Que falte una comprobación depende del plan de investigación. En el estudio 49, un verificador en Python y una propuesta de reglas para wom expresada en SQLite detectaron las mismas omisiones. Hubo programas que ninguno pudo interpretar.
+
 ## Investigaciones relacionadas
 
 - [wom-research](https://github.com/MOW-Basoon/wom-research) · Compara las implementaciones de afirmaciones de la literatura de ciencias sociales en distintos lenguajes de programación.

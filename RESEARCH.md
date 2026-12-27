@@ -90,6 +90,18 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 검토자가 첫 정정 전후의 차이를 지적하고 개정판에서 전환 수와 지정값별 조건을 다시 계산했다. 공개용 코드 결합과 번역 전문은 그 뒤에 작성했다. 이 검토는 공개 승인과 별개다.
 
+### [49 · 빠뜨린 전제를 실행 전에 찾을 수 있을까?](studies/49-preconditions/README.md) · 2026-12-27
+
+실행 전 검사의 기본 사례와 추가 반례만 묶었다. 같은 경로를 받는 Python과 SQLite를 비교한다. 읽지 못한 표현은 범위 밖으로 남긴다. 실제 프로그램 실행과 사용자 효과는 이 예제에서 다루지 않는다.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+설계 담당이 사례 작성, 구현, 번역과 자체 검산을 맡았다. 같은 설정의 별도 검토자가 연구판의 프로그램과 판정을 대조했다. 공개용 실행 전 검사와 번역 전문은 별도 검토 범위다. 사람 감수와 사용성 평가는 없었다.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+검토자가 연구판의 소스를 읽고 별도 판독기로 판정을 대조했다. 공개용 구성과 번역 전문은 그 뒤에 작성했다. 이 검토는 공개 승인과 별개다.
+
 <a name="en"></a>
 
 ## English · Research record
@@ -177,6 +189,18 @@ The designer created the data, implemented the experiment, translated the text a
 Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 The reviewer identified the timing issue and recomputed the transition counts and conditions for each assigned value in the revision. Assembly for publication and full translations came later. This review did not authorize publication.
+
+### [49 · Can we catch a missing premise before running a program?](studies/49-preconditions/README.en.md) · 2026-12-27
+
+The example covers the initial pre-execution checks and later counterexamples. Python and SQLite use the same paths. Unsupported constructs remain outside scope. The public example does not run the programs or measure user effects.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+The designer wrote the examples, implemented the checks, translated the text and ran self-checks. A separate reviewer using the same settings checked the research programs and decisions. The standalone pre-execution example and full translations have a separate review scope. There was no human review or usability evaluation.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+The reviewer read the research sources and checked decisions with a separately written reader. The publication package and full translations came later. This review did not authorize publication.
 
 <a name="ja"></a>
 
@@ -266,6 +290,18 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 検討者が最初の訂正の前後の違いを指摘し、改訂版の遷移数と指定値ごとの条件を再計算した。公開用コードの構成と翻訳全文はその後に作成した。この検討は公開承認とは別である。
 
+### [49 · プログラムの実行前に前提の抜けを見つけられるか](studies/49-preconditions/README.ja.md) · 2026-12-27
+
+当初の実行前検査と追加の反例を収録した。同じ経路を用いる Python と SQLite を比較し、未対応の表現は対象外とした。公開例では模擬プログラムの実行や利用者への効果測定は行わない。
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+設計担当が例の作成、実装、翻訳、自己点検を行った。同じ設定の別の検討者が研究版のプログラムと判定を照合した。公開用の実行前検査と翻訳全文は別の検査対象である。人による監修や利用者評価はない。
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+検討者は研究版のソースを読み、独自の解析器で判定を照合した。公開用の構成と翻訳全文はその後に作成した。この検討は公開承認とは別である。
+
 <a name="es"></a>
 
 ## Español · Registro de investigación
@@ -354,6 +390,18 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 El revisor señaló la importancia del momento de la primera corrección y volvió a calcular los recuentos de transiciones y las condiciones por valor asignado. El código para publicación y las traducciones completas se prepararon después. Esta revisión no autorizó la publicación.
 
+### [49 · ¿Puede detectarse una premisa omitida antes de ejecutar un programa?](studies/49-preconditions/README.es.md) · 2026-12-27
+
+Se incluyen los casos iniciales y los contraejemplos posteriores de la verificación previa. Python y SQLite usan las mismas rutas. Las construcciones no reconocidas quedan fuera de alcance. El ejemplo público no ejecuta los programas ni mide los efectos en usuarios.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+El responsable del diseño creó los ejemplos, implementó las comprobaciones, tradujo los textos y realizó la verificación interna. Otro revisor con la misma configuración cotejó los programas y las decisiones del estudio. El ejemplo para publicación y las traducciones completas se verifican por separado. No hubo revisión humana ni evaluación con usuarios.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+El revisor leyó los programas del estudio y cotejó las decisiones con un analizador propio. La versión para publicación y las traducciones completas se prepararon después. Esta revisión no autorizó la publicación.
+
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
@@ -441,3 +489,15 @@ O responsável pelo desenho do estudo criou os dados, implementou o experimento,
 Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 O revisor apontou a importância do momento da primeira correção e recalculou as contagens de transições e as condições por valor atribuído. A montagem do código para publicação e as traduções integrais vieram depois. Essa revisão não autorizou a publicação.
+
+### [49 · É possível detectar uma premissa omitida antes de executar o programa?](studies/49-preconditions/README.pt-BR.md) · 2026-12-27
+
+O exemplo reúne as verificações iniciais e os contraexemplos posteriores. Python e SQLite usam os mesmos caminhos. As construções não reconhecidas ficam fora do escopo. O exemplo público não executa os programas nem mede os efeitos sobre os usuários.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+O responsável pelo desenho do estudo criou os exemplos, implementou as verificações, traduziu os textos e realizou a conferência interna. Outro revisor com as mesmas configurações conferiu os programas e as decisões do estudo. O exemplo para publicação e as traduções integrais são verificados separadamente. Não houve revisão humana nem avaliação com usuários.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+O revisor leu os programas do estudo e conferiu as decisões com um analisador próprio. A versão para publicação e as traduções integrais foram preparadas depois. Essa revisão não autorizou a publicação.

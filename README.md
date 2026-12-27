@@ -71,6 +71,10 @@ Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
 
 정정을 허용하는 순서를 뒤집으면 같은 기록에서 서로 다른 답이 나올 수 있다. 연구 34는 첫 정정 전과 직후에 어떤 기록을 새 규칙으로 옮겨 쓸 수 있는지 비교한다.
 
+## [49 · 빠뜨린 전제를 실행 전에 찾을 수 있을까?](studies/49-preconditions/README.md)
+
+같은 프로그램도 연구 계획에 따라 빠진 검사가 있을 수 있다. 연구 49에서는 Python으로 작성한 검사기와 SQLite로 표현한 wom 설계 후보가 같은 누락을 찾았다. 두 방식 모두 읽지 못한 프로그램도 있었다.
+
 ## 관련 연구
 
 - [wom-research](https://github.com/MOW-Basoon/wom-research) · 사회과학 문헌의 주장을 여러 언어로 구현하고 비교한다.

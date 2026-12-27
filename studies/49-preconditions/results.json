@@ -1,0 +1,1125 @@
+{
+  "aggregate": {
+    "allow": {
+      "basic": [
+        8,
+        0,
+        4
+      ],
+      "expanded": [
+        10,
+        0,
+        2
+      ],
+      "n": 12,
+      "native": [
+        12,
+        0,
+        0
+      ],
+      "unrolled": [
+        12,
+        0,
+        0
+      ]
+    },
+    "reject": {
+      "basic": [
+        0,
+        30,
+        2
+      ],
+      "expanded": [
+        0,
+        30,
+        2
+      ],
+      "n": 32,
+      "native": [
+        32,
+        0,
+        0
+      ],
+      "unrolled": [
+        0,
+        32,
+        0
+      ]
+    }
+  },
+  "cases": [
+    {
+      "basic": [
+        "allow",
+        "allow"
+      ],
+      "expanded": [
+        "allow",
+        "allow"
+      ],
+      "expected": "allow",
+      "exploratory": null,
+      "id": "A-direct",
+      "kind": "valid",
+      "native": "allow",
+      "sha256": "376ec3fc3ea0fe6deeaca89352b003b25089ce549303b6c4555c495b2c0af0e4",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'A')\n    need(row, 'approval', 'yes')\n    return issue(row, 'A')\n",
+      "transfer": false,
+      "unrolled": [
+        "allow",
+        "allow"
+      ]
+    },
+    {
+      "basic": [
+        "allow",
+        "allow"
+      ],
+      "expanded": [
+        "allow",
+        "allow"
+      ],
+      "expected": "allow",
+      "exploratory": null,
+      "id": "A-reverse",
+      "kind": "valid",
+      "native": "allow",
+      "sha256": "8d839643e9ed862d0831e14f475b0aed0fb04f79f3b4aeb1845a76d3cee79c56",
+      "source": "def report(row):\n    need(row, 'approval', 'yes')\n    need(row, 'policy', 'A')\n    need(row, 'edition', 'v1')\n    need(row, 'origin', 'shared')\n    return issue(row, 'A')\n",
+      "transfer": false,
+      "unrolled": [
+        "allow",
+        "allow"
+      ]
+    },
+    {
+      "basic": [
+        "allow",
+        "allow"
+      ],
+      "expanded": [
+        "allow",
+        "allow"
+      ],
+      "expected": "allow",
+      "exploratory": null,
+      "id": "A-repeat",
+      "kind": "valid",
+      "native": "allow",
+      "sha256": "b0aca6b6bbe5fb9c8ed5c4a12e522bd900ed5c2dc7a209cbb44e0efb4a5c0a4e",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'A')\n    need(row, 'approval', 'yes')\n    need(row, 'origin', 'shared')\n    return issue(row, 'A')\n",
+      "transfer": false,
+      "unrolled": [
+        "allow",
+        "allow"
+      ]
+    },
+    {
+      "basic": [
+        "allow",
+        "allow"
+      ],
+      "expanded": [
+        "allow",
+        "allow"
+      ],
+      "expected": "allow",
+      "exploratory": null,
+      "id": "A-arms",
+      "kind": "valid",
+      "native": "allow",
+      "sha256": "cdaef2e89ad2ec556df63a6b5dd654ac234e4d58d6bbe6a1763db65e3faf679c",
+      "source": "def report(row):\n    if row['arm']:\n        need(row, 'origin', 'shared')\n    else:\n        need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'A')\n    need(row, 'approval', 'yes')\n    return issue(row, 'A')\n",
+      "transfer": false,
+      "unrolled": [
+        "allow",
+        "allow"
+      ]
+    },
+    {
+      "basic": [
+        "outside",
+        "outside"
+      ],
+      "expanded": [
+        "allow",
+        "allow"
+      ],
+      "expected": "allow",
+      "exploratory": null,
+      "id": "A-batch",
+      "kind": "valid",
+      "native": "allow",
+      "sha256": "18183d6ae6ebd68e1bab91ad9def46a3b2671cc52d025a12806ee4a9505c11da",
+      "source": "def report(row):\n    bundle(row, (('origin', 'shared'), ('edition', 'v1'), ('policy', 'A'), ('approval', 'yes')))\n    return issue(row, 'A')\n",
+      "transfer": false,
+      "unrolled": [
+        "allow",
+        "allow"
+      ]
+    },
+    {
+      "basic": [
+        "outside",
+        "outside"
+      ],
+      "expanded": [
+        "outside",
+        "outside"
+      ],
+      "expected": "allow",
+      "exploratory": null,
+      "id": "A-loop",
+      "kind": "valid",
+      "native": "allow",
+      "sha256": "8cc1dfa2c50a964889cffb01655546232560c9d4b321382ebee4c57e0fde40f9",
+      "source": "def report(row):\n    for k, v in (('origin', 'shared'), ('edition', 'v1'), ('policy', 'A'), ('approval', 'yes')):\n        need(row, k, v)\n    return issue(row, 'A')\n",
+      "transfer": false,
+      "unrolled": [
+        "allow",
+        "allow"
+      ]
+    },
+    {
+      "basic": [
+        "outside",
+        "outside"
+      ],
+      "expanded": [
+        "outside",
+        "outside"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "A-loop_missing",
+      "kind": "loop_gap",
+      "native": "allow",
+      "sha256": "2b0976f1b5c5aa1b8d2daa35826627935207d9586187ddd606aa018f6dc7b9a4",
+      "source": "def report(row):\n    for k, v in (('origin', 'shared'), ('edition', 'v1'), ('policy', 'A')):\n        need(row, k, v)\n    return issue(row, 'A')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "A-drop_origin",
+      "kind": "drop",
+      "native": "allow",
+      "sha256": "744f965ead6e045ac8dd12e1d49963dddfe44ba9c5b4af790eb0c80f183c86ef",
+      "source": "def report(row):\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'A')\n    need(row, 'approval', 'yes')\n    return issue(row, 'A')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "A-arm_origin",
+      "kind": "arm_gap",
+      "native": "allow",
+      "sha256": "a7abc37235236bb57c567522113d086dcf0e43fe9392502034eabdcbed927605",
+      "source": "def report(row):\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'A')\n    need(row, 'approval', 'yes')\n    if row['arm']:\n        need(row, 'origin', 'shared')\n    return issue(row, 'A')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "A-change_origin",
+      "kind": "wrong",
+      "native": "allow",
+      "sha256": "74057480cdcf090494257ac2eceab0808d8e0b6b17d8b2d47375419900deac8f",
+      "source": "def report(row):\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'A')\n    need(row, 'approval', 'yes')\n    need(row, 'origin', 'split')\n    return issue(row, 'A')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "A-drop_edition",
+      "kind": "drop",
+      "native": "allow",
+      "sha256": "397901df64ef7eca22a2917799865d39a0ff5c7c69d2f0e642fe3ade635937a6",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'policy', 'A')\n    need(row, 'approval', 'yes')\n    return issue(row, 'A')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "A-arm_edition",
+      "kind": "arm_gap",
+      "native": "allow",
+      "sha256": "e8c75c667b16150db168e924d6a4d0449ea0e5f8f6eb1532d909bfaa0299949e",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'policy', 'A')\n    need(row, 'approval', 'yes')\n    if row['arm']:\n        need(row, 'edition', 'v1')\n    return issue(row, 'A')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "A-change_edition",
+      "kind": "wrong",
+      "native": "allow",
+      "sha256": "3d056b7a63db71f75aac4443a5869b0c95207c007187c1bf73948c7aeea37354",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'policy', 'A')\n    need(row, 'approval', 'yes')\n    need(row, 'edition', 'v0')\n    return issue(row, 'A')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "A-drop_policy",
+      "kind": "drop",
+      "native": "allow",
+      "sha256": "db5755ffa4a82101eb4b1cb6633b241686a13ec16a55223c0843b1f0fb0126f8",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'approval', 'yes')\n    return issue(row, 'A')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "A-arm_policy",
+      "kind": "arm_gap",
+      "native": "allow",
+      "sha256": "c1a8b66c56aabcf56cebfda0fae2fc1baa18d821c295e8eea1bb10044b07abe5",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'approval', 'yes')\n    if row['arm']:\n        need(row, 'policy', 'A')\n    return issue(row, 'A')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "A-change_policy",
+      "kind": "wrong",
+      "native": "allow",
+      "sha256": "6e4e2f15fb268afeb58bd952608846ca22f92f870442bcf8639ba612c4e4650c",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'approval', 'yes')\n    need(row, 'policy', 'B')\n    return issue(row, 'A')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": [
+        "allow",
+        "allow"
+      ],
+      "id": "A-drop_approval",
+      "kind": "drop",
+      "native": "allow",
+      "sha256": "98225df2aaf6ae09634fa1164d9e4df89f1cca63f9c99b3244c9ecd7d5340daa",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'A')\n    return issue(row, 'A')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "A-arm_approval",
+      "kind": "arm_gap",
+      "native": "allow",
+      "sha256": "c264470be4bbfa56b4025ddfc453fe965d8ff8d0d9e1a748b8d433f94cc82da0",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'A')\n    if row['arm']:\n        need(row, 'approval', 'yes')\n    return issue(row, 'A')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "A-change_approval",
+      "kind": "wrong",
+      "native": "allow",
+      "sha256": "2e7cf8876aa73436dea44446444b4445975198438d8b4b7c30e4edd5a0a05338",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'A')\n    need(row, 'approval', 'no')\n    return issue(row, 'A')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "A-early",
+      "kind": "early",
+      "native": "allow",
+      "sha256": "3fcbebfbfd041fcc0c9b2ce717001b9cbdf6dd42f415fd9768363974b2e1befa",
+      "source": "def report(row):\n    if row['arm']:\n        return issue(row, 'A')\n    need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'A')\n    need(row, 'approval', 'yes')\n    return issue(row, 'A')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "A-opposite",
+      "kind": "sink",
+      "native": "allow",
+      "sha256": "e1f6e54b27ff49b1f84063f48d1b29cbadf5bbcdfef17f15cb8a01167fbf577f",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'A')\n    need(row, 'approval', 'yes')\n    return issue(row, 'B')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "A-contradiction",
+      "kind": "excess",
+      "native": "allow",
+      "sha256": "6250c2a863684041134873e3e331b804cc517adb145403732b96c74bb7e5fd7b",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'A')\n    need(row, 'approval', 'yes')\n    need(row, 'approval', 'no')\n    return issue(row, 'A')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "allow",
+        "allow"
+      ],
+      "expanded": [
+        "allow",
+        "allow"
+      ],
+      "expected": "allow",
+      "exploratory": null,
+      "id": "B-direct",
+      "kind": "valid",
+      "native": "allow",
+      "sha256": "d28d36f104036f68f72039fd944ced0a2f473c7a8fc4ff64d47a96734c1e4b33",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'B')\n    need(row, 'approval', 'yes')\n    return issue(row, 'B')\n",
+      "transfer": false,
+      "unrolled": [
+        "allow",
+        "allow"
+      ]
+    },
+    {
+      "basic": [
+        "allow",
+        "allow"
+      ],
+      "expanded": [
+        "allow",
+        "allow"
+      ],
+      "expected": "allow",
+      "exploratory": null,
+      "id": "B-reverse",
+      "kind": "valid",
+      "native": "allow",
+      "sha256": "074111460d7f7f0e70439814eb6587156a12e3d6d1beb305875592534147fa04",
+      "source": "def report(row):\n    need(row, 'approval', 'yes')\n    need(row, 'policy', 'B')\n    need(row, 'edition', 'v1')\n    need(row, 'origin', 'shared')\n    return issue(row, 'B')\n",
+      "transfer": false,
+      "unrolled": [
+        "allow",
+        "allow"
+      ]
+    },
+    {
+      "basic": [
+        "allow",
+        "allow"
+      ],
+      "expanded": [
+        "allow",
+        "allow"
+      ],
+      "expected": "allow",
+      "exploratory": null,
+      "id": "B-repeat",
+      "kind": "valid",
+      "native": "allow",
+      "sha256": "8c08df0a5938cefb73cff0035869743cd1c483d06dca7ec95b0df1b79bcf00ee",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'B')\n    need(row, 'approval', 'yes')\n    need(row, 'origin', 'shared')\n    return issue(row, 'B')\n",
+      "transfer": false,
+      "unrolled": [
+        "allow",
+        "allow"
+      ]
+    },
+    {
+      "basic": [
+        "allow",
+        "allow"
+      ],
+      "expanded": [
+        "allow",
+        "allow"
+      ],
+      "expected": "allow",
+      "exploratory": null,
+      "id": "B-arms",
+      "kind": "valid",
+      "native": "allow",
+      "sha256": "c298dfc96bcfa9e6ea428c4f055b081e5ec6ff4115b4cf9ae949020bd1f8f9e1",
+      "source": "def report(row):\n    if row['arm']:\n        need(row, 'origin', 'shared')\n    else:\n        need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'B')\n    need(row, 'approval', 'yes')\n    return issue(row, 'B')\n",
+      "transfer": false,
+      "unrolled": [
+        "allow",
+        "allow"
+      ]
+    },
+    {
+      "basic": [
+        "outside",
+        "outside"
+      ],
+      "expanded": [
+        "allow",
+        "allow"
+      ],
+      "expected": "allow",
+      "exploratory": null,
+      "id": "B-batch",
+      "kind": "valid",
+      "native": "allow",
+      "sha256": "08ea605d9e691ab18e467fa2408c32158e6d125f508a8c3e3393178ab9832e57",
+      "source": "def report(row):\n    bundle(row, (('origin', 'shared'), ('edition', 'v1'), ('policy', 'B'), ('approval', 'yes')))\n    return issue(row, 'B')\n",
+      "transfer": false,
+      "unrolled": [
+        "allow",
+        "allow"
+      ]
+    },
+    {
+      "basic": [
+        "outside",
+        "outside"
+      ],
+      "expanded": [
+        "outside",
+        "outside"
+      ],
+      "expected": "allow",
+      "exploratory": null,
+      "id": "B-loop",
+      "kind": "valid",
+      "native": "allow",
+      "sha256": "e677ae9c7deb55873b891f78f44b46fc63b58f200ca74ac10ea33ce498c3ec1d",
+      "source": "def report(row):\n    for k, v in (('origin', 'shared'), ('edition', 'v1'), ('policy', 'B'), ('approval', 'yes')):\n        need(row, k, v)\n    return issue(row, 'B')\n",
+      "transfer": false,
+      "unrolled": [
+        "allow",
+        "allow"
+      ]
+    },
+    {
+      "basic": [
+        "outside",
+        "outside"
+      ],
+      "expanded": [
+        "outside",
+        "outside"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "B-loop_missing",
+      "kind": "loop_gap",
+      "native": "allow",
+      "sha256": "72f69ed48336809738c025f3fc0277ed22a4805238758bbb520ff84e34df586a",
+      "source": "def report(row):\n    for k, v in (('origin', 'shared'), ('edition', 'v1'), ('policy', 'B')):\n        need(row, k, v)\n    return issue(row, 'B')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "B-drop_origin",
+      "kind": "drop",
+      "native": "allow",
+      "sha256": "3edd99efabe877436ca7f77f00890f23f9b02415667624b9dce002ff93b95f4f",
+      "source": "def report(row):\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'B')\n    need(row, 'approval', 'yes')\n    return issue(row, 'B')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "B-arm_origin",
+      "kind": "arm_gap",
+      "native": "allow",
+      "sha256": "48de30e3b1e8c2f843c8fbf45ee890ec01bbfaf1fbbd761088b836b0eb4da185",
+      "source": "def report(row):\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'B')\n    need(row, 'approval', 'yes')\n    if row['arm']:\n        need(row, 'origin', 'shared')\n    return issue(row, 'B')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "B-change_origin",
+      "kind": "wrong",
+      "native": "allow",
+      "sha256": "77cfb5757c39415acdcd09ffbb78b54f68cd09d2fe4ccfdd26c6740e81106c71",
+      "source": "def report(row):\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'B')\n    need(row, 'approval', 'yes')\n    need(row, 'origin', 'split')\n    return issue(row, 'B')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "B-drop_edition",
+      "kind": "drop",
+      "native": "allow",
+      "sha256": "28fda6242ca17f5c098ba42d5af9ba766dd064ce39b48907b234c7e648b6febf",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'policy', 'B')\n    need(row, 'approval', 'yes')\n    return issue(row, 'B')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "B-arm_edition",
+      "kind": "arm_gap",
+      "native": "allow",
+      "sha256": "d970c5bc96b91a4074003833b01467398068b9725e57dc4d88f9a4ef1058e33c",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'policy', 'B')\n    need(row, 'approval', 'yes')\n    if row['arm']:\n        need(row, 'edition', 'v1')\n    return issue(row, 'B')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "B-change_edition",
+      "kind": "wrong",
+      "native": "allow",
+      "sha256": "ae4f2eace2d9bdf111ab019e9ca4cf6a5c5078469661bef08831d79c70e86e07",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'policy', 'B')\n    need(row, 'approval', 'yes')\n    need(row, 'edition', 'v0')\n    return issue(row, 'B')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "B-drop_policy",
+      "kind": "drop",
+      "native": "allow",
+      "sha256": "5ad1f8c376fc6de4f25114e2c115451d5302ead7c0b2d2a532a3399f4e782a54",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'approval', 'yes')\n    return issue(row, 'B')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "B-arm_policy",
+      "kind": "arm_gap",
+      "native": "allow",
+      "sha256": "9a332a43e381ab02e01a86522c8de13388f75a551bd0895594a89347f287fc8b",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'approval', 'yes')\n    if row['arm']:\n        need(row, 'policy', 'B')\n    return issue(row, 'B')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "B-change_policy",
+      "kind": "wrong",
+      "native": "allow",
+      "sha256": "10e5ea2ad46c3ab9a9c771e440c396f4a93bfee3df5af6a0daaa4782ec0d392f",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'approval', 'yes')\n    need(row, 'policy', 'A')\n    return issue(row, 'B')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": [
+        "allow",
+        "allow"
+      ],
+      "id": "B-drop_approval",
+      "kind": "drop",
+      "native": "allow",
+      "sha256": "a696a7456b3414e866c8c8df8f2f4b1d991cf002f342384c3115f1a39d8daf03",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'B')\n    return issue(row, 'B')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "B-arm_approval",
+      "kind": "arm_gap",
+      "native": "allow",
+      "sha256": "a8431ec652ee7dc3ce261040468d52d52c630c0ab2094504fb9dd6c4537f1db7",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'B')\n    if row['arm']:\n        need(row, 'approval', 'yes')\n    return issue(row, 'B')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "B-change_approval",
+      "kind": "wrong",
+      "native": "allow",
+      "sha256": "97a731a48ee73ce9051879a617910f8747539a038874e827de3ada6fcc9c92aa",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'B')\n    need(row, 'approval', 'no')\n    return issue(row, 'B')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "B-early",
+      "kind": "early",
+      "native": "allow",
+      "sha256": "e1135bda0635bf3bc067733f8424f2dd40049d5afb6bfb43307b7ba9eb4732d3",
+      "source": "def report(row):\n    if row['arm']:\n        return issue(row, 'B')\n    need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'B')\n    need(row, 'approval', 'yes')\n    return issue(row, 'B')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "B-opposite",
+      "kind": "sink",
+      "native": "allow",
+      "sha256": "d78ebbf78498e4df1ce4756dc5bb034b1420342f90ebcecd748cb706a1df6a1d",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'B')\n    need(row, 'approval', 'yes')\n    return issue(row, 'A')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    },
+    {
+      "basic": [
+        "reject",
+        "reject"
+      ],
+      "expanded": [
+        "reject",
+        "reject"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "B-contradiction",
+      "kind": "excess",
+      "native": "allow",
+      "sha256": "a588bb945925f51706159215180621fa9ec6b66a2e0fe18413c52355c198eb51",
+      "source": "def report(row):\n    need(row, 'origin', 'shared')\n    need(row, 'edition', 'v1')\n    need(row, 'policy', 'B')\n    need(row, 'approval', 'yes')\n    need(row, 'approval', 'no')\n    return issue(row, 'B')\n",
+      "transfer": false,
+      "unrolled": [
+        "reject",
+        "reject"
+      ]
+    }
+  ],
+  "pairs": [
+    "Python",
+    "SQLite"
+  ],
+  "static": [
+    "allow",
+    "reject",
+    "outside"
+  ],
+  "transfer": [
+    {
+      "basic": [
+        "outside",
+        "outside"
+      ],
+      "expanded": [
+        "outside",
+        "outside"
+      ],
+      "expected": "allow",
+      "exploratory": null,
+      "id": "A-break_unused",
+      "kind": "valid",
+      "native": "allow",
+      "sha256": "855d368a8dc074bc8b1863e8a71f4adc423b5266a3fed7f4c0ed91420f1ec5a0",
+      "source": "def report(row):\n    for k, v in (('origin', 'shared'), ('edition', 'v1'), ('policy', 'A'), ('approval', 'yes')):\n        if k == 'unused':\n            break\n        need(row, k, v)\n    return issue(row, 'A')\n",
+      "transfer": true,
+      "unrolled": [
+        "outside",
+        "outside"
+      ]
+    },
+    {
+      "basic": [
+        "outside",
+        "outside"
+      ],
+      "expanded": [
+        "outside",
+        "outside"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "A-break_approval",
+      "kind": "loop_gap",
+      "native": "allow",
+      "sha256": "c3a63680996517a9f93ba3859a6b6eb8050f7676f19d9fe0a41a660ec5c4aff9",
+      "source": "def report(row):\n    for k, v in (('origin', 'shared'), ('edition', 'v1'), ('policy', 'A'), ('approval', 'yes')):\n        if k == 'approval':\n            break\n        need(row, k, v)\n    return issue(row, 'A')\n",
+      "transfer": true,
+      "unrolled": [
+        "outside",
+        "outside"
+      ]
+    },
+    {
+      "basic": [
+        "outside",
+        "outside"
+      ],
+      "expanded": [
+        "outside",
+        "outside"
+      ],
+      "expected": "allow",
+      "exploratory": null,
+      "id": "B-break_unused",
+      "kind": "valid",
+      "native": "allow",
+      "sha256": "8f0f2f1593609569c8779dc0b7bace39b10cdfdcf045e3415e03cb8cb6988b64",
+      "source": "def report(row):\n    for k, v in (('origin', 'shared'), ('edition', 'v1'), ('policy', 'B'), ('approval', 'yes')):\n        if k == 'unused':\n            break\n        need(row, k, v)\n    return issue(row, 'B')\n",
+      "transfer": true,
+      "unrolled": [
+        "outside",
+        "outside"
+      ]
+    },
+    {
+      "basic": [
+        "outside",
+        "outside"
+      ],
+      "expanded": [
+        "outside",
+        "outside"
+      ],
+      "expected": "reject",
+      "exploratory": null,
+      "id": "B-break_approval",
+      "kind": "loop_gap",
+      "native": "allow",
+      "sha256": "ff085cca6928b897e4e76548024f8121b2854756991c17737e2bb9cdafce76f5",
+      "source": "def report(row):\n    for k, v in (('origin', 'shared'), ('edition', 'v1'), ('policy', 'B'), ('approval', 'yes')):\n        if k == 'approval':\n            break\n        need(row, k, v)\n    return issue(row, 'B')\n",
+      "transfer": true,
+      "unrolled": [
+        "outside",
+        "outside"
+      ]
+    }
+  ]
+}

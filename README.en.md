@@ -71,6 +71,10 @@ Deleting a version number from the initial record during a temporary exclusion c
 
 Reversing the permitted order of corrections can produce two answers from the same record. Study 34 compares what can be transferred to a new rule before and just after the first correction.
 
+## [49 · Can we catch a missing premise before running a program?](studies/49-preconditions/README.en.md)
+
+Whether a check is missing depends on the research plan. In study 49 a Python checker and a candidate rule for wom expressed in SQLite detected the same omissions. Some programs were beyond the reach of both checkers.
+
 ## Related research
 
 - [wom-research](https://github.com/MOW-Basoon/wom-research) · Compares implementations of claims from the social science literature across programming languages.

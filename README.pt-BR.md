@@ -71,6 +71,10 @@ Apagar o número de uma versão do registro inicial durante uma exclusão tempor
 
 Inverter a ordem permitida das correções pode gerar duas respostas para o mesmo registro. O estudo 34 compara quais registros podem ser transferidos para uma nova regra antes e logo depois da primeira correção.
 
+## [49 · É possível detectar uma premissa omitida antes de executar o programa?](studies/49-preconditions/README.pt-BR.md)
+
+Saber se falta uma verificação depende do plano de pesquisa. No estudo 49, um verificador em Python e uma proposta de regras para wom expressa em SQLite detectaram as mesmas omissões. Alguns programas ficaram fora do alcance de ambos.
+
 ## Pesquisas relacionadas
 
 - [wom-research](https://github.com/MOW-Basoon/wom-research) · Compara implementações de afirmações da literatura em ciências sociais em diferentes linguagens de programação.

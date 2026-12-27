@@ -34,3 +34,7 @@ Read [the study](studies/31-restoration/README.en.md) and [claims.json](studies/
 ## Study 34
 
 Read [the study](studies/34-transition/README.en.md) and [claims.json](studies/34-transition/claims.json). Schema 1 maps each claim ID to JSON Pointer paths in [results.json](studies/34-transition/results.json). Verify the five SHA-256 entries. Run `python -X utf8 -B studies/34-transition/check.py` from the repository root with Python 3.12 and compare the entire JSON. Preserve the direction of each permission and distinguish before from after the first correction. No additional packages or network access are needed.
+
+## Study 49
+
+Read [the study](studies/49-preconditions/README.en.md) and [claims.json](studies/49-preconditions/claims.json). Schema 1 links claims to JSON Pointer paths in [results.json](studies/49-preconditions/results.json). Verify the three SHA-256 entries. Run `python -X utf8 -B studies/49-preconditions/check.py` from the repository root with Python 3.12 and compare the complete output. Only the fixed generator is in scope. Do not execute the generated examples. Keep unsupported cases distinct from detected defects. Both checks share a path reader. No additional packages or network access are needed.

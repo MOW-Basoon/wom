@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "study": "49-preconditions",
+  "revision": 1,
+  "source": "synthetic",
+  "entry": "check.py",
+  "checksums": {
+    "check.py": "218176ae9af6c581dcdc32822e242ffeb225be9f1f3405aadb9023843af5611c",
+    "rules.sql": "24582b93a28f9a6fc46d9d201d67679296b32e439851c666acad520a92c7d3bb",
+    "results.json": "3af76656626a046331403f024d0c798a0d88883cc53a3af10024b5b342ca7be9"
+  },
+  "claims": [
+    {
+      "id": "49.1",
+      "expected_paths": [
+        "/cases/16",
+        "/cases/38"
+      ]
+    },
+    {
+      "id": "49.2",
+      "expected_paths": [
+        "/aggregate/allow",
+        "/aggregate/reject"
+      ]
+    },
+    {
+      "id": "49.3",
+      "expected_paths": [
+        "/transfer"
+      ]
+    }
+  ]
+}

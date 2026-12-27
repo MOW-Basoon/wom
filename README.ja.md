@@ -71,6 +71,10 @@ Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
 
 許可される訂正の順序を逆にすると、同じ記録から異なる答えが生じうる。研究 34 では、最初の訂正の前と直後で、どの記録を新しい規則に移せるかを比較する。
 
+## [49 · プログラムの実行前に前提の抜けを見つけられるか](studies/49-preconditions/README.ja.md)
+
+どの確認が欠けているかは研究計画によって変わる。研究 49 では、Python の検査器と SQLite で表現した wom の規則案が同じ抜けを検出した。両方とも読み取れないプログラムもあった。
+
 ## 関連研究
 
 - [wom-research](https://github.com/MOW-Basoon/wom-research) · 社会科学の文献における主張を複数のプログラミング言語で実装し、比較する。

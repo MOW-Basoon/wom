@@ -75,6 +75,10 @@ Reversing the permitted order of corrections can produce two answers from the sa
 
 Whether a check is missing depends on the research plan. In study 49 a Python checker and a candidate rule for wom expressed in SQLite detected the same omissions. Some programs were beyond the reach of both checkers.
 
+## [67–75 · What can we ask in advance and verify later?](studies/67-75/README.en.md)
+
+Can we reuse a finding after a correction? Its supporting records can change even when its value stays the same. And each pair of answers can be plausible without all three fitting together. We test both issues with simulated disclosure policies and nominations.
+
 ## Related research
 
 - [wom-research](https://github.com/MOW-Basoon/wom-research) · Compares implementations of claims from the social science literature across programming languages.

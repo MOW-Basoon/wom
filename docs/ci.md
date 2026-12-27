@@ -14,7 +14,7 @@
 python -X utf8 -B tools/verify_public.py all
 ```
 
-`metadata`는 소스 구문, 다섯 언어의 문서 구성과 내부 링크, 예제 색인과 연구별 결과 위치, 파일 지문을 검사한다. `examples`는 예제 02·03·04를 실행하고 04의 기본·전체 계산, 항목 대조와 저장된 보고서를 확인한다. `studies`는 연구 04–06의 Python·SQLite·JavaScript 비교를 실행하고 31·34·49의 전체 출력과 저장값을 대조한다.
+`metadata`는 소스 구문, 다섯 언어의 문서 구성과 내부 링크, 예제 색인과 연구별 결과 위치, 파일 지문을 검사한다. `examples`는 예제 02·03·04를 실행하고 04의 기본·전체 계산, 항목 대조와 저장된 보고서를 확인한다. `studies`는 연구 04–06의 Python·SQLite·JavaScript 비교를 실행하고 31·34·49·67–75의 전체 출력과 저장값을 대조한다.
 
 공개 저장소의 `main`으로 보내는 PR과 `main` 푸시가 대상이다. 검사 실패 시 종료 코드는 0이 아니다. 생략·취소된 실행으로는 재현을 확인할 수 없다. 일부 표의 숫자를 대조한다. 번역 의미, 외부 출처, 실제 조사 결과의 타당성은 별도 검토가 필요하다.
 
@@ -32,7 +32,7 @@ Run from the repository root with Python 3.12, SQLite from the standard library 
 python -X utf8 -B tools/verify_public.py all
 ```
 
-`metadata` checks source syntax, document structure and local links across five languages, example indexes, study result paths and file hashes. `examples` runs examples 02, 03 and 04, including the core and full calculations for 04, field comparisons and a check against the saved report. `studies` runs the Python, SQLite and JavaScript comparison in studies 04–06 and compares the full output of 31, 34 and 49 with the saved results.
+`metadata` checks source syntax, document structure and local links across five languages, example indexes, study result paths and file hashes. `examples` runs examples 02, 03 and 04, including the core and full calculations for 04, field comparisons and a check against the saved report. `studies` runs the Python, SQLite and JavaScript comparison in studies 04–06 and compares the full output of 31, 34, 49 and 67–75 with the saved results.
 
 Checks run on pull requests targeting `main` and pushes to `main` in the public repository. Failures exit with a nonzero status. Skipped or cancelled runs cannot confirm reproduction. The checks compare numbers in selected tables. Translation accuracy, external sources and the validity of real survey results need separate review.
 
@@ -50,7 +50,7 @@ The implementer wrote the checks and the five language editions and tested valid
 python -X utf8 -B tools/verify_public.py all
 ```
 
-`metadata` はソースの構文、各言語版の文書構成と内部リンク、事例の索引、研究結果の参照先とファイルのハッシュ値を検査する。`examples` は事例 02・03・04 を実行し、04 の基本計算と全計算、項目別の比較、保存した報告との照合を行う。`studies` は研究 04–06 で Python・SQLite・JavaScript を比較し、31・34・49 の出力全体を保存した結果と照合する。
+`metadata` はソースの構文、各言語版の文書構成と内部リンク、事例の索引、研究結果の参照先とファイルのハッシュ値を検査する。`examples` は事例 02・03・04 を実行し、04 の基本計算と全計算、項目別の比較、保存した報告との照合を行う。`studies` は研究 04–06 で Python・SQLite・JavaScript を比較し、31・34・49・67–75 の出力全体を保存した結果と照合する。
 
 公開リポジトリの `main` 宛てのプルリクエストと `main` へのプッシュが対象である。検査に失敗すると終了コードは 0 以外になる。スキップや中止の場合、再現は確認できない。一部の表の数値を照合する。翻訳の意味、外部資料、実際の調査結果の妥当性は別途確認する必要がある。
 
@@ -68,7 +68,7 @@ Ejecute el comando desde la raíz del repositorio con Python 3.12, SQLite de la 
 python -X utf8 -B tools/verify_public.py all
 ```
 
-`metadata` comprueba la sintaxis del código, la estructura y los enlaces internos de las cinco versiones, los índices de ejemplos, las rutas de los resultados y las sumas de comprobación. `examples` ejecuta los ejemplos 02, 03 y 04, incluidos los cálculos básicos y completos de 04, la comparación por campos y el cotejo con el informe guardado. `studies` compara Python, SQLite y JavaScript en los estudios 04–06 y coteja toda la salida de 31, 34 y 49 con los resultados guardados.
+`metadata` comprueba la sintaxis del código, la estructura y los enlaces internos de las cinco versiones, los índices de ejemplos, las rutas de los resultados y las sumas de comprobación. `examples` ejecuta los ejemplos 02, 03 y 04, incluidos los cálculos básicos y completos de 04, la comparación por campos y el cotejo con el informe guardado. `studies` compara Python, SQLite y JavaScript en los estudios 04–06 y coteja toda la salida de 31, 34, 49 y 67–75 con los resultados guardados.
 
 Se ejecuta en las solicitudes de incorporación dirigidas a `main` y en los envíos a `main` del repositorio público. Los fallos dan un código de salida distinto de 0. Las ejecuciones omitidas o canceladas no confirman la reproducción. Se cotejan cifras en algunas tablas. La fidelidad de las traducciones, las fuentes externas y la validez de resultados de encuestas reales requieren otra revisión.
 
@@ -86,7 +86,7 @@ Execute o comando na raiz do repositório com Python 3.12, SQLite da biblioteca 
 python -X utf8 -B tools/verify_public.py all
 ```
 
-`metadata` verifica a sintaxe do código, a estrutura e os links internos das cinco versões, os índices de exemplos, os caminhos dos resultados e as somas de verificação. `examples` executa os exemplos 02, 03 e 04, incluindo os cálculos básicos e completos de 04, a comparação por campo e a conferência com o relatório salvo. `studies` compara Python, SQLite e JavaScript nos estudos 04–06 e confere a saída completa de 31, 34 e 49 com os resultados salvos.
+`metadata` verifica a sintaxe do código, a estrutura e os links internos das cinco versões, os índices de exemplos, os caminhos dos resultados e as somas de verificação. `examples` executa os exemplos 02, 03 e 04, incluindo os cálculos básicos e completos de 04, a comparação por campo e a conferência com o relatório salvo. `studies` compara Python, SQLite e JavaScript nos estudos 04–06 e confere a saída completa de 31, 34, 49 e 67–75 com os resultados salvos.
 
 As verificações são executadas nas solicitações de integração destinadas à `main` e nos envios à `main` do repositório público. Falhas geram um código de saída diferente de 0. Execuções ignoradas ou canceladas não confirmam a reprodução. São comparados os números de algumas tabelas. A fidelidade das traduções, as fontes externas e a validade dos resultados de pesquisas reais exigem análise separada.
 

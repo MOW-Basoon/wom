@@ -128,6 +128,18 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 검토자가 연구판의 소스를 읽고 별도 판독기로 판정을 대조했다. 공개용 구성과 번역 전문은 그 뒤에 작성했다. 이 검토는 공개 승인과 별개다.
 
+### [67–75 · 미리 물어볼 수 있는 것과 나중에 확인할 수 있는 것](studies/67-75/README.md) · 2026-12-27
+
+한 번의 실행으로 원래 판정표와 누락 대조를 재현하고, 지목 조사에서 근거 선택·철회·열람 조건과 공동 판정을 비교한다. 같은 입력을 쓰는 부분을 통합하고 67의 모호한 예 선택과 분기 방향을 명시했다.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+설계·구현·다섯 언어 초안·자체 검사와 동일 모델의 별도 대화 검토는 담당을 나눴다. 별도 검토는 기존 계산과 67의 정정을 확인했다. 이 묶음의 실행부와 안내도 같은 설정의 별도 검토 대상이다.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+기존 실험과 요약을 읽고 주요 수치를 별도 계산했다. 새 통합 실행부와 다섯 언어 전문은 당시 검토 범위 밖이다. 사람 감수는 없었다.
+
 <a name="en"></a>
 
 ## English · Research record
@@ -253,6 +265,18 @@ The designer wrote the examples, implemented the checks, translated the text and
 Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 The reviewer read the research sources and checked decisions with a separately written reader. The publication package and full translations came later. This review did not authorize publication.
+
+### [67–75 · What can we ask in advance and verify later?](studies/67-75/README.en.md) · 2026-12-27
+
+One run reproduces the policy table and missing-reply comparisons, then examines evidence selection, withdrawal, visibility and joint verdicts in nomination surveys. We combined common inputs and made the selection of ambiguous examples and split direction in 67 explicit.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+One session handled design, implementation, drafts in five languages and self-checks. A separate session with the same model reviewed the underlying calculations and the correction to 67. The combined entry point and guide are in scope for a separate review with the same settings.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+Reviewed the underlying experiments and summaries and independently recalculated key results. That review did not cover the new combined runner or the five full texts. No human review.
 
 <a name="ja"></a>
 
@@ -380,6 +404,18 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 検討者は研究版のソースを読み、独自の解析器で判定を照合した。公開用の構成と翻訳全文はその後に作成した。この検討は公開承認とは別である。
 
+### [67–75 · 事前に尋ねられることと後から確認できること](studies/67-75/README.ja.md) · 2026-12-27
+
+一度の実行で元の判定表と欠落時の比較を再現し、指名調査での根拠選択、撤回、閲覧条件と同時判定を検討する。共通の入力をまとめ、67の曖昧な例の選び方と分岐の方向を明記した。
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+設計、実装、五言語の草稿と自己検査を担当した。別の対話で同じモデルが元の計算と67の訂正を検討した。 今回の統合実行部と説明も同じ設定による別途の検証の対象とした。
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+元の実験と要約を読み、主要な数値を別途再計算した。新たな統合実行部と五言語の全文はその検討範囲外である。人による監修はない。
+
 <a name="es"></a>
 
 ## Español · Registro de investigación
@@ -506,6 +542,18 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 El revisor leyó los programas del estudio y cotejó las decisiones con un analizador propio. La versión para publicación y las traducciones completas se prepararon después. Esta revisión no autorizó la publicación.
 
+### [67–75 · Qué preguntar de antemano y qué verificar después](studies/67-75/README.es.md) · 2026-12-27
+
+Una ejecución reproduce la tabla de decisiones y la comparación ante respuestas ausentes y examina la selección de evidencias, la retirada, la visibilidad y los dictámenes conjuntos en encuestas de nominación. Se unificaron entradas comunes y se explicitó la elección de ejemplos ambiguos y la dirección de las ramas en 67.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+Una sesión se encargó del diseño, la implementación, los borradores en cinco idiomas y la autoverificación. Otra sesión del mismo modelo revisó los cálculos originales y la corrección de 67. El programa de entrada integrado y la guía también se someten a una revisión separada con la misma configuración.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+Revisó los experimentos y resúmenes originales y recalculó por separado los resultados principales. Esa revisión no abarcó el nuevo programa de ejecución conjunta ni los cinco textos íntegros. No hubo revisión humana.
+
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
@@ -631,3 +679,15 @@ O responsável pelo desenho do estudo criou os exemplos, implementou as verifica
 Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 O revisor leu os programas do estudo e conferiu as decisões com um analisador próprio. A versão para publicação e as traduções integrais foram preparadas depois. Essa revisão não autorizou a publicação.
+
+### [67–75 · O que perguntar de antemão e o que conferir depois](studies/67-75/README.pt-BR.md) · 2026-12-27
+
+Uma execução reproduz a tabela de decisões e a comparação de respostas ausentes e examina a seleção de evidências, a retirada, a visibilidade e as conclusões conjuntas nas pesquisas de indicação. Reunimos entradas comuns e explicitamos a seleção de exemplos ambíguos e a direção dos ramos em 67.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+Uma sessão realizou o desenho do estudo, a implementação, os rascunhos em cinco idiomas e a autoverificação. Outra sessão do mesmo modelo revisou os cálculos originais e a correção de 67. O programa de entrada integrado e o guia também são objeto de revisão separada com a mesma configuração.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+Revisou os experimentos e resumos originais e recalculou separadamente os principais resultados. A revisão não abrangeu o novo programa de execução conjunta nem os cinco textos integrais. Não houve revisão humana.

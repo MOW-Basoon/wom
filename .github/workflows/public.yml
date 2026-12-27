@@ -27,7 +27,7 @@ jobs:
         run: /usr/bin/python3 -X utf8 -B tools/verify_public.py metadata
       - name: Reproduce examples 02, 03 and 04, including the full panel and report
         run: /usr/bin/python3 -X utf8 -B tools/verify_public.py examples
-      - name: Reproduce studies 04–06, 31, 34 and 49 with Python, SQLite and Node.js
+      - name: Reproduce studies 04–06, 31, 34, 49 and 67–75 with Python, SQLite and Node.js
         run: /usr/bin/python3 -X utf8 -B tools/verify_public.py studies
       - name: Confirm tracked files are unchanged
         run: git diff --exit-code HEAD --

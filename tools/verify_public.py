@@ -23,7 +23,44 @@ TARGETS = {
     "49-preconditions": [["/cases/16", "/cases/38"], ["/aggregate/allow", "/aggregate/reject"], ["/transfer"]],
 }
 EXAMPLES = ("examples/02-evidence", "examples/03-corrections", PANEL)
-GROUPS = (*EXAMPLES, COMPARISON, *("studies/" + name for name in INDEXED))
+SERIES = "studies/67-75"
+SERIES_FIELDS = {
+    "67": ("profiles/0", "profiles/1"),
+    "68": ("contexts/0", "contexts/1"),
+    "69": ("counts", "rows"),
+    "70": ("totals", "grouped"),
+    "70-cost": ("histogram", "pivot", "expanded"),
+    "71": ("classes", "withdraw_A"),
+    "72": ("groups", "controls"),
+    "73": ("totals", "examples"),
+    "74": ("counts", "rule_rejections"),
+    "75": ("known", "examples", "controls"),
+}
+GROUPS = (*EXAMPLES, COMPARISON, *("studies/" + name for name in INDEXED), SERIES)
+
+
+def series_index():
+    folder = Path(SERIES)
+    spec = parse(folder / "claims.json")
+    require(type(spec["schema"]) is int and spec["schema"] == 1 and spec["study"] == folder.name
+            and spec["entry"] == "check.py" and spec["source"] == "synthetic", SERIES)
+    files = {p.relative_to(ROOT / folder).as_posix() for p in (ROOT / folder).rglob("*")
+             if p.is_file() and p.suffix in (".py", ".sql")}
+    require(set(spec["checksums"]) == files | {"results.json"}, SERIES)
+    for name, pin in spec["checksums"].items():
+        require(sha(folder / name) == pin, name)
+    data = parse(folder / "results.json")
+    require(set(data) == set(SERIES_FIELDS), SERIES)
+    count = 0
+    for claim, (key, suffixes) in zip(spec["claims"], SERIES_FIELDS.items(), strict=True):
+        program = "policies.py" if key in ("67", "68") else f"study-{key}/check.py"
+        if key == "70-cost":
+            program = "study-70-cost/compare.py"
+        paths = [f"/{key}/{tail}" for tail in suffixes]
+        require(claim == {"id": key, "expected_paths": paths, "program": program}, key)
+        require(program in files and all(pointer(data, p) is not None for p in paths), key)
+        count += len(paths)
+    print(f"67-75: {len(spec['claims'])} entries, {count} result pointers")
 
 
 def require(condition, message):
@@ -143,7 +180,8 @@ def documents():
         require(tuple(parts[1::2]) == LANGS and all(s.strip() for s in parts[2::2]), name)
     actual = {p.parent.relative_to(ROOT).as_posix() for root in ("examples", "studies")
               for p in (ROOT / root).rglob("check.py")}
-    require(actual == set(GROUPS), "Check the list of public examples and studies")
+    nested = {f"{SERIES}/study-{i}" for i in range(69, 76)}
+    require(actual == set(GROUPS) | nested, "Check the list of public examples and studies")
     for group in (".", *GROUPS):
         versions = [read(Path(group) / name) for name in EDITIONS]
         for name, text in zip(EDITIONS, versions):
@@ -158,7 +196,7 @@ def documents():
         if group in EXAMPLES:
             digits = [sorted(re.findall("[0-9]{2,}", s)) for s in versions]
             require(all(ns == digits[0] for ns in digits), f"Multi-digit numbers differ: {group}")
-        if group.split("/")[-1] in INDEXED:
+        if group == SERIES or group.split("/")[-1] in INDEXED:
             numbers = [re.findall("[0-9]+", text) for text in versions]
             require(all(ns == numbers[0] for ns in numbers), f"Numbers differ: {group}")
     require('repository-code: "https://github.com/MOW-Basoon/wom"' in read("CITATION.cff"), "citation")
@@ -172,6 +210,7 @@ def metadata():
     subprocess.run(["node", "--check", "studies/04-06/receiver.mjs"], cwd=ROOT, check=True)
     documents()
     indexes()
+    series_index()
 
 
 def run(script, *args):
@@ -200,7 +239,12 @@ def studies():
     for name in INDEXED:
         folder = f"studies/{name}"
         require(run(folder + "/check.py") == read(folder + "/results.json"), name)
-    print("Studies 04-06 and all three saved results match")
+    series()
+    print("Studies 04-06, 31, 34, 49 and 67-75 match")
+
+
+def series():
+    require(run(SERIES + "/check.py") == read(SERIES + "/results.json"), SERIES)
 
 
 if __name__ == "__main__":

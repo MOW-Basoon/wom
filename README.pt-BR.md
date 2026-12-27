@@ -75,6 +75,10 @@ Inverter a ordem permitida das correções pode gerar duas respostas para o mesm
 
 Saber se falta uma verificação depende do plano de pesquisa. No estudo 49, um verificador em Python e uma proposta de regras para wom expressa em SQLite detectaram as mesmas omissões. Alguns programas ficaram fora do alcance de ambos.
 
+## [67–75 · O que perguntar de antemão e o que conferir depois](studies/67-75/README.pt-BR.md)
+
+É possível reutilizar uma conclusão após uma correção? Seus fundamentos podem mudar mesmo quando o resultado permanece igual. Além disso, cada par de respostas pode ser compatível sem que as três o sejam ao mesmo tempo. Examinamos essas questões com regras de comunicação e pesquisas de indicação simuladas.
+
 ## Pesquisas relacionadas
 
 - [wom-research](https://github.com/MOW-Basoon/wom-research) · Compara implementações de afirmações da literatura em ciências sociais em diferentes linguagens de programação.

@@ -42,3 +42,7 @@ Read [the study](studies/49-preconditions/README.en.md) and [claims.json](studie
 ## Public checks
 
 Run `python -X utf8 -B tools/verify_public.py all` from the repository root. Read [the scope](docs/ci.md#en) and keep the indexes and saved results aligned. When adding an example or study, include it in the reproduction checks.
+
+## Studies 67–75
+
+Start with the [research note](studies/67-75/README.en.md) and [claims.json](studies/67-75/claims.json). In schema 1 each id has a program and JSON Pointer paths into [results.json](studies/67-75/results.json). Source file SHA-256 values refer to LF checkouts. Verify trusted revision and inputs separately. Run `python -X utf8 -B studies/67-75/check.py` from the repository root using Python 3.12 with SQLite. The entry point runs the ten calculations locally. Only the combined entry point compares all recomputed results before printing JSON. LF and CRLF are equivalent for the results file. A missing or different result returns exit status 1. Intermediate results 69, 70 and 70-cost are also inputs to subsequent checks. Distinguish a missing reply from a wrong one, a finding from its citations and a withheld verdict from uncertainty about a verdict. No new syntax or compiler is specified.

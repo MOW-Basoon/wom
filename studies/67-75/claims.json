@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "study": "67-75",
+  "revision": 1,
+  "source": "synthetic",
+  "entry": "check.py",
+  "checksums": {
+    "check.py": "bbcf0bffe709c89b417c853994ef67d839665cd02f20538d6cbc4de0fc2a1571",
+    "checked07.py": "fff3d76fcd8b7f5788aaa4e2e142f3008c36e1e57b1d6dd2aadf06beddb7595f",
+    "clients07.py": "6bf550fd3774f55d0c25b382aac42da869d79a5f34eeba35b5d6d3bc0344b615",
+    "evidence07.py": "4ebe8dbb3b72090ec972d00c8f81e87d6be854efb666726e0947c2ae41f4d31e",
+    "loss.sql": "242272ad725341acb6296ee6e6c520002208718616470febb935e39ce345780f",
+    "partitions.sql": "975ecd9c35302d7c5e38b31c4dbd408666f6b04e87061f9bf56b669cc7b43b07",
+    "policies.py": "5e232b2fca53650a722407375571c505f0974c12aa5e1dceabaaed18c9485a06",
+    "questions.sql": "550f97c1e3fef1f96a60acddc03d524ef95bed1ccd4c76c04c66c024f7e35ea7",
+    "results.json": "451644ac5eeeb1512d9e4c5ddc468137ddd3f79208668fe6da4cedb99ab5f996",
+    "study-69/check.py": "8bcdf6c3ce5b0530f1b73fa4752442f68b6914af5935bce5e61d669facbb6fd5",
+    "study-69/conditions.sql": "ddde885bac0ebfc653b1f726f836b86fae67d36397eb5da831930881cb9592aa",
+    "study-70/check.py": "7fbfcb1aa6fb5d3acd522cd36bacf2e62bcde33edc9a9d4abfe1b1dce08eff6a",
+    "study-70/rebind.py": "342e8268baa83a764f3f25a2d28cdf08070adcbc899bab427da47176aca65569",
+    "study-70/reuse.sql": "dc409f65b04f8d17a510f6766ab1083c6f50c945833a36cfae4b8c92a19d67e5",
+    "study-70-cost/compare.py": "1433f6aa459551d69aa5262e8c3173b5fa98d9ba5f07b1e7b42e7836561b5327",
+    "study-70-cost/compare.sql": "1cd70c791fa6aa15f824664f6e8c3af464ed8db71fa88e1fc3623ab946a392dc",
+    "study-71/check.py": "b394ae30cf764a2d26e7829ede7472a74a6e4e154af7c43bca5b2b06c7791c0c",
+    "study-71/check.sql": "21e0ae43c7e9807dd1151e21d01730d4d3fc01c8cd6a855b27cd21654ba4a2b3",
+    "study-71/model.py": "97804dca37718181e8fa9366650ddfd545f1b73545269920c73bce47bb5b149d",
+    "study-72/check.py": "64424515b5a5b200eb56e4c5ff2a0d5ef5a843ea32b84fd098732175a3799007",
+    "study-72/rights.sql": "7b059d4ee68197bc6fccb3a880934b7ec05817d5628a8f70b87e718ac841d8ea",
+    "study-73/check.py": "26142b9b5a3c563ac8251aa16d03ae3af0b73e489f80b1e1a7bb40f3ee7f21c3",
+    "study-73/views.sql": "5b980a72538bd49f550aac38af4957fe0c20db4c0b3b8ee918cc413b605d71a8",
+    "study-74/bundle.sql": "a68b2dc9eb4ec74e88ce43d040105265ac0fb5d2a76e9bf7855eb24a768d464d",
+    "study-74/check.py": "a2995a02415d15a55f58d8a0a93b0a15bdb4d72ecffd839df6a990ce60b6c93c",
+    "study-75/check.py": "c5e1a4dee7217e98b7d96fea3a8eb8419052eaef841087d0bfccbf66b3f3010e",
+    "study-75/gate.sql": "9a106352d2028c240ba6b13e9e256535285249a1ee9050f3db0384457c051ec3"
+  },
+  "claims": [
+    {
+      "id": "67",
+      "expected_paths": [
+        "/67/profiles/0",
+        "/67/profiles/1"
+      ],
+      "program": "policies.py"
+    },
+    {
+      "id": "68",
+      "expected_paths": [
+        "/68/contexts/0",
+        "/68/contexts/1"
+      ],
+      "program": "policies.py"
+    },
+    {
+      "id": "69",
+      "expected_paths": [
+        "/69/counts",
+        "/69/rows"
+      ],
+      "program": "study-69/check.py"
+    },
+    {
+      "id": "70",
+      "expected_paths": [
+        "/70/totals",
+        "/70/grouped"
+      ],
+      "program": "study-70/check.py"
+    },
+    {
+      "id": "70-cost",
+      "expected_paths": [
+        "/70-cost/histogram",
+        "/70-cost/pivot",
+        "/70-cost/expanded"
+      ],
+      "program": "study-70-cost/compare.py"
+    },
+    {
+      "id": "71",
+      "expected_paths": [
+        "/71/classes",
+        "/71/withdraw_A"
+      ],
+      "program": "study-71/check.py"
+    },
+    {
+      "id": "72",
+      "expected_paths": [
+        "/72/groups",
+        "/72/controls"
+      ],
+      "program": "study-72/check.py"
+    },
+    {
+      "id": "73",
+      "expected_paths": [
+        "/73/totals",
+        "/73/examples"
+      ],
+      "program": "study-73/check.py"
+    },
+    {
+      "id": "74",
+      "expected_paths": [
+        "/74/counts",
+        "/74/rule_rejections"
+      ],
+      "program": "study-74/check.py"
+    },
+    {
+      "id": "75",
+      "expected_paths": [
+        "/75/known",
+        "/75/examples",
+        "/75/controls"
+      ],
+      "program": "study-75/check.py"
+    }
+  ]
+}

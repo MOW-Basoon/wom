@@ -22,3 +22,7 @@ Check [the design note](docs/design.md#en) against the [reference example](https
 ## Reproducing examples 02 and 03
 
 Use [claims.tsv](examples/claims.tsv) from the repository root. Version 1 is UTF-8 TSV with a header, one claim per row and no missing fields. Use the claim ID and the numbered item in the matching example README. The module column names the function in the source file. Input and assumptions describe the fixed synthetic case. Run the execute column with Python 3.12 and assertions enabled. Compare its output with the expected result and the limit in the same row. The SHA-256 identifies the script bytes. A failed assertion means the expected behavior was not reproduced. No external data or packages are required. Keep the scope and review history in [RESEARCH](RESEARCH.md#en). Cite [wom contributors](CITATION.cff), example ID and commit.
+
+## Reproducing example 04
+
+[Panel claims](examples/04-panel/claims.tsv) uses the same ten fields as the earlier index. Here module is the script containing the calculation. Its bytes are identified by sha256. Run execute from the repository root with Python 3.12 and SQLite available through the standard library. The basic command ends with `04 core OK`, the full one with `04 full OK`. See the [supplement](examples/04-panel/REPORT.md#en) for the distinction between field counts and reports. The simulated data and programs are local to this example.

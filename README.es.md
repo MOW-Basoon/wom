@@ -33,6 +33,20 @@ Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
 
 Otro revisor recalculó los resultados principales de los borradores anteriores de 02 y 03 y cotejó las cinco versiones de 03. La integración y los cambios de redacción son posteriores a esa revisión. No hubo revisión académica ni lingüística por personas, ni estudios con usuarios.
 
+## [04 · ¿Cuándo exige una nueva consulta un identificador en blanco?](examples/04-panel/README.es.md)
+
+Tras una corrección, ¿cuándo hay que volver a comprobar el enlace entre registros o los dos códigos de «sí»? Una encuesta ficticia distingue las consultas necesarias para confirmar el aumento de las que permiten cuantificarlo.
+
+[Comprobaciones compartidas](examples/04-panel/REPORT.md#es) · [Índice de afirmaciones](examples/04-panel/claims.tsv) · [check.py](examples/04-panel/check.py)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+El investigador definió las preguntas y el alcance. El responsable del diseño creó los datos simulados y los programas y cotejó íntegramente el texto principal y el suplemento en los cinco idiomas. Otro revisor con la misma configuración se encarga de la reproducción y el cotejo documental en la edición integrada.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+En el borrador anterior, este revisor recalculó la primera tabla y cotejó las definiciones, esa tabla y su primera interpretación en los cinco idiomas. Solo leyó íntegramente las secciones restantes y el suplemento en coreano. No hubo revisión académica ni lingüística por personas, ni evaluación con usuarios. La sintaxis de wom sigue abierta.
+
 ## [04–06 · ¿Qué supuestos puede comprobar un programa?](studies/04-06/README.es.md)
 
 ¿Qué conclusiones hay que revisar si cambia la codificación o llega una respuesta tardía? Usamos datos sintéticos para estudiar la transmisión de supuestos, la posibilidad de que varias condiciones de nominación se cumplan a la vez y la verificación de códigos.

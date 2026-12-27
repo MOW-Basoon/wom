@@ -33,6 +33,20 @@ Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
 
 Outro revisor recalculou os principais resultados dos rascunhos anteriores de 02 e 03 e comparou as cinco versões de 03. A integração e os ajustes de redação vieram após essa revisão. Não houve revisão acadêmica nem linguística por pessoas, nem avaliação com usuários.
 
+## [04 · Quando um identificador em branco exige nova consulta?](examples/04-panel/README.pt-BR.md)
+
+Após uma correção, quando é preciso conferir novamente o vínculo entre registros ou os dois códigos de “sim”? Uma pesquisa fictícia distingue as verificações para confirmar um aumento das necessárias para quantificá-lo.
+
+[Verificações compartilhadas](examples/04-panel/REPORT.md#pt-br) · [Índice de afirmações](examples/04-panel/claims.tsv) · [check.py](examples/04-panel/check.py)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+O pesquisador definiu as perguntas e o escopo. O responsável pelo projeto criou os dados simulados e os programas e comparou na íntegra o texto principal e o suplemento nos cinco idiomas. Outro revisor com a mesma configuração é responsável pela reprodução e pela conferência dos documentos da edição integrada.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+No rascunho anterior, esse revisor recalculou a primeira tabela e comparou as definições, essa tabela e sua primeira interpretação nos cinco idiomas. Somente em coreano leu na íntegra as seções restantes e o suplemento. Não houve revisão acadêmica nem linguística por pessoas, nem avaliação com usuários. A sintaxe de wom continua em discussão.
+
 ## [04–06 · Quais pressupostos um programa consegue verificar?](studies/04-06/README.pt-BR.md)
 
 Quais conclusões precisam ser revistas quando a codificação muda ou chega uma resposta tardia? Com dados sintéticos, comparamos a transferência de pressupostos, a possibilidade de condições sobre indicações ocorrerem juntas e a nova verificação dos códigos.

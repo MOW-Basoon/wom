@@ -33,6 +33,20 @@ Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
 
 A separate reviewer recalculated key results for the earlier drafts of 02 and 03 and compared the five editions of 03. Integration and wording changes followed that review. No human scholarly review, translation review or user study was conducted.
 
+## [04 · When does a blank identifier require a follow-up?](examples/04-panel/README.en.md)
+
+After a correction, when must we recheck a link between records or the two codes for “yes”? A synthetic survey separates the checks needed to establish an increase from those needed to quantify it.
+
+[Sharing checks across goals](examples/04-panel/REPORT.md#en) · [Claim index](examples/04-panel/claims.tsv) · [check.py](examples/04-panel/check.py)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+The researcher chose the questions and scope. The design lead created the synthetic data and programs and compared the main text and supplement in full across all five languages. A separate reviewer with the same settings is responsible for replication and document checks in the integrated edition.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+For the previous draft this reviewer recalculated the first table and compared the definitions, first table and initial interpretation in five languages. Only the Korean text was read in full for the remaining sections and supplement. There was no human scholarly or translation review or user study. The syntax of wom remains open.
+
 ## [04–06 · Which assumptions can software check?](studies/04-06/README.en.md)
 
 Which conclusions need another look when coding changes or a late response arrives? Synthetic records let us compare how tools pass assumptions along, test joint possibilities in nominations and check survey codes again.

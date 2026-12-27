@@ -48,6 +48,22 @@ Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
 
 별도 검토자는 이전 초안의 02·03 주요 수치를 다시 계산하고 03의 다섯 언어 설명을 대조했다. 이번 문서 결합과 변경된 문구는 그 검토 이후에 작성했다. 사람의 학술·번역 감수와 사용자 평가는 없었다.
 
+### [04 · 식별 표시가 비었을 때, 언제 다시 물어야 할까?](examples/04-panel/README.md) · 2026-12-27
+
+응답이 정정되면 두 행이 같은 사람을 가리키는지, 두 시점의 ‘예’ 부호가 무엇인지 언제 다시 물어야 할까? 가상 조사에서 증가 여부와 정확한 변화량에 필요한 확인을 따로 센다.
+
+[확인 항목을 공유한 보고서](examples/04-panel/REPORT.md#ko) · [주장 색인](examples/04-panel/claims.tsv) · [check.py](examples/04-panel/check.py)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+연구자가 질문과 공개 범위를 정했다. 설계 담당이 가상 자료와 프로그램을 작성하고 본문과 보충 보고의 다섯 언어 전문을 대조했다. 같은 설정의 다른 검토자가 결합판의 재현과 문서 대조를 맡았다.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+이전 초안에서 첫 표를 다시 계산하고 다섯 언어의 정의·첫 표·첫 해석을 대조했다. 본문 후반과 보충 보고를 끝까지 읽은 언어는 한국어뿐이었다. 사람의 학술·번역 감수와 사용자 실험은 없었다. wom 문법은 미정이다.
+
+자료와 코드는 자작 예제다. 인용할 때 예제 04와 커밋을 밝힌다. [wom contributors (2026)](CITATION.cff)
+
 [← README](README.md)
 
 <a name="en"></a>
@@ -95,6 +111,22 @@ The researcher chose the questions and scope. The design lead created the synthe
 Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
 
 A separate reviewer recalculated key results for the earlier drafts of 02 and 03 and compared the five editions of 03. Integration and wording changes followed that review. No human scholarly review, translation review or user study was conducted.
+
+### [04 · When does a blank identifier require a follow-up?](examples/04-panel/README.en.md) · 2026-12-27
+
+After a correction, when must we recheck a link between records or the two codes for “yes”? A synthetic survey separates the checks needed to establish an increase from those needed to quantify it.
+
+[Sharing checks across goals](examples/04-panel/REPORT.md#en) · [Claim index](examples/04-panel/claims.tsv) · [check.py](examples/04-panel/check.py)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+The researcher chose the questions and scope. The design lead created the synthetic data and programs and compared the main text and supplement in full across all five languages. A separate reviewer with the same settings is responsible for replication and document checks in the integrated edition.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+For the previous draft this reviewer recalculated the first table and compared the definitions, first table and initial interpretation in five languages. Only the Korean text was read in full for the remaining sections and supplement. There was no human scholarly or translation review or user study. The syntax of wom remains open.
+
+The data and code are original examples. Cite example 04 and the commit used. [wom contributors (2026)](CITATION.cff)
 
 [← README](README.en.md)
 
@@ -144,6 +176,22 @@ Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
 
 別の検証担当が旧稿の 02・03 の主要な数値を再計算し、03 の五言語の解説を照合した。今回の文書の統合と表現の変更はその後に行った。人による学術的査読・翻訳の校閲と利用者評価は行っていない。
 
+### [04 · 識別子が空欄のとき、再確認が必要になるのはいつか](examples/04-panel/README.ja.md) · 2026-12-27
+
+訂正後、同一人物の対応や両時点の「はい」の符号をいつ再確認する必要があるか。架空の調査で増加の判定と変化量の特定に必要な確認を分けて数える。
+
+[確認結果の共有](examples/04-panel/REPORT.md#ja) · [主張の索引](examples/04-panel/claims.tsv) · [check.py](examples/04-panel/check.py)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+研究者が問いと公開範囲を定めた。設計担当が仮想データとプログラムを作成し、本文と補足の全文を五言語で照合した。同じ設定の別の検証担当が統合版の再現と文書の照合を担当する。
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+この検証担当は旧稿で最初の表を再計算し、定義と最初の表・解釈を五言語で照合した。本文後半と補足を最後まで読んだのは韓国語版だけである。人による学術的査読・翻訳の校閲や利用者実験は行っていない。wom の構文は未確定である。
+
+データとコードは自作した。引用時には例 04 とコミットを記す。 [wom contributors (2026)](CITATION.cff)
+
 [← README](README.ja.md)
 
 <a name="es"></a>
@@ -192,6 +240,22 @@ Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
 
 Otro revisor recalculó los resultados principales de los borradores anteriores de 02 y 03 y cotejó las cinco versiones de 03. La integración y los cambios de redacción son posteriores a esa revisión. No hubo revisión académica ni lingüística por personas, ni estudios con usuarios.
 
+### [04 · ¿Cuándo exige una nueva consulta un identificador en blanco?](examples/04-panel/README.es.md) · 2026-12-27
+
+Tras una corrección, ¿cuándo hay que volver a comprobar el enlace entre registros o los dos códigos de «sí»? Una encuesta ficticia distingue las consultas necesarias para confirmar el aumento de las que permiten cuantificarlo.
+
+[Comprobaciones compartidas](examples/04-panel/REPORT.md#es) · [Índice de afirmaciones](examples/04-panel/claims.tsv) · [check.py](examples/04-panel/check.py)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+El investigador definió las preguntas y el alcance. El responsable del diseño creó los datos simulados y los programas y cotejó íntegramente el texto principal y el suplemento en los cinco idiomas. Otro revisor con la misma configuración se encarga de la reproducción y el cotejo documental en la edición integrada.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+En el borrador anterior, este revisor recalculó la primera tabla y cotejó las definiciones, esa tabla y su primera interpretación en los cinco idiomas. Solo leyó íntegramente las secciones restantes y el suplemento en coreano. No hubo revisión académica ni lingüística por personas, ni evaluación con usuarios. La sintaxis de wom sigue abierta.
+
+Los datos y el código son originales. Para citar, indica el ejemplo 04 y el commit. [wom contributors (2026)](CITATION.cff)
+
 [← README](README.es.md)
 
 <a name="pt-br"></a>
@@ -239,5 +303,21 @@ O pesquisador definiu as perguntas e o escopo. O responsável pelo projeto criou
 Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
 
 Outro revisor recalculou os principais resultados dos rascunhos anteriores de 02 e 03 e comparou as cinco versões de 03. A integração e os ajustes de redação vieram após essa revisão. Não houve revisão acadêmica nem linguística por pessoas, nem avaliação com usuários.
+
+### [04 · Quando um identificador em branco exige nova consulta?](examples/04-panel/README.pt-BR.md) · 2026-12-27
+
+Após uma correção, quando é preciso conferir novamente o vínculo entre registros ou os dois códigos de “sim”? Uma pesquisa fictícia distingue as verificações para confirmar um aumento das necessárias para quantificá-lo.
+
+[Verificações compartilhadas](examples/04-panel/REPORT.md#pt-br) · [Índice de afirmações](examples/04-panel/claims.tsv) · [check.py](examples/04-panel/check.py)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+O pesquisador definiu as perguntas e o escopo. O responsável pelo projeto criou os dados simulados e os programas e comparou na íntegra o texto principal e o suplemento nos cinco idiomas. Outro revisor com a mesma configuração é responsável pela reprodução e pela conferência dos documentos da edição integrada.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+No rascunho anterior, esse revisor recalculou a primeira tabela e comparou as definições, essa tabela e sua primeira interpretação nos cinco idiomas. Somente em coreano leu na íntegra as seções restantes e o suplemento. Não houve revisão acadêmica nem linguística por pessoas, nem avaliação com usuários. A sintaxe de wom continua em discussão.
+
+Os dados e o código são originais. Ao citar, indique o exemplo 04 e o commit. [wom contributors (2026)](CITATION.cff)
 
 [← README](README.pt-BR.md)

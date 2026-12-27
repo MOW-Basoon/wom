@@ -1,0 +1,35 @@
+whole report {'start_bundle': 13992, 'start_sequential': 13992, 'start_separate': 45816, 'reports': 66096, 'fresh': 150808, 'shared': 26140, 'shared_same_start': 26140, 'joint': 26140, 'version_ignored': 13928, 'wrong_goals': 40280, 'again': 18064, 'first': 8076, 'longer': 0, 'shorter': 0, 'short_questions': 26140, 'unsafe': 0, 'ambiguous': 0, 'both_sets': 26140}
+fields reports fresh shared shared_same_start joint again first version_ignored wrong_goals unsafe ambiguous both_sets
+correct_A 3888 9384 1128 1128 1128 0 1128 0 0 0 0 1128
+correct_U 3888 9384 480 480 480 0 480 0 0 0 0 480
+fill_A 1944 4692 648 648 648 0 648 0 0 0 0 648
+fill_U 1944 4692 324 324 324 0 324 0 0 0 0 324
+lose_late 5832 9904 16 16 16 0 16 0 0 0 0 16
+lose_link 5832 10368 2160 2160 2160 0 2160 0 0 0 0 2160
+reissue_late 5832 13992 4104 4104 4104 4104 0 0 0 0 0 4104
+rename 5832 13992 0 0 0 0 0 0 0 0 0 0
+retract_B 3888 9216 1128 1128 1128 0 1128 0 0 0 0 1128
+revise_early_yes 5832 13992 4120 4120 4120 4104 16 4104 13264 0 0 4120
+revise_late_yes 5832 13992 4120 4120 4120 4104 16 4104 13632 0 0 4120
+revise_link 5832 13992 7912 7912 7912 5752 2160 5720 13384 0 0 7912
+transpose_AB 3888 9216 0 0 0 0 0 0 0 0 0 0
+withdraw_no 5832 13992 0 0 0 0 0 0 0 0 0 0
+counterexamples {}
+up to 0 lost / minimal retention set
+up to 1 lost / minimal retention set no_point
+up to 2 lost / minimal retention set no_sign no_point
+up to 3 lost / minimal retention set no_sign no_point
+only this output differs set ((), (0, 0, 0, 0, None, 0), (0, 0, 1), (1, 0, 1))
+only this output differs no_point ((0,), (0, 0, 0, None, None, 0), (0, 0, 0), (0, 0, 1))
+only this output differs no_sign ((0, 1), (0, 0, 0, None, None, 0), (0, 0, 0), (0, 0, 1))
+000 -> ??0, missing () late yes 0 refuted unresolved (Fraction(-1, 1), Fraction(-1, 2), Fraction(0, 1)) refuted -1
+000 -> ??0, missing () late yes 1 refuted unresolved (Fraction(-1, 1), Fraction(-1, 2), Fraction(0, 1)) refuted -1
+000 -> ??0, missing (0,) late yes 0 refuted unresolved (Fraction(-1, 1), Fraction(-2, 3), Fraction(-1, 2), Fraction(-1, 3), Fraction(0, 1)) refuted unresolved
+000 -> ??0, missing (0,) late yes 1 refuted unresolved (Fraction(-1, 1), Fraction(-2, 3), Fraction(-1, 2), Fraction(-1, 3), Fraction(0, 1)) refuted -1
+000 -> ??0, missing (0, 1) late yes 0 open unresolved (Fraction(-1, 1), Fraction(-2, 3), Fraction(-1, 2), Fraction(-1, 3), Fraction(0, 1), Fraction(1, 3), Fraction(1, 2), Fraction(2, 3), Fraction(1, 1)) open unresolved
+000 -> ??0, missing (0, 1) late yes 1 open unresolved (Fraction(-1, 1), Fraction(-2, 3), Fraction(-1, 2), Fraction(-1, 3), Fraction(0, 1), Fraction(1, 3), Fraction(1, 2), Fraction(2, 3), Fraction(1, 1)) refuted unresolved
+lost (0,) checks {'full': 2160, 'pair': 2160, 'set': 2112, 'both_sets': 2160} unsupported {'full': 0, 'pair': 0, 'set': 48, 'both_sets': 0}
+lost (0, 1) checks {'full': 1080, 'pair': 968, 'set': 960, 'both_sets': 1080} unsupported {'full': 0, 'pair': 112, 'set': 120, 'both_sets': 0}
+lost (0, 2) checks {'full': 984, 'pair': 968, 'set': 960, 'both_sets': 1080} unsupported {'full': 0, 'pair': 16, 'set': 24, 'both_sets': 0}
+lost (1, 2) checks {'full': 16, 'pair': 16, 'set': 16, 'both_sets': 16} unsupported {'full': 0, 'pair': 0, 'set': 0, 'both_sets': 0}
+report OK

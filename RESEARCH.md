@@ -6,6 +6,18 @@
 
 ## 한국어 · 연구 기록
 
+### 검증과 연구 생산성 · 2026-12-28
+
+반복 가능한 검증 절차를 코드로 옮기는 목적 중 하나는 한정된 시간과 계산 자원으로 더 많은 연구 질문을 엄밀하게 검토하는 것이다. 이를 평가하기 위해 검토를 마친 질문 수와 함께 검증 범위와 오류 검출 능력을 기록하기로 했다.
+
+[정정 후 판정의 재사용](studies/67-75/README.md)에서는 결론이 유지되는 경우와 그 결론의 근거까지 유지되는 경우를 구분한다. 계산이 빨라져도 근거가 달라진 사례를 놓치면 같은 수준의 검증을 수행했다고 볼 수 없다.
+
+제안한 비교 방법은 난이도가 비슷한 질문에 같은 판정 기준을 적용하는 것이다. 독립 검토와 수정에 든 시간을 포함한 총 소요 시간, 계산 자원 사용량, 검토를 마친 질문 수를 기록한다. 의도적으로 넣은 오류 중 검출하지 못한 비율도 비교한다. 같은 질문에 여러 번 답해도 한 건으로 센다.
+
+AI 모델과 추론 수준을 역할별로 달리하면 생산성이 높아지는지는 아직 확인하지 않았다.
+
+연구자가 평가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (`high`)가 비교 절차를 제안하고 다섯 언어로 작성해 자체 점검했다. 이 기록은 독립 검토와 사람의 번역 감수를 거치지 않았다.
+
 ### 문서와 색인 · 2026-12-28
 
 [README](README.md) · [INDEX](INDEX.md) · [documents.tsv](documents.tsv)
@@ -149,6 +161,18 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 <a name="en"></a>
 
 ## English · Research record
+
+### Verification and research productivity · 2026-12-28
+
+One reason to encode repeatable research checks is to examine more questions rigorously with limited time and computing resources. We therefore decided to assess research productivity alongside the scope of verification and the ability to detect errors.
+
+The [study of decisions after corrections](studies/67-75/README.en.md) distinguishes an unchanged decision from one whose supporting evidence also remains unchanged. A faster check that misses changes in evidence does not provide equivalent coverage.
+
+The proposed comparison applies the same criteria to questions of similar difficulty. It counts questions reviewed, records computing resources used and measures total time including independent review and revisions. It also measures how often deliberately introduced errors go undetected. Repeated runs of the same question count once.
+
+Whether assigning different AI models and reasoning effort levels to different roles improves productivity remains an open question.
+
+The researcher set the evaluation objective. OpenAI Codex `gpt-6.3-astra` (`high`) proposed the comparison procedure, prepared all five language editions and checked its own work. This entry has had no independent review or human translation review.
 
 ### Documentation and index · 2026-12-28
 
@@ -294,6 +318,18 @@ Reviewed the underlying experiments and summaries and independently recalculated
 
 ## 日本語 · 研究記録
 
+### 検証と研究の生産性 · 2026-12-28
+
+反復可能な検証手順をコードで記述する目的の一つは、限られた時間と計算資源で、より多くの研究課題を厳密に検討することにある。そこで、研究の生産性を評価する際には、検証範囲と誤りの検出能力も記録することにした。
+
+[訂正後の判定の再利用](studies/67-75/README.ja.md)では、結論が変わらない場合と、その根拠も変わらない場合を区別する。処理が速くなっても、根拠の変化を見落とせば検証範囲が同等とはいえない。
+
+比較案では、難易度の近い研究課題に同じ判定基準を適用する。独立した検証と修正を含む総所要時間、計算資源の使用量、検討を終えた課題数を記録する。意図的に混入させた誤りの見落とし率も比較する。同じ課題を繰り返し実行しても1件と数える。
+
+役割に応じてAIモデルや推論レベルを変えると生産性が向上するかどうかは未検証である。
+
+研究者が評価の目的を定めた。OpenAI Codex `gpt-6.3-astra`（`high`） が比較手順を提案し、5言語版を作成して自己点検した。本項は独立した検証と人による翻訳の校閲を受けていない。
+
 ### 文書と索引 · 2026-12-28
 
 [README](README.ja.md) · [INDEX](INDEX.ja.md) · [documents.tsv](documents.tsv)
@@ -438,6 +474,18 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 ## Español · Registro de investigación
 
+### Verificación y productividad de la investigación · 2026-12-28
+
+Uno de los objetivos de expresar en código las comprobaciones repetibles es examinar con rigor más preguntas de investigación con tiempo y recursos de cómputo limitados. Por ello decidimos evaluar la productividad junto con el alcance de la verificación y la capacidad de detectar errores.
+
+El [estudio sobre las decisiones tras una corrección](studies/67-75/README.es.md) distingue entre conservar una conclusión y conservar también la evidencia que la sustenta. Si una comprobación más rápida pasa por alto los cambios en esa evidencia, su cobertura ya no es equivalente.
+
+La comparación propuesta aplica los mismos criterios a preguntas de dificultad similar. Se registran el número de preguntas revisadas, los recursos de cómputo utilizados y el tiempo total, incluidas la revisión independiente y las correcciones. También se compara la proporción de errores introducidos deliberadamente que pasan inadvertidos. Cada pregunta se cuenta una sola vez aunque se repita el cálculo.
+
+Aún no se ha comprobado si asignar distintos modelos de IA y niveles de esfuerzo de razonamiento según la función mejora la productividad.
+
+La persona responsable de la investigación fijó el objetivo de la evaluación. OpenAI Codex `gpt-6.3-astra` (`high`) propuso el procedimiento de comparación, redactó las cinco versiones lingüísticas y revisó su propio trabajo. Esta entrada no ha recibido una revisión independiente ni una revisión humana de las traducciones.
+
 ### Documentación e índice · 2026-12-28
 
 [README](README.es.md) · [INDEX](INDEX.es.md) · [documents.tsv](documents.tsv)
@@ -581,6 +629,18 @@ Revisó los experimentos y resúmenes originales y recalculó por separado los r
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
+
+### Verificação e produtividade da pesquisa · 2026-12-28
+
+Um dos objetivos de expressar em código as verificações que podem ser repetidas é examinar com rigor mais perguntas de pesquisa com tempo e recursos computacionais limitados. Por isso, decidimos avaliar a produtividade em conjunto com o alcance da verificação e a capacidade de detectar erros.
+
+O [estudo das decisões após uma correção](studies/67-75/README.pt-BR.md) distingue a manutenção de uma conclusão da manutenção das evidências que a sustentam. Uma verificação mais rápida que deixa passar mudanças nessas evidências não oferece cobertura equivalente.
+
+A comparação proposta aplica os mesmos critérios a perguntas de dificuldade semelhante. Registram-se o número de perguntas revisadas, os recursos computacionais utilizados e o tempo total, incluindo a revisão independente e as correções. Compara-se também a proporção de erros introduzidos deliberadamente que passam despercebidos. Cada pergunta conta uma única vez, mesmo que o cálculo seja repetido.
+
+Ainda não se verificou se a escolha de modelos de IA e de níveis de esforço de raciocínio de acordo com cada função aumenta a produtividade.
+
+A pessoa responsável pela pesquisa definiu o objetivo da avaliação. OpenAI Codex `gpt-6.3-astra` (`high`) propôs o procedimento de comparação, redigiu as cinco versões linguísticas e revisou o próprio trabalho. Este registro não passou por revisão independente nem por revisão humana das traduções.
 
 ### Documentação e índice · 2026-12-28
 

@@ -28,8 +28,6 @@ En el primer ejemplo en Python, si C no respondió, B pudo recibir dos o tres no
 
 ## Créditos y contribuciones
 
-[Distinción entre la perspectiva de quien investiga y la evidencia científica](RESEARCH.md#es-principles)
-
 [Registro de investigación y contribuciones de la IA](RESEARCH.md#es) · [Cómo citar](CITATION.cff) · [Cómo contribuir](CONTRIBUTING.md#es) · [Licencias](LICENSING.md#es) · [Instrucciones para agentes](AGENTS.md)
 
 <details>

@@ -6,6 +6,10 @@
 
 ## 한국어 · 연구 기록
 
+### 저장소 이전 · 2026-12-28
+
+연구자의 결정으로 저장소를 Metasociology로 옮겼다. OpenAI Codex `gpt-6.3-astra` (`ultra`)가 이전과 주소·인용 정보 갱신, 다섯 언어 문서 수정 및 자체 점검을 맡았다. 같은 설정의 보조 세션이 이전 전 링크를 조사했다. 연구 결과는 그대로다.
+
 ### 검증과 연구 생산성 · 2026-12-28
 
 반복 가능한 검증 절차를 코드로 옮기는 목적 중 하나는 한정된 시간과 계산 자원으로 더 많은 연구 질문을 엄밀하게 검토하는 것이다. 이를 평가하기 위해 검토를 마친 질문 수와 함께 검증 범위와 오류 검출 능력을 기록하기로 했다.
@@ -161,6 +165,10 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 <a name="en"></a>
 
 ## English · Research record
+
+### Repository transfer · 2026-12-28
+
+The researcher chose to move this repository to Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) handled the transfer, link and citation updates, edits in five languages and self-checks. A supporting session with the same settings inspected the links before the move. Research results are unchanged.
 
 ### Verification and research productivity · 2026-12-28
 
@@ -318,6 +326,10 @@ Reviewed the underlying experiments and summaries and independently recalculated
 
 ## 日本語 · 研究記録
 
+### リポジトリの移管 · 2026-12-28
+
+研究者の決定により、リポジトリを Metasociology に移管した。OpenAI Codex `gpt-6.3-astra`（`ultra`）が移管、リンクと引用情報の更新、5言語版の編集、自己点検を担当した。同じ設定の補助セッションが移管前のリンクを調べた。研究結果に変更はない。
+
 ### 検証と研究の生産性 · 2026-12-28
 
 反復可能な検証手順をコードで記述する目的の一つは、限られた時間と計算資源で、より多くの研究課題を厳密に検討することにある。そこで、研究の生産性を評価する際には、検証範囲と誤りの検出能力も記録することにした。
@@ -474,6 +486,10 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 ## Español · Registro de investigación
 
+### Traslado del repositorio · 2026-12-28
+
+Por decisión de la persona responsable de la investigación, se transfirió el repositorio a Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) realizó la transferencia, actualizó los enlaces y los datos de citación, editó las cinco versiones y efectuó comprobaciones propias. Una sesión de apoyo con la misma configuración examinó los enlaces antes del traslado. Los resultados de investigación no han cambiado.
+
 ### Verificación y productividad de la investigación · 2026-12-28
 
 Uno de los objetivos de expresar en código las comprobaciones repetibles es examinar con rigor más preguntas de investigación con tiempo y recursos de cómputo limitados. Por ello decidimos evaluar la productividad junto con el alcance de la verificación y la capacidad de detectar errores.
@@ -629,6 +645,10 @@ Revisó los experimentos y resúmenes originales y recalculó por separado los r
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
+
+### Transferência do repositório · 2026-12-28
+
+Por decisão da pessoa responsável pela pesquisa, o repositório foi transferido para Metasociology. O OpenAI Codex `gpt-6.3-astra` (`ultra`) realizou a transferência, atualizou os links e os dados de citação, editou as cinco versões e fez as próprias verificações. Uma sessão de apoio com a mesma configuração examinou os links antes da transferência. Os resultados da pesquisa permanecem os mesmos.
 
 ### Verificação e produtividade da pesquisa · 2026-12-28
 

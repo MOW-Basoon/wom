@@ -4,7 +4,7 @@
 
 wom は、社会科学の研究における測定規則と推論の前提を表現するために設計中のプログラミング言語である。構文は未確定で、実行系はまだない。
 
-[一覧](INDEX.ja.md) · [documents.tsv](documents.tsv) · [wom-research](https://github.com/MOW-Basoon/wom-research/blob/main/README.ja.md) · [Black Box et al.](https://github.com/MOW-Basoon/black-box-et-al/blob/main/README.ja.md)
+[一覧](INDEX.ja.md) · [documents.tsv](documents.tsv) · [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ja.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ja.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ja.md)
 
 ## 実行例
 
@@ -39,7 +39,7 @@ Pythonによる最初の例では、Cが無回答ならBの被指名回数は2�
 - [34 · 規則が変わっても以前の判定を使えるか](studies/34-transition/README.ja.md) · [claims.json](studies/34-transition/claims.json) · [check.py](studies/34-transition/check.py)
 - [49 · プログラムの実行前に前提の抜けを見つけられるか](studies/49-preconditions/README.ja.md) · [claims.json](studies/49-preconditions/claims.json) · [check.py](studies/49-preconditions/check.py)
 
-[報告書](examples/04-panel/REPORT.md#ja) · [同じ調査の実装を言語間で比較](https://github.com/MOW-Basoon/wom-research/blob/main/examples/01-advice/README.ja.md) · [CI](docs/ci.md#ja)
+[報告書](examples/04-panel/REPORT.md#ja) · [同じ調査の実装を言語間で比較](https://github.com/Metasociology/wom-research/blob/main/examples/01-advice/README.ja.md) · [CI](docs/ci.md#ja)
 
 </details>
 
@@ -51,3 +51,5 @@ Pythonによる最初の例では、Cが無回答ならBの被指名回数は2�
 </details>
 
 [トップページと索引](RESEARCH.md#ja) · OpenAI Codex `gpt-6.3-astra` (`high`) · 独立検証なし
+
+研究者の決定により、リポジトリを Metasociology に移管した。OpenAI Codex `gpt-6.3-astra`（`ultra`）が移管、リンクと引用情報の更新、5言語版の編集、自己点検を担当した。同じ設定の補助セッションが移管前のリンクを調べた。研究結果に変更はない。

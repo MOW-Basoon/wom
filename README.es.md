@@ -4,7 +4,7 @@
 
 wom es un lenguaje de programación en fase de diseño para expresar reglas de medición y supuestos de inferencia en ciencias sociales. La sintaxis está por definir y todavía no existe un entorno de ejecución.
 
-[Índice completo](INDEX.es.md) · [documents.tsv](documents.tsv) · [wom-research](https://github.com/MOW-Basoon/wom-research/blob/main/README.es.md) · [Black Box et al.](https://github.com/MOW-Basoon/black-box-et-al/blob/main/README.es.md)
+[Índice completo](INDEX.es.md) · [documents.tsv](documents.tsv) · [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.es.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.es.md)
 
 ## Ejemplo
 
@@ -39,7 +39,7 @@ En el primer ejemplo en Python, si C no respondió, B pudo recibir dos o tres no
 - [34 · ¿Puede conservarse una decisión al cambiar las reglas de corrección?](studies/34-transition/README.es.md) · [claims.json](studies/34-transition/claims.json) · [check.py](studies/34-transition/check.py)
 - [49 · ¿Puede detectarse una premisa omitida antes de ejecutar un programa?](studies/49-preconditions/README.es.md) · [claims.json](studies/49-preconditions/claims.json) · [check.py](studies/49-preconditions/check.py)
 
-[Informe](examples/04-panel/REPORT.md#es) · [Comparar implementaciones de la misma encuesta](https://github.com/MOW-Basoon/wom-research/blob/main/examples/01-advice/README.es.md) · [CI](docs/ci.md#es)
+[Informe](examples/04-panel/REPORT.md#es) · [Comparar implementaciones de la misma encuesta](https://github.com/Metasociology/wom-research/blob/main/examples/01-advice/README.es.md) · [CI](docs/ci.md#es)
 
 </details>
 
@@ -51,3 +51,5 @@ En el primer ejemplo en Python, si C no respondió, B pudo recibir dos o tres no
 </details>
 
 [Página de inicio e índice](RESEARCH.md#es) · OpenAI Codex `gpt-6.3-astra` (`high`) · Sin revisión independiente
+
+Por decisión de la persona responsable de la investigación, se transfirió el repositorio a Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) realizó la transferencia, actualizó los enlaces y los datos de citación, editó las cinco versiones y efectuó comprobaciones propias. Una sesión de apoyo con la misma configuración examinó los enlaces antes del traslado. Los resultados de investigación no han cambiado.

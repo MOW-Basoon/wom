@@ -4,7 +4,7 @@
 
 wom is a programming language under development for expressing measurement rules and the assumptions behind inferences in social research. The syntax is still under discussion and there is no runtime yet.
 
-[Full index](INDEX.en.md) · [documents.tsv](documents.tsv) · [wom-research](https://github.com/MOW-Basoon/wom-research/blob/main/README.en.md) · [Black Box et al.](https://github.com/MOW-Basoon/black-box-et-al/blob/main/README.en.md)
+[Full index](INDEX.en.md) · [documents.tsv](documents.tsv) · [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.en.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.en.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.en.md)
 
 ## Example
 
@@ -39,7 +39,7 @@ In the first Python example, B may have received two or three nominations if C d
 - [34 · Can a decision survive a change in correction rules?](studies/34-transition/README.en.md) · [claims.json](studies/34-transition/claims.json) · [check.py](studies/34-transition/check.py)
 - [49 · Can we catch a missing premise before running a program?](studies/49-preconditions/README.en.md) · [claims.json](studies/49-preconditions/claims.json) · [check.py](studies/49-preconditions/check.py)
 
-[Report](examples/04-panel/REPORT.md#en) · [Compare implementations of the same survey](https://github.com/MOW-Basoon/wom-research/blob/main/examples/01-advice/README.en.md) · [CI](docs/ci.md#en)
+[Report](examples/04-panel/REPORT.md#en) · [Compare implementations of the same survey](https://github.com/Metasociology/wom-research/blob/main/examples/01-advice/README.en.md) · [CI](docs/ci.md#en)
 
 </details>
 
@@ -51,3 +51,5 @@ In the first Python example, B may have received two or three nominations if C d
 </details>
 
 [README and index](RESEARCH.md#en) · OpenAI Codex `gpt-6.3-astra` (`high`) · No independent review
+
+The researcher chose to move this repository to Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) handled the transfer, link and citation updates, edits in five languages and self-checks. A supporting session with the same settings inspected the links before the move. Research results are unchanged.

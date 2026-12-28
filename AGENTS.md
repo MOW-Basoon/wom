@@ -6,7 +6,7 @@ Start with [README](README.en.md), [contribution guidance](CONTRIBUTING.md#en), 
 
 Keep **wom** lowercase. Work on language design here. Use the research archive for existing implementations. Label every construct as proposed, specified or implemented. Avoid presenting illustrative notation as accepted syntax. Keep observations, transformations, claims and assumptions distinct. Test proposed rules with a worked case, an edge case and a counterexample.
 
-Check [the design note](docs/design.md#en) against the [reference example](https://github.com/MOW-Basoon/wom-research/tree/main/examples/01-advice). There is no wom runtime yet.
+Check [the design note](docs/design.md#en) against the [reference example](https://github.com/Metasociology/wom-research/tree/main/examples/01-advice). There is no wom runtime yet.
 
 ## 역할 전환 / Role assignment
 

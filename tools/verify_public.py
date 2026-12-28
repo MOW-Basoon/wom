@@ -207,7 +207,7 @@ def documents():
         if group == SERIES or group.split("/")[-1] in INDEXED:
             numbers = [re.findall("[0-9]+", text) for text in versions]
             require(all(ns == numbers[0] for ns in numbers), f"Numbers differ: {group}")
-    require('repository-code: "https://github.com/MOW-Basoon/wom"' in read("CITATION.cff"), "citation")
+    require('repository-code: "https://github.com/Metasociology/wom"' in read("CITATION.cff"), "citation")
     print(f"{len(docs)} documents, {links} local links, five language editions")
 
 

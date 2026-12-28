@@ -10,7 +10,7 @@
 
 원전의 서지와 해당 위치를 밝힌다. 비공개 원문과 개인 자료는 제외한다. 변경한 내용과 검증 범위를 다섯 언어에 반영한다. AI가 참여했다면 각 세션의 제공사·도구·정확한 모델 ID·추론 수준·역할을 기록하고 자체 검사와 독립 검토를 구분한다.
 
-[GitHub Issues](https://github.com/MOW-Basoon/wom/issues) · [RESEARCH.md](RESEARCH.md#ko) · [LICENSING.md](LICENSING.md#ko)
+[GitHub Issues](https://github.com/Metasociology/wom/issues) · [RESEARCH.md](RESEARCH.md#ko) · [LICENSING.md](LICENSING.md#ko)
 
 [← README](README.md)
 
@@ -22,7 +22,7 @@ For a design proposal, specify the unit of observation, assumptions, expected ju
 
 Cite the source and relevant passage by location. Exclude private texts and personal records. Align changes and verification scope across all five editions. For each AI session, report the provider, tool, exact model ID, reasoning effort and role. Distinguish self-checks from independent review.
 
-[GitHub Issues](https://github.com/MOW-Basoon/wom/issues) · [RESEARCH.md](RESEARCH.md#en) · [LICENSING.md](LICENSING.md#en)
+[GitHub Issues](https://github.com/Metasociology/wom/issues) · [RESEARCH.md](RESEARCH.md#en) · [LICENSING.md](LICENSING.md#en)
 
 [← README](README.en.md)
 
@@ -34,7 +34,7 @@ Cite the source and relevant passage by location. Exclude private texts and pers
 
 書誌情報と参照箇所を示し、非公開の原文や個人情報は含めない。変更内容と検証範囲を5言語でそろえる。AIを使った場合はセッションごとに提供元、ツール、正確なモデルID、推論レベル、役割を明記し、自己点検と独立した検証を区別する。
 
-[GitHub Issues](https://github.com/MOW-Basoon/wom/issues) · [RESEARCH.md](RESEARCH.md#ja) · [LICENSING.md](LICENSING.md#ja)
+[GitHub Issues](https://github.com/Metasociology/wom/issues) · [RESEARCH.md](RESEARCH.md#ja) · [LICENSING.md](LICENSING.md#ja)
 
 [← README](README.ja.md)
 
@@ -46,7 +46,7 @@ En una propuesta de diseño, indique la unidad de observación, los supuestos, e
 
 Indique la fuente y la ubicación del pasaje. Excluya textos privados y datos personales. Mantenga los cambios y el alcance de las comprobaciones en las cinco versiones. Para cada sesión de IA, indique proveedor, herramienta, identificador exacto del modelo, nivel de razonamiento y función. Distinga la comprobación interna de la revisión independiente.
 
-[GitHub Issues](https://github.com/MOW-Basoon/wom/issues) · [RESEARCH.md](RESEARCH.md#es) · [LICENSING.md](LICENSING.md#es)
+[GitHub Issues](https://github.com/Metasociology/wom/issues) · [RESEARCH.md](RESEARCH.md#es) · [LICENSING.md](LICENSING.md#es)
 
 [← README](README.es.md)
 
@@ -58,6 +58,6 @@ Em uma proposta de projeto da linguagem, indique a unidade de observação, os p
 
 Indique a fonte e a localização do trecho. Exclua textos privados e dados pessoais. Mantenha as alterações e o escopo das verificações nas cinco versões. Para cada sessão de IA, registre o fornecedor, a ferramenta, o identificador exato do modelo, o nível de raciocínio e a função. Diferencie a verificação interna da revisão independente.
 
-[GitHub Issues](https://github.com/MOW-Basoon/wom/issues) · [RESEARCH.md](RESEARCH.md#pt-br) · [LICENSING.md](LICENSING.md#pt-br)
+[GitHub Issues](https://github.com/Metasociology/wom/issues) · [RESEARCH.md](RESEARCH.md#pt-br) · [LICENSING.md](LICENSING.md#pt-br)
 
 [← README](README.pt-BR.md)

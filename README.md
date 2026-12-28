@@ -4,7 +4,7 @@
 
 wom(옴)은 사회과학 연구의 측정 규칙과 추론에 필요한 전제를 표현하기 위해 설계 중인 프로그래밍 언어다. 문법은 미정이며 아직 실행기는 없다.
 
-[전체 목록](INDEX.md) · [documents.tsv](documents.tsv) · [wom-research](https://github.com/MOW-Basoon/wom-research/blob/main/README.md) · [Black Box et al.](https://github.com/MOW-Basoon/black-box-et-al/blob/main/README.md)
+[전체 목록](INDEX.md) · [documents.tsv](documents.tsv) · [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.md)
 
 ## 예제
 
@@ -39,7 +39,7 @@ python -B examples/02-evidence/check.py
 - [34 · 규칙을 바꿔도 이전 판정을 쓸 수 있을까?](studies/34-transition/README.md) · [claims.json](studies/34-transition/claims.json) · [check.py](studies/34-transition/check.py)
 - [49 · 빠뜨린 전제를 실행 전에 찾을 수 있을까?](studies/49-preconditions/README.md) · [claims.json](studies/49-preconditions/claims.json) · [check.py](studies/49-preconditions/check.py)
 
-[보고서](examples/04-panel/REPORT.md#ko) · [같은 설문을 여러 언어로 비교](https://github.com/MOW-Basoon/wom-research/blob/main/examples/01-advice/README.md) · [CI](docs/ci.md#ko)
+[보고서](examples/04-panel/REPORT.md#ko) · [같은 설문을 여러 언어로 비교](https://github.com/Metasociology/wom-research/blob/main/examples/01-advice/README.md) · [CI](docs/ci.md#ko)
 
 </details>
 
@@ -51,3 +51,5 @@ python -B examples/02-evidence/check.py
 </details>
 
 [첫 화면과 색인](RESEARCH.md#ko) · OpenAI Codex `gpt-6.3-astra` (`high`) · 별도 검토 없음
+
+연구자의 결정으로 저장소를 Metasociology로 옮겼다. OpenAI Codex `gpt-6.3-astra` (`ultra`)가 이전과 주소·인용 정보 갱신, 다섯 언어 문서 수정 및 자체 점검을 맡았다. 같은 설정의 보조 세션이 이전 전 링크를 조사했다. 연구 결과는 그대로다.

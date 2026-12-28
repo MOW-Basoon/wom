@@ -28,6 +28,8 @@ Pythonによる最初の例では、Cが無回答ならBの被指名回数は2�
 
 ## 記録と貢献
 
+[研究者の視点と研究上の根拠の区別](RESEARCH.md#ja-principles)
+
 [研究記録とAIの貢献](RESEARCH.md#ja) · [引用方法](CITATION.cff) · [貢献方法](CONTRIBUTING.md#ja) · [利用条件](LICENSING.md#ja) · [AIエージェント向け手引き](AGENTS.md)
 
 <details>

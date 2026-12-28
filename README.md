@@ -28,6 +28,8 @@ python -B examples/02-evidence/check.py
 
 ## 기록과 기여
 
+[연구자의 관점과 연구 근거의 구분](RESEARCH.md#ko-principles)
+
 [연구 기록과 AI 기여](RESEARCH.md#ko) · [인용](CITATION.cff) · [기여 방법](CONTRIBUTING.md#ko) · [이용 조건](LICENSING.md#ko) · [AI 작업 지침](AGENTS.md)
 
 <details>

@@ -1,0 +1,141 @@
+{
+  "arithmetic": {
+    "columns": {
+      "divide": {
+        "checks": [
+          "right",
+          "right",
+          "right"
+        ],
+        "different_from_even": [
+          109,
+          115
+        ],
+        "inputs_113_137": [
+          56,
+          68
+        ],
+        "lead_guaranteed": true
+      },
+      "multiply": {
+        "checks": [
+          "right",
+          "right",
+          "right"
+        ],
+        "different_from_even": [],
+        "inputs_113_137": [
+          56,
+          68
+        ],
+        "lead_guaranteed": true
+      },
+      "round_correct": {
+        "checks": [
+          "wrong",
+          "right",
+          "right"
+        ],
+        "different_from_even": [
+          85,
+          91
+        ],
+        "inputs_113_137": [
+          56,
+          68
+        ],
+        "lead_guaranteed": true
+      },
+      "round_errors": {
+        "checks": [
+          "wrong",
+          "right",
+          "right"
+        ],
+        "different_from_even": [
+          85,
+          91
+        ],
+        "inputs_113_137": [
+          56,
+          68
+        ],
+        "lead_guaranteed": true
+      }
+    },
+    "integer_checks_per_runtime": 603,
+    "probes": [
+      [
+        1,
+        3,
+        115
+      ],
+      [
+        1,
+        3,
+        29
+      ],
+      [
+        1,
+        29
+      ]
+    ],
+    "series_sha256": "7545e2a46d64a5d0612c4e3b26a78a77c4fa413fbc1fdb5caa76d4c61b0eeede"
+  },
+  "evidence": {
+    "distinct": {
+      "initial": {
+        "hold": 12,
+        "lead": 16,
+        "witness": 4
+      },
+      "reply": {
+        "already_determined": 12,
+        "resolved_by_reply": 24,
+        "still_held": 36
+      },
+      "restore": {
+        "already_determined": 12,
+        "resolved_by_premise": 8,
+        "still_held": 12
+      },
+      "withdraw": {
+        "already_held": 12,
+        "intact": 4,
+        "lost": 8,
+        "new_support": 8
+      }
+    },
+    "histories": 240,
+    "history_digest": "962fa2fad49d30f78bffe14c79241aaa60be719f3eea62887af555ffbe39e36c",
+    "occurrences": {
+      "initial": {
+        "hold": 44,
+        "lead": 32,
+        "witness": 4
+      },
+      "reply": {
+        "already_determined": 20,
+        "resolved_by_reply": 40,
+        "still_held": 100
+      },
+      "restore": {
+        "already_determined": 80,
+        "resolved_by_premise": 48,
+        "still_held": 112
+      },
+      "withdraw": {
+        "already_held": 44,
+        "intact": 4,
+        "lost": 16,
+        "new_support": 16
+      }
+    }
+  },
+  "support": {
+    "acceptance_digest": "e037bb4c6b991c98bd27cc9c45082d4657f981745a28e1916d3d3d7a12204ce8",
+    "proposed": 10240,
+    "right_answer_invalid_support": 1585,
+    "valid": 207
+  }
+}

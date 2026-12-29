@@ -16,10 +16,12 @@ LANGS = ("ko", "en", "ja", "es", "pt-br")
 EDITIONS = ("README.md", "README.en.md", "README.ja.md", "README.es.md", "README.pt-BR.md")
 PANEL = "examples/04-panel"
 COMPARISON = "studies/04-06"
-INDEXED = ("31-restoration", "34-transition", "49-preconditions")
+INDEXED = ("31-restoration", "34-transition", "49-preconditions", "rounding")
 TARGETS = {
     "31-restoration": [[f"/rows/{2*i}", f"/rows/{2*i+1}"] for i in range(3)],
     "34-transition": [["/counts", "/sql"], ["/rows", "/zero_one", "/by_value"], ["/cases/0", "/cases/1"]],
+    "rounding": [["/evidence/occurrences", "/evidence/distinct", "/evidence/history_digest"],
+                 ["/support"], ["/arithmetic/columns", "/arithmetic/series_sha256", "/arithmetic/probes"]],
     "49-preconditions": [["/cases/16", "/cases/38"], ["/aggregate/allow", "/aggregate/reject"], ["/transfer"]],
 }
 EXAMPLES = ("examples/02-evidence", "examples/03-corrections", PANEL)
@@ -139,12 +141,18 @@ def indexes():
         require(type(spec["schema"]) is int and spec["schema"] == 1 and spec["source"] == "synthetic"
                 and spec["study"] == name and spec["entry"] == "check.py", name)
         files = {p.name for p in (ROOT / folder).iterdir() if p.suffix in (".py", ".sql")}
+        if name == "rounding":
+            files |= {"counts.R", "counts.jl"}
+            require(spec["source_reference"]["displayed_percentages"] ==
+                    [[2004, 56, 69], [2005, 60, 70], [2006, 50, 72]], "Display inputs")
+            require(spec["source_reference"]["synthetic_cohort_per_year"] == 200
+                    and spec["source_reference"]["corrections_in_first_year"] == 12, name)
         require(set(spec["checksums"]) == files | {"results.json"}, name)
         for target, pin in spec["checksums"].items():
             require(sha(folder / target) == pin, target)
         result = parse(folder / "results.json")
         claims = spec["claims"]
-        require([c["id"] for c in claims] == [name[:2] + "." + str(i) for i in (1, 2, 3)], name)
+        require([c["id"] for c in claims] == [name.split("-", 1)[0] + "." + str(i) for i in (1, 2, 3)], name)
         seen = set()
         for claim, targets in zip(claims, TARGETS[name], strict=True):
             require(claim["expected_paths"] == targets, claim["id"])
@@ -248,7 +256,7 @@ def studies():
         folder = f"studies/{name}"
         require(run(folder + "/check.py") == read(folder + "/results.json"), name)
     series()
-    print("Studies 04-06, 31, 34, 49 and 67-75 match")
+    print("Studies 04-06, 31, 34, 49, 67-75 and rounding match (no native R or Julia run)")
 
 
 def series():

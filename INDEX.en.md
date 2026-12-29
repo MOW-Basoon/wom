@@ -17,5 +17,6 @@
 - [34 · Can a decision survive a change in correction rules?](studies/34-transition/README.en.md) · [claims.json](studies/34-transition/claims.json) · [check.py](studies/34-transition/check.py)
 - [49 · Can we catch a missing premise before running a program?](studies/49-preconditions/README.en.md) · [claims.json](studies/49-preconditions/claims.json) · [check.py](studies/49-preconditions/check.py)
 - [67–75 · What can we ask in advance and verify later?](studies/67-75/README.en.md) · [claims.json](studies/67-75/claims.json) · [check.py](studies/67-75/check.py)
+- [Does the model still lead without the rounding assumption?](studies/rounding/README.en.md) · [claims.json](studies/rounding/claims.json) · [check.py](studies/rounding/check.py)
 
 [Research record and AI contributions](RESEARCH.md#en) · [Citation](CITATION.cff) · [Contributing](CONTRIBUTING.md#en) · [Licensing](LICENSING.md#en) · [Agent instructions](AGENTS.md)

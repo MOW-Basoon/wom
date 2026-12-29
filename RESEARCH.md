@@ -6,6 +6,18 @@
 
 ## 한국어 · 연구 기록
 
+### [반올림 전제를 거둬도 모형이 앞서는가](studies/rounding/README.md) · 2026-12-29
+
+같은 결론을 얻으면 이전 근거도 그대로 인용해도 되는지 확인했다. 최초의 전제 철회 비교는 표시 방법별로 사례를 셌다. 수신자가 구별할 수 있는 기록으로 다시 묶으면 판정이 있던 36건은 20종이다. 같은 반례 유지 4종, 근거 교체 8종, 보류 8종으로 나뉜다. 응답을 추가하는 경우와 전제를 회복하는 경우의 근거를 따로 제시했다. 두 언어의 일치는 공통 산술을 독립적으로 확증하지 않는다.
+
+기존 도구로 결론과 인용 근거를 따로 검사할 수 있었다. 자료를 처음 보는 사람의 실수가 줄어드는지, 다른 계산 방식에서도 검사 입력이 충분한지는 미확인이다. 출력 규칙이나 인용 허용 조건이 바뀌면 다시 검증해야 한다.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+연구자는 기존 도구와의 비교를 요청했다. 모의 정정과 검사 기준은 이 연구를 위해 구성했다. OpenAI Codex Desktop의 작성 담당이 설계·구현·번역·자체검사를 맡았다. 같은 모델의 별도 검토자가 선행 계산과 정정을 확인했다. Anthropic Claude Code는 선행 자료에서 중복 제거와 공통 산술의 한계를 지적했다. 이번 통합 프로그램과 다섯 언어 전문은 그 검토에 포함되지 않았다. 사람 감수는 없었다. 통합판의 별도 검토 범위는 이번 구성의 재현과 다섯 언어의 의미 대조다.
+
 ### 저장소 이전 · 2026-12-28
 
 연구자의 결정으로 저장소를 Metasociology로 옮겼다. OpenAI Codex `gpt-6.3-astra` (`ultra`)가 이전과 주소·인용 정보 갱신, 다섯 언어 문서 수정 및 자체 점검을 맡았다. 같은 설정의 보조 세션이 이전 전 링크를 조사했다. 연구 결과는 그대로다.
@@ -165,6 +177,18 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 <a name="en"></a>
 
 ## English · Research record
+
+### [Does the model still lead without the rounding assumption?](studies/rounding/README.en.md) · 2026-12-29
+
+We asked whether an unchanged conclusion still warrants its earlier citations. The initial withdrawal analysis counted cases by display method. Grouping by what the recipient can distinguish reduces 36 decided cases to 20 distinct observations. Of these, 4 keep the same witness, 8 require revised support and 8 are withheld. The note distinguishes a new response from reinstatement of the premise. Agreement between languages does not independently confirm the shared arithmetic.
+
+Existing tools checked conclusions and citations separately. We have no evidence that first-time users make fewer mistakes or that the probes suffice for other computations. Changes to the display rules or admissible citations require revalidation.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+The researcher requested a comparison with existing tools. We constructed the simulated corrections and checks for this study. An OpenAI Codex Desktop session designed, implemented, translated and checked the work. A separate session using the same model reviewed earlier computations and corrections. Anthropic Claude Code identified the need to report distinct observations and the limits of shared arithmetic. Its review excluded the combined program and the five full texts. No human review. Separate review of this edition covers reproduction of the combined checks and comparison of meaning across the five texts.
 
 ### Repository transfer · 2026-12-28
 
@@ -326,6 +350,18 @@ Reviewed the underlying experiments and summaries and independently recalculated
 
 ## 日本語 · 研究記録
 
+### [丸めの仮定を外してもモデルは優位か](studies/rounding/README.ja.md) · 2026-12-29
+
+結論が同じなら以前の根拠を引き続き引用できるかを調べた。最初の撤回分析は表示方式別に数えた。受け手が区別できる記録でまとめると、当初判定できた 36 件は 20 種類となる。同じ反例を維持したものが 4 種類、根拠の差し替えが 8 種類、保留が 8 種類である。回答追加と仮定の再適用を区別した。言語間の一致は共通の演算を独立に裏づけない。
+
+既存ツールで結論と引用根拠を別々に検査できた。初めて使う人の誤りが減るか、他の計算にも同じ検査入力で十分かは未確認である。表示規則や引用条件が変われば再検証を要する。
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+研究者が既存ツールとの比較を依頼した。訂正例と検査基準はこの研究のために構成した。OpenAI Codex Desktop の作成担当が設計、実装、翻訳、自己検査を行った。同じモデルの別セッションが先行計算と訂正を検証した。Anthropic Claude Code は重複除去の必要性と共通の演算による限界を指摘した。その検討に今回の統合プログラムと五言語の全文は含まれない。人による監修はない。 統合版の別途検証の範囲は、統合した検査の再現と五言語の意味の照合である。
+
 ### リポジトリの移管 · 2026-12-28
 
 研究者の決定により、リポジトリを Metasociology に移管した。OpenAI Codex `gpt-6.3-astra`（`ultra`）が移管、リンクと引用情報の更新、5言語版の編集、自己点検を担当した。同じ設定の補助セッションが移管前のリンクを調べた。研究結果に変更はない。
@@ -486,6 +522,18 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 ## Español · Registro de investigación
 
+### [¿Mantiene el modelo su ventaja sin el supuesto de redondeo?](studies/rounding/README.es.md) · 2026-12-29
+
+Estudiamos si puede conservarse la cita anterior cuando la conclusión se mantiene. El análisis inicial de la retirada del supuesto contó los casos por método de presentación. Al agrupar según lo que distingue el receptor, los 36 casos con decisión se reducen a 20 observaciones distintas. En 4 se mantiene el contraejemplo, en 8 se sustituyen las pruebas y en 8 se suspende el juicio. Distinguimos una respuesta nueva del restablecimiento del supuesto. La coincidencia entre lenguajes no confirma de manera independiente la aritmética compartida.
+
+Las herramientas existentes permitieron verificar por separado conclusiones y citas. Se desconoce si disminuyen los errores de usuarios nuevos o si las pruebas bastan para otros cálculos. Los cambios en la presentación o en las condiciones de citación exigen una nueva verificación.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+El investigador solicitó la comparación con herramientas existentes. Las correcciones simuladas y las pruebas se diseñaron para este estudio. Una sesión de OpenAI Codex Desktop realizó el diseño, la implementación, la traducción y la verificación propia. Otra sesión del mismo modelo revisó los cálculos y las correcciones anteriores. Anthropic Claude Code señaló la necesidad de contar las observaciones distintas y los límites de compartir la misma aritmética. Su revisión no incluyó el programa integrado ni los textos completos en cinco idiomas. No hubo revisión humana. La revisión separada de esta edición abarca la reproducción de las pruebas integradas y la comparación del significado en los cinco textos.
+
 ### Traslado del repositorio · 2026-12-28
 
 Por decisión de la persona responsable de la investigación, se transfirió el repositorio a Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) realizó la transferencia, actualizó los enlaces y los datos de citación, editó las cinco versiones y efectuó comprobaciones propias. Una sesión de apoyo con la misma configuración examinó los enlaces antes del traslado. Los resultados de investigación no han cambiado.
@@ -645,6 +693,18 @@ Revisó los experimentos y resúmenes originales y recalculó por separado los r
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
+
+### [O modelo mantém a vantagem sem a hipótese de arredondamento?](studies/rounding/README.pt-BR.md) · 2026-12-29
+
+Investigamos se uma conclusão mantida permite conservar a citação anterior. A análise inicial da retirada da premissa contou os casos por método de exibição. Ao agrupar pelo que o destinatário distingue, os 36 casos com decisão passam a 20 observações distintas. Em 4 mantém-se o contraexemplo, em 8 mudam as evidências e em 8 suspende-se o julgamento. Distinguimos a resposta adicional do restabelecimento da premissa. A concordância entre linguagens não comprova de modo independente a aritmética compartilhada.
+
+As ferramentas existentes permitiram conferir conclusões e citações separadamente. Não sabemos se usuários novos cometem menos erros ou se os testes bastam para outros cálculos. Mudanças na exibição ou nas condições de citação exigem nova verificação.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+O pesquisador solicitou a comparação com ferramentas existentes. As correções simuladas e os critérios de verificação foram elaborados para este estudo. Uma sessão do OpenAI Codex Desktop fez o projeto, a implementação, a tradução e a conferência do próprio trabalho. Outra sessão do mesmo modelo revisou os cálculos e as correções anteriores. O Anthropic Claude Code apontou a necessidade de contar observações distintas e os limites da aritmética compartilhada. A revisão não incluiu o programa integrado nem os textos completos em cinco idiomas. Não houve revisão humana. A revisão separada desta edição abrange a reprodução das verificações integradas e a comparação do significado dos cinco textos.
 
 ### Transferência do repositório · 2026-12-28
 

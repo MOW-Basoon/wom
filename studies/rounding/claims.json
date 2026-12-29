@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "study": "rounding",
+  "revision": 1,
+  "source": "synthetic",
+  "entry": "check.py",
+  "checksums": {
+    "bounds.sql": "c8b334d8c6c5ba8d02c4b19d6fed304b59b91f7e27d1af78952291a22328b649",
+    "support.sql": "5585cb317b0f395d1caec5070160a5cd41bbad16b8f9ade80b5a475a548be167",
+    "counts.R": "17251aa9684209c051036e2863017084bd6d97953e87d05efe8b6e47ac2010df",
+    "counts.jl": "40e7da5fbb69ebd45a968ae507b02fc6d392f1d68466497e887560194fa1ca48",
+    "check.py": "9ae4d0461adf16366a4526dd3bb7edfbbd31d3add422dd04b37465f08e826d5c",
+    "ports.py": "bd098d7cd538345752862e310920c49cff37168f19e032af46f0db6239c6ad04",
+    "results.json": "a07a4c9da4425574326fe71679b86f3e5af7fe5e40c0366ccdfc71ee48e9bce2"
+  },
+  "claims": [
+    {
+      "id": "rounding.1",
+      "expected_paths": [
+        "/evidence/occurrences",
+        "/evidence/distinct",
+        "/evidence/history_digest"
+      ]
+    },
+    {
+      "id": "rounding.2",
+      "expected_paths": [
+        "/support"
+      ]
+    },
+    {
+      "id": "rounding.3",
+      "expected_paths": [
+        "/arithmetic/columns",
+        "/arithmetic/series_sha256",
+        "/arithmetic/probes"
+      ]
+    }
+  ],
+  "source_reference": {
+    "publication": "Yogatama et al. (2011), EMNLP, 594–604",
+    "work": "https://aclanthology.org/D11-1055/",
+    "location": "Table 4",
+    "displayed_percentages": [
+      [
+        2004,
+        56,
+        69
+      ],
+      [
+        2005,
+        60,
+        70
+      ],
+      [
+        2006,
+        50,
+        72
+      ]
+    ],
+    "synthetic_cohort_per_year": 200,
+    "corrections_in_first_year": 12
+  },
+  "scope": {
+    "default": "Python and SQLite. Reconstruct expected numeric columns without launching R or Julia.",
+    "native": "python -X utf8 -B studies/rounding/check.py --native",
+    "requires": [
+      "Rscript 4.6.2",
+      "Julia 1.13.6"
+    ],
+    "limitations": "Fixed scenarios only. No empirical claim about the source study."
+  }
+}

@@ -25,6 +25,7 @@ En el primer ejemplo en Python, si C no respondió, B pudo recibir dos o tres no
 - [Propuesta de diseño](docs/design.md#es)
 - [¿Sigue siendo válida la evidencia tras una corrección?](examples/03-corrections/README.es.md)
 - [67–75 · Qué preguntar de antemano y qué verificar después](studies/67-75/README.es.md)
+- [¿Mantiene el modelo su ventaja sin el supuesto de redondeo?](studies/rounding/README.es.md)
 
 ## Créditos y contribuciones
 

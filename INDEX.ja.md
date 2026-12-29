@@ -17,5 +17,6 @@
 - [34 · 規則が変わっても以前の判定を使えるか](studies/34-transition/README.ja.md) · [claims.json](studies/34-transition/claims.json) · [check.py](studies/34-transition/check.py)
 - [49 · プログラムの実行前に前提の抜けを見つけられるか](studies/49-preconditions/README.ja.md) · [claims.json](studies/49-preconditions/claims.json) · [check.py](studies/49-preconditions/check.py)
 - [67–75 · 事前に尋ねられることと後から確認できること](studies/67-75/README.ja.md) · [claims.json](studies/67-75/claims.json) · [check.py](studies/67-75/check.py)
+- [丸めの仮定を外してもモデルは優位か](studies/rounding/README.ja.md) · [claims.json](studies/rounding/claims.json) · [check.py](studies/rounding/check.py)
 
 [研究記録とAIの貢献](RESEARCH.md#ja) · [引用方法](CITATION.cff) · [貢献方法](CONTRIBUTING.md#ja) · [利用条件](LICENSING.md#ja) · [AIエージェント向け手引き](AGENTS.md)

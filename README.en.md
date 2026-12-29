@@ -25,6 +25,7 @@ In the first Python example, B may have received two or three nominations if C d
 - [Design proposal](docs/design.md#en)
 - [Does the evidence still hold after a correction?](examples/03-corrections/README.en.md)
 - [67–75 · What can we ask in advance and verify later?](studies/67-75/README.en.md)
+- [Does the model still lead without the rounding assumption?](studies/rounding/README.en.md)
 
 ## Credits and contributions
 

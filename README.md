@@ -25,6 +25,7 @@ python -B examples/02-evidence/check.py
 - [설계안](docs/design.md#ko)
 - [정정 뒤에도 근거가 남는가](examples/03-corrections/README.md)
 - [67–75 · 미리 물어볼 수 있는 것과 나중에 확인할 수 있는 것](studies/67-75/README.md)
+- [반올림 전제를 거둬도 모형이 앞서는가](studies/rounding/README.md)
 
 ## 기록과 기여
 

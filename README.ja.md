@@ -25,6 +25,7 @@ Pythonによる最初の例では、Cが無回答ならBの被指名回数は2�
 - [設計案](docs/design.md#ja)
 - [訂正後も判断の根拠は残るか](examples/03-corrections/README.ja.md)
 - [67–75 · 事前に尋ねられることと後から確認できること](studies/67-75/README.ja.md)
+- [丸めの仮定を外してもモデルは優位か](studies/rounding/README.ja.md)
 
 ## 記録と貢献
 

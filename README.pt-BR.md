@@ -25,6 +25,7 @@ No primeiro exemplo em Python, se C não respondeu, B pode ter recebido duas ou 
 - [Proposta de design](docs/design.md#pt-br)
 - [As evidências continuam válidas após uma correção?](examples/03-corrections/README.pt-BR.md)
 - [67–75 · O que perguntar de antemão e o que conferir depois](studies/67-75/README.pt-BR.md)
+- [O modelo mantém a vantagem sem a hipótese de arredondamento?](studies/rounding/README.pt-BR.md)
 
 ## Créditos e contribuições
 

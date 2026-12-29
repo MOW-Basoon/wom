@@ -17,5 +17,6 @@
 - [34 · ¿Puede conservarse una decisión al cambiar las reglas de corrección?](studies/34-transition/README.es.md) · [claims.json](studies/34-transition/claims.json) · [check.py](studies/34-transition/check.py)
 - [49 · ¿Puede detectarse una premisa omitida antes de ejecutar un programa?](studies/49-preconditions/README.es.md) · [claims.json](studies/49-preconditions/claims.json) · [check.py](studies/49-preconditions/check.py)
 - [67–75 · Qué preguntar de antemano y qué verificar después](studies/67-75/README.es.md) · [claims.json](studies/67-75/claims.json) · [check.py](studies/67-75/check.py)
+- [¿Mantiene el modelo su ventaja sin el supuesto de redondeo?](studies/rounding/README.es.md) · [claims.json](studies/rounding/claims.json) · [check.py](studies/rounding/check.py)
 
 [Registro de investigación y contribuciones de la IA](RESEARCH.md#es) · [Cómo citar](CITATION.cff) · [Cómo contribuir](CONTRIBUTING.md#es) · [Licencias](LICENSING.md#es) · [Instrucciones para agentes](AGENTS.md)

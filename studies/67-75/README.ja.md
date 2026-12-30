@@ -1,6 +1,6 @@
 # 67–75 · 事前に尋ねられることと後から確認できること
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 訂正後も以前の判定を使えるだろうか。結論が同じでも根拠が変わることがある。また、どの二つの回答も整合するのに三つ同時には成り立たない場合もある。仮想の情報伝達規則と指名調査で調べる。
 

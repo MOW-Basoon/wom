@@ -1,63 +1,63 @@
-# 67–75 · 미리 물어볼 수 있는 것과 나중에 확인할 수 있는 것
+# 67–75 · What can we ask in advance and verify later?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-정정 뒤에도 예전 판정을 쓸 수 있을까? 같은 결론의 근거가 바뀌기도 하고, 두 답씩은 맞아도 세 답을 함께 설명할 수 없는 경우도 있다. 가상 전달 규칙과 지목 조사로 확인한다.
+Can we reuse a finding after a correction? Its supporting records can change even when its value stays the same. And each pair of answers can be plausible without all three fitting together. We test both issues with simulated disclosure policies and nominations.
 
-## 67·68 · 한 답이 빠진다면
+## 67·68 · What if a reply goes missing?
 
-검사 S와 N은 통과하면 1이다. 과거 기록의 분류는 15가지다. 원래 상태 z=2N+S 중 같은 기록을 낳는 상태끼리 묶는다. 상태 순서대로 처음 보는 묶음에 0부터 번호를 붙여 네 자리 4진수로 읽는다. 정정 대상 f가 0이면 S, 1이면 N을 통과로 설정한다. 이미 통과해도 된다. 전달 규칙 p의 2z+f번째 비트가 켜지면 두 값이 이제 다른지 답한다. 꺼져 있으면 보류 사실이 보인다. 가능한 규칙은 256개다.
+Checks S and N take the value 1 on success. There are 15 partitions of the original states z=2N+S by earlier records. Number the groups from 0 in order of first appearance and read their labels in state order as a four-digit base-4 number. Set S to pass if the target f is 0, or N if it is 1, even if it already passed. If bit 2z+f of policy p is set, report whether the two values now differ. Otherwise the recipient sees a withheld answer. There are 256 policies.
 
-수신자는 규칙을 안다. 과거에 구별되지 않던 원상태가 메시지로 하나로 좁혀지는 경우가 하나라도 있으면 불허한다. 정정 대상까지 따로 아는지는 판정표를 만들기 전에 고정한다. 질문자는 고정된 분류를 모르고 규칙 하나의 허용 여부만 정확히 물을 수 있다. 비용은 질문마다 같다. 목표는 모든 규칙의 판정 복원이다. 가중치 75·45·45·77은 모두 양수라 새로 특정되는 경우가 있는지만 볼 때는 결과에 영향이 없다.
+The recipient knows the policy. Disallow it if any message uniquely identifies a previously ambiguous original state. Whether the recipient also learns the target is fixed before constructing the table. An analyst unaware of the fixed partition can ask only whether an individual policy is allowed. Answers are exact and questions have equal cost. The goal is to reconstruct every decision. The weights 75·45·45·77 are positive and do not affect whether any new identification is possible.
 
-| 수신자에게 정정 대상 통지 | 고정 최소 | 적응형 최소 최악 | 한 자리 누락 시 고정 최소 |
+| Target disclosed | Fixed minimum | Adaptive minimax | Fixed minimum with one missing position |
 |---|---:|---:|---:|
-| 아니요 | 5 | 4 | 7 |
-| 예 | 6 | 6 | 12 |
+| No | 5 | 4 | 7 |
+| Yes | 6 | 6 | 12 |
 
-분류 15개의 모든 쌍을 구별하는 열을 찾고, 적응형에서는 두 갈래 모두 풀 수 있어야 한다. 허용으로 남는 집합이 같을 때만 분기를 합친다. 대상 미통지에서 고정 4문이면 각 열은 7대8로 나눠야 하나 이 조건의 조합으로 최대 9개 분류만 구별된다. 대상 통지에서는 분류 20을 다른 여섯 분류와 각각 구별하는 유일한 열 유형이 모두 다르다.
+We seek columns separating every pair of the 15 partitions. An adaptive split must work on both branches. Merge branches only when the sets remaining after a yes coincide. Without target disclosure, each of 4 fixed questions would need a 7-to-8 split. All such combinations distinguish at most 9 partitions. With disclosure, the only column types separating partition 20 from six particular alternatives are all different.
 
-빠진 위치를 알고 누락 자체는 단서를 주지 않을 때, 분류 쌍마다 적어도 두 자리에서 달라야 하고 그 조건으로 충분하다. 미통지에서는 길이 6의 해가 없음을 전수 분기로 확인했다. 통지에서는 필수 유형마다 두 자리가 필요하다. 규칙 64·128·192처럼 같은 유형 전체가 빠지면 분류 20과 1을 구별할 수 없다. 모호한 예는 사전순 최소 쌍을 고른다. 미통지의 최소 고정 목록에서 한 답을 뒤집은 75건 중 36건은 다른 적법한 기록과 같았다. 일관성이 진위나 익명성을 보장하지 않는다.
+If the missing position is known and gives no clue, each pair must differ in at least two positions, which also suffices. Without disclosure, exhaustive branching ruled out length 6. With disclosure, each required type needs two positions. Losing an entire type such as policies 64·128·192 leaves partitions 20 and 1 indistinguishable. Examples use the lexicographically smallest ambiguous pair. Without disclosure, among 75 single flips in the chosen minimum fixed list, 36 produced another admissible record. Consistency guarantees neither truth nor anonymity.
 
 [67](policies.py) · [68](policies.py)
 
-## 69·70 · 같은 판정과 같은 설명
+## 69·70 · Reusing findings and explanations
 
-A·B·C·D는 자기 외 한 사람을 지목하거나 아무도 지목하지 않는다. 가능한 배치는 256개다. A와 D는 B를 지목했고 B는 아무도 지목하지 않았다. C의 무응답을 무지명으로 가정했다가 가정만 철회하고, 마지막에는 C가 B를 지목했다고 관측한다. B가 정확히 두 표를 받았는지(E), 단독 선두인지(T)를 묻는다. 모든 배치의 답이 같으면 확정하고 참과 거짓이 다 가능하면 보류한다.
+Each of A, B, C and D nominates one other person or nobody. There are 256 assignments. A and D nominate B, and B nominates nobody. We initially impute no nomination for C’s missing answer, withdraw only that assumption, then observe C nominating B. Does B receive exactly two nominations (E)? Is B the unique leader (T)? A question is settled if all compatible assignments agree and left open if both truth values occur.
 
-근거 부분집합과 답별 예를 달리한 1248건 중 지정된 기록과 일치한 것은 6건, 같은 답의 집합을 보존하고 전체 자료에 맞는 예를 제시한 것은 이들을 포함해 73건이다. C의 관측과 가정은 값이 같아도 출처가 다르다.
+We varied the selected evidence and examples for each possible answer. Of 1248 reports, 6 reproduced the designated record. Including these, 73 preserved the set of possible answers and supplied examples consistent with all the data. An observation and an imputation for C have different origins even when equal.
 
-새 입력은 C의 상태 6가지와 나머지 중 최대 한 응답의 변경을 조합한 78개다. 5694쌍 중 판정은 1931쌍에서 유지됐다. 이전 판정이 하나면 새 자료가 옛 근거를 함의하고 가능한 배치가 남아 있을 때, 보류면 두 답의 예가 모두 살아 있을 때 유지가 보장된다. 이 충분조건으로 328쌍을 확인했다. 나머지 1603쌍도 판정은 같았지만 이 검사만으로는 확인하지 못했다.
+Crossing 6 states of C with a change to at most one other response yields 78 inputs. Among 5694 comparisons, 1931 kept the same verdict. For a settled verdict, it suffices that the new data imply the earlier supporting constraints and admit an assignment. For an open verdict, it suffices that both earlier examples remain possible. These sufficient tests certified 328 comparisons. The other 1603 unchanged verdicts required further checking.
 
-70 보조 비교에서는 시점과 질문마다 보고 하나를 정해 두고 새 입력과 조합한 468칸을 센다. 근거 수와 예 수를 맞춘 96가지 선택에서 확인 범위가 40칸에서 최대 41칸으로 늘 때마다 5칸을 얻고 4칸을 잃었다. 기존 범위를 모두 지킨 최댓값은 40칸이다.
+The supplement to 70 fixes one report per stage and question across 468 cells. Among 96 portfolios matched for counts of supporting items and examples, every increase from 40 certified cells to the maximum of 41 gained 5 and lost 4. Keeping all previously certified cells allowed at most 40.
 
 [69](study-69/check.py) · [70](study-70/check.py) · [70-cost](study-70-cost/compare.py)
 
-## 71·72 · 어떤 질문이 무엇을 인용했나
+## 71·72 · Which question cited which record?
 
-근거를 유지·재발급·철회·교체하는 등 정한 변경과 이전 인용 선택을 조합한 1728건에서 두 질문을 따로 센다. 3456칸 중 1089칸은 판정이 같아도 옛 인용이 일부 무효였다. 반대로 84칸은 판정이 변해도 무효가 된 인용이 없었다. 모두 원래 인용이 비어 있던 경우다.
+We combined earlier citation choices with specified changes including retention, reissue, withdrawal and replacement in 1728 cases, scoring two questions separately. Of 3456 cells, 1089 retained the verdict but lost at least one citation. Conversely, 84 changed verdict without losing a citation. All had empty original citation lists.
 
-계산에 쓸 수 있는지와 인용할 수 있는지를 구별한다. 마지막 관측에서 G는 B가 두 표 이상인지다. G와 T에 각각 ABC와 BCD를 인용하거나 두 목록을 맞바꾸면 항목별 인용 횟수는 같다. G에서만 A 인용을 금지하면 고쳐야 하는 문장은 달라진다. 각 질문에서 세 항목씩 고르고 최대 두 칸의 허용 범위를 바꾼 2064건 중 횟수만으로 무효 위치를 정할 수 없던 것은 1152건이다. E와 T에서는 E의 목록이 고정돼 516건 모두 정해졌다.
+Permission to calculate and permission to cite differ. At the last stage G asks if B has at least two nominations. Citing ABC for G and BCD for T or swapping the lists gives identical counts per item. Forbidding only G to cite A has different effects. With three citations per question and changes to at most two permissions, among 2064 cases counts alone left the invalidated locations ambiguous in 1152. For E and T the list for E was fixed, so all 516 cases were resolved.
 
 [71](study-71/check.py) · [72](study-72/check.py)
 
-## 73·74 · 들여다볼 수 없는 응답과 세 답의 관계
+## 73·74 · Hidden answers and joint consistency
 
-모든 적법한 응답을 다시 허용한다. 공개된 값 V와 달리 H는 연구자만 보고 계산에 쓰며 D는 계산에서도 제외해 가능한 값을 모두 남긴다. H와 D의 합은 최대 두 칸이다. 동료는 H의 가능한 배치마다 D를 바꿔 연구자의 판정을 구한다. 단일 질문 수신 기록 3456건 중 762건에서 판정이 하나로 정해지지 않았다. 연구자가 보류했다는 보고를 동료가 확인할 수 없는 경우도 있다.
+Allow all admissible responses again. V is visible. Only the researcher sees and uses H. D is excluded from the calculation, leaving every allowed value possible. At most two positions are H or D. For each assignment to H, the recipient varies D to derive the researcher’s verdict. Among 3456 single-question views, 762 did not identify a unique verdict. A recipient may be unable to verify a reported open verdict.
 
-같은 H를 공유하는 E·G·T를 함께 검사한다. B는 A를, D는 B를 지목하고 A와 C의 답은 H라고 하자. ‘아니요·예·아니요’에서 두 답씩 따로 맞출 수 있다. 하지만 앞의 두 답이면 B가 세 표를 받아야 하므로 T도 예다. 수신 기록 1152개와 판정 조합 27개를 곱한 31104건 중 이런 쌍별 검사를 통과하고도 함께 불가능한 경우는 9건이다.
+Check E, G and T with a common assignment to H. Suppose B nominates A, D nominates B and the answers of A and C are H. Each pair in “no, yes, no” is possible. But the first two answers require three nominations for B, so T must be yes. Crossing 1152 views with 27 verdict combinations gives 31104 cases, including 9 that passed every pairwise check yet were jointly impossible.
 
 [73](study-73/check.py) · [74](study-74/check.py)
 
-## 75 · 조사 규칙을 바꾸기 전에
+## 75 · Before changing the survey rules
 
-명부를 4~6명으로 바꾸고 지목 가능한 응답자 집합과 개인별 상한 1 또는 2를 달리한다. B가 적어도 세 표를 받으면 반드시 단독 선두인지 묻는다. 224조건 중 136개에서는 전제가 불가능했고, 나머지에서 유효 44개와 반례 44개를 구별했다. A와 D가 각각 B·C를, B가 C를, C가 B를 지목하면 B와 C는 세 표로 동점이다. B와 각 경쟁자의 득표를 함께 검사해 이 반례를 찾았다. 신고한 상한이 사실인지까지 확인하지는 못한다.
+Vary roster size from 4 to 6, the set of eligible nominators and the individual limit of 1 or 2. Must B be the unique leader with at least three nominations? Of 224 settings, 136 made the premise impossible. Of the rest, 44 upheld the implication and 44 had counterexamples. If A and D each nominate B and C, B nominates C and C nominates B, they tie at three. Comparing the vote counts for B and each rival jointly detected this tie. It cannot establish whether the declared limit is true.
 
 [75](study-75/check.py)
 
-## 재현과 범위
+## Reproduction and scope
 
-저장소 루트에서 Python 3.12와 내장 SQLite로 실행한다. SQL은 판정과 조합을 대조한다. 최소 질문 탐색은 Python이 담당한다. 저장된 중간값도 입력으로 쓰므로 단계별 재계산까지 대조한다. 코드 지문과 전체 결과가 맞으면 JSON을 출력하고 종료 코드 0을 반환한다. 결과 파일이 없거나 줄바꿈을 제외한 내용이 다르면 종료 코드 1로 멈추고 결과를 출력하지 않는다.
+Run from the repository root with Python 3.12 and its bundled SQLite. SQL cross-checks verdicts and combinations. Python solves the minimum question problems. Some steps read stored intermediate results, so their recomputation is checked as well. Matching source digests and full results produce JSON and exit status 0. A missing results file or a mismatch apart from line endings gives exit status 1 without printing results.
 
 ```sh
 python -X utf8 -B studies/67-75/check.py
@@ -65,14 +65,14 @@ python -X utf8 -B studies/67-75/check.py
 
 [check.py](check.py) · [claims.json](claims.json) · [results.json](results.json)
 
-wom contributors (2026). 연구 67–75, 개정 1. 이 저장소의 자작 가상 자료와 코드다. 조사 표본과 관찰 기간은 없다. 통지의 진위, 실사용 빈도, 사람의 시간, 독립 언어의 필요성은 평가하지 않았다. 문법과 컴파일러는 미정이다.
+wom contributors (2026). Studies 67–75, revision 1. Original synthetic data and code in this repository. No survey sample or observation period. We did not evaluate truthful reporting, real frequencies, human time or the need for a separate language. Syntax and compiler remain undecided.
 
 OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
 
-설계·구현·다섯 언어 초안·자체 검사와 동일 모델의 별도 대화 검토는 담당을 나눴다. 별도 검토는 기존 계산과 67의 정정을 확인했다. 이 묶음의 실행부와 안내도 같은 설정의 별도 검토 대상이다.
+One session handled design, implementation, drafts in five languages and self-checks. A separate session with the same model reviewed the underlying calculations and the correction to 67. The combined entry point and guide are in scope for a separate review with the same settings.
 
 Anthropic Claude Code · `claude-opus-5-6` · `high`
 
-기존 실험과 요약을 읽고 주요 수치를 별도 계산했다. 새 통합 실행부와 다섯 언어 전문은 당시 검토 범위 밖이다. 사람 감수는 없었다.
+Reviewed the underlying experiments and summaries and independently recalculated key results. That review did not cover the new combined runner or the five full texts. No human review.
 
-[처음으로](../../README.md) · [RESEARCH](../../RESEARCH.md#ko) · [CITATION.cff](../../CITATION.cff) · [LICENSING](../../LICENSING.md#ko)
+[Home](../../README.md) · [RESEARCH](../../RESEARCH.md#en) · [CITATION.cff](../../CITATION.cff) · [LICENSING](../../LICENSING.md#en)

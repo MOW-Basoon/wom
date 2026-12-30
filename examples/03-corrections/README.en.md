@@ -1,6 +1,6 @@
 # Does the evidence still hold after a correction?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 A synthetic nomination survey shows when a late reply ends an assumption and what can still support an earlier conclusion.
 

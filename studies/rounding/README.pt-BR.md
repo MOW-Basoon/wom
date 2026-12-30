@@ -1,6 +1,6 @@
 # O modelo mantém a vantagem sem a hipótese de arredondamento?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 O modelo pode manter a vantagem mesmo quando é preciso trocar as evidências citadas. Neste exemplo, R e Julia realizam operações de ponto flutuante binário na mesma ordem. A concordância mostra que o cálculo é reproduzível nos dois ambientes. Ela não comprova de modo independente a validade da aritmética.
 

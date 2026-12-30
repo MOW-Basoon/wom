@@ -1,6 +1,6 @@
 # 49 · プログラムの実行前に前提の抜けを見つけられるか
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 どの確認が欠けているかは研究計画によって変わる。研究 49 では、Python の検査器と SQLite で表現した wom の規則案が同じ抜けを検出した。両方とも読み取れないプログラムもあった。
 

@@ -1,6 +1,6 @@
 # 04 · When does a blank identifier require a follow-up?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Did the proportion answering “yes” increase among people actually surveyed at both waves? At each wave the three rows are A, B and a person whose identifier is blank. The links for A and B are confirmed. Neither unidentified row belongs to A or B. The two rows may represent the same person or different people. This experiment assumes an external source can check that link.
 

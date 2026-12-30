@@ -1,6 +1,6 @@
 # wom · 一覧
 
-[한국어](INDEX.md) · [English](INDEX.en.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
+[English](INDEX.md) · [한국어](INDEX.ko.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
 
 [README](README.ja.md) · [documents.tsv](documents.tsv) · [設計案](docs/design.md#ja) · [claims.tsv](examples/claims.tsv) · [CI](docs/ci.md#ja)
 

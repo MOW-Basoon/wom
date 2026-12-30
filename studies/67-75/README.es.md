@@ -1,6 +1,6 @@
 # 67–75 · Qué preguntar de antemano y qué verificar después
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 ¿Se puede reutilizar una conclusión tras una corrección? Sus fundamentos pueden cambiar aunque se mantenga el resultado. Además, cada par de respuestas puede ser compatible sin que las tres lo sean a la vez. Lo estudiamos con reglas de comunicación y encuestas de nominación simuladas.
 

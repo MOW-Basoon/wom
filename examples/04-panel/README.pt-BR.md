@@ -1,6 +1,6 @@
 # 04 · Quando um identificador em branco exige nova consulta?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 A proporção de “sim” aumentou entre as pessoas que de fato participaram das duas ondas? Em cada onda as três linhas correspondem a A, B e uma pessoa com identificador em branco. Os vínculos de A e B estão confirmados. Nenhuma das linhas sem identificação pertence a A ou B. Elas podem representar a mesma pessoa ou pessoas distintas. Pressupomos uma fonte externa capaz de confirmar o vínculo.
 

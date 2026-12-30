@@ -1,6 +1,6 @@
 # Does the model still lead without the rounding assumption?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 A model can retain its lead even when the evidence cited for it needs to change. R and Julia perform binary floating-point operations in the same order here. Their agreement shows reproducibility across these environments. It does not independently establish the validity of the arithmetic.
 
@@ -69,4 +69,4 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 The researcher requested a comparison with existing tools. We constructed the simulated corrections and checks for this study. An OpenAI Codex Desktop session designed, implemented, translated and checked the work. A separate session using the same model reviewed earlier computations and corrections. Anthropic Claude Code identified the need to report distinct observations and the limits of shared arithmetic. Its review excluded the combined program and the five full texts. No human review. Separate review of this edition covers reproduction of the combined checks and comparison of meaning across the five texts.
 
-[wom](../../README.en.md) · [RESEARCH](../../RESEARCH.md#en)
+[wom](../../README.md) · [RESEARCH](../../RESEARCH.md#en)

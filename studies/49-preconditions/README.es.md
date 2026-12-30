@@ -1,6 +1,6 @@
 # 49 · ¿Puede detectarse una premisa omitida antes de ejecutar un programa?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Que falte una comprobación depende del plan de investigación. En el estudio 49, un verificador en Python y una propuesta de reglas para wom expresada en SQLite detectaron las mismas omisiones. Hubo programas que ninguno pudo interpretar.
 

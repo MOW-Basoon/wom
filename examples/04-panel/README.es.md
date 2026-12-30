@@ -1,6 +1,6 @@
 # 04 · ¿Cuándo exige una nueva consulta un identificador en blanco?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 ¿Aumentó la proporción de «sí» entre quienes participaron en ambas rondas? En cada ronda las tres filas corresponden a A, B y una persona con el identificador en blanco. Los enlaces de A y B están confirmados. Ninguna fila sin identificar corresponde a A ni a B. Pueden representar a la misma persona o a dos distintas. Suponemos que una fuente externa permite comprobar ese enlace.
 

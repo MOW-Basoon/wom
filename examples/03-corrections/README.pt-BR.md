@@ -1,6 +1,6 @@
 # As evidências continuam válidas após uma correção?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Uma pesquisa fictícia de indicações permite examinar quando um pressuposto deixa de valer após a chegada de uma resposta tardia e quais evidências sustentam a conclusão anterior.
 

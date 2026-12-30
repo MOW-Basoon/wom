@@ -1,78 +1,78 @@
-# 04 · 식별 표시가 비었을 때, 언제 다시 물어야 할까?
+# 04 · When does a blank identifier require a follow-up?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-두 시점에 실제로 모두 조사된 사람들 사이에서 ‘예’ 비율이 늘었는지 묻는다. 각 시점의 세 행은 A, B, 식별 표시가 빈 한 명 순이다. A와 B의 대응은 확인했다. 나머지 두 행은 A나 B에 해당하지 않으며 서로 같은 사람일 수도, 다른 사람일 수도 있다. 이 예제에서 사람이 같다는 정보는 외부에서 확인할 수 있는 전제다.
+Did the proportion answering “yes” increase among people actually surveyed at both waves? At each wave the three rows are A, B and a person whose identifier is blank. The links for A and B are confirmed. Neither unidentified row belongs to A or B. The two rows may represent the same person or different people. This experiment assumes an external source can check that link.
 
-**한 칸의 정정이 필요한 질문을 바꾼다.** 두 조사에서 1이 ‘예’일 때 `000 → 010`을 보자. 다른 사람이면 확인된 두 명을 비교해 1/2 증가한다. 같은 사람이면 세 명 중 한 명이어서 1/3 증가한다. 증가 여부는 이미 알지만 정확한 증가폭을 알려면 동일인 여부를 확인해야 한다. 이전 조사의 마지막 값 하나를 고쳐 `001 → 010`이 되면 같은 사람일 때는 변화가 0이다. 이제 증가 판정에도 확인이 필요하다.
+**One correction changes the question we need to ask.** With 1 meaning “yes” at both waves, take `000 → 010`. If the two people differ, the two confirmed pairs give an increase of 1/2. If they are the same person, the increase is 1/3 among three pairs. We know there was an increase. Its size requires the link. Correcting just the last earlier response gives `001 → 010`. Now the change is 0 if the link holds. Even the direction requires clarification.
 
-## 응답과 부호는 따로 확인한다
+## Check the response and the code separately
 
-`?`는 무응답이다. 관측된 원부호 0이 ‘예’일 수도 있다. 두 시점의 ‘예’ 부호가 모두 0이고 세 명이 동일하다면 `000 → 00?`의 가능한 차이는 −1/3과 0이다. 차이는 나중 비율에서 이전 비율을 뺀다. 무응답을 ‘아니오’로 놓으면 −1/3이다. 원부호 0을 채우면 0이 된다. 대체 가정을 철회하면 가정에 의존한 질문을 철회 상태로 남기고 원자료의 두 가능성을 보존한다.
+`?` denotes nonresponse. A recorded 0 can mean “yes”. If 0 means “yes” at both waves and all three people match, `000 → 00?` permits −1/3 and 0. We subtract the earlier proportion from the later one. Imputing “no” gives −1/3. Filling in raw 0 gives 0. Withdrawing the imputation assumption retires the conditional question and leaves both original possibilities intact.
 
-각 무응답은 독립적으로 예·아니오가 가능하다. 모든 가능한 차이가 양수면 증가 확정, 모두 0 이하면 반증, 양쪽이 있으면 보류다. `000 → 01?`에서 1이 ‘예’라면 동일인 여부를 몰라도 증가가 확정된다. 가능한 수치는 1/3, 1/2, 2/3이다.
+Each missing answer can independently be yes or no. An increase is confirmed if every possible difference is positive, refuted if all are at most 0 and open otherwise. In `000 → 01?` with 1 meaning “yes”, the increase is certain even without the link. The possible changes are 1/3, 1/2 and 2/3.
 
 [panel.py](panel.py) · [paired.sql](paired.sql) · [compare.py](compare.py) · [questions.py](questions.py)
 
-## 무엇을 먼저 물었나
+## Which fields did we ask for?
 
-원응답 6개가 각각 0·1·미상인 729가지에 동일인 여부와 시점별 부호 2개의 조합 8가지를 붙여 5,832건을 만들었다. Python은 누락된 응답을 모두 채워 보았다. SQLite는 두 연결 조건별로 응답한 ‘예’ 수의 차이와 양쪽 무응답 수를 세었다. 이전 누락 수를 빼고 이후 누락 수를 더한 두 끝 사이의 모든 정수를 해당 인원수로 나누면 같은 수치 집합이 나온다. 서로 다른 연결 조건의 결과는 합집합으로 유지한다.
+There are 729 assignments of 0, 1 or missing to 6 responses. Combining each with 8 assignments to the link and the 2 yes codes gives 5,832 cases. Python enumerated all missing responses. For each link hypothesis SQLite counted the difference in observed yes counts and nonresponses at each wave. Subtract the earlier missing count and add the later missing count to get the two endpoints. Dividing each integer in that span by the number of pairs gives the same set as enumeration. We take the union across link hypotheses.
 
-물어볼 수 있는 것은 대응과 두 부호뿐이다. 실제 무응답은 다시 수집하지 않는다. 조합마다 같은 가중치를 주고, 일괄 방식은 답을 듣기 전에 필요한 최소 항목을 고른다. 순차 방식은 받은 답에 따라 다음 항목을 골라 확인 수의 합을 최소화한다. 동률이면 대응, 이전 부호, 이후 부호 순이다. 표의 단위는 확인한 항목 수이며 마지막 두 열은 순차 확인의 내역이다.
+Only the link and the two codes are available for follow-up. We do not collect missing responses. Give each assignment equal weight. The batch method picks the smallest sufficient set of fields before seeing any reply. The adaptive method picks the next field after each reply to minimize total checks. Ties favor the link, then the earlier and later codes. The unit is one field checked. The last two columns split the adaptive total.
 
-| 계산 목표 | 모두 확인 | 최소 일괄 | 순차 확인 | 완전 자료 512건 | 무응답 포함 5,320건 |
+| Goal | All fields | Minimum batch | Adaptive | Complete, 512 | With nonresponse, 5,320 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 증가 여부 | 17,496 | 13,536 | 8,880 | 784 | 8,096 |
-| 단일 변화량 또는 미확정 | 17,496 | 2,784 | 2,192 | 1,232 | 960 |
-| 가능한 변화량 전체 | 17,496 | 16,168 | 13,992 | 1,232 | 12,760 |
-| 대체 후 증가 여부 | 17,496 | 11,072 | 7,424 | 784 | 6,640 |
-| 대체 후 단일 변화량 | 17,496 | 16,096 | 13,328 | 1,232 | 12,096 |
+| Increase | 17,496 | 13,536 | 8,880 | 784 | 8,096 |
+| Point change or unresolved | 17,496 | 2,784 | 2,192 | 1,232 | 960 |
+| All possible changes | 17,496 | 16,168 | 13,992 | 1,232 | 12,760 |
+| Increase after imputation | 17,496 | 11,072 | 7,424 | 784 | 6,640 |
+| Point change after imputation | 17,496 | 16,096 | 13,328 | 1,232 | 12,096 |
 
-단일 변화량을 묻는 경우 5,000건은 부호와 대응을 모두 알아도 값을 하나로 정할 수 없다. 이때 ‘미확정’으로 답할 수 있어 질문이 줄어든다. 무응답이 없는 경우 단일 수치에 필요한 확인이 증가 판정보다 많았다.
+In 5,000 cases even knowing the link and both codes does not identify a single change. The option to report “unresolved” reduces the number of questions. With complete responses, the point change required more checks than the direction.
 
-## 정정과 철회 뒤에 다시 한 일
+## After corrections and withdrawals
 
-기본 정정은 A의 이전 값과 식별 표시가 빈 행의 이후 값을 각각 고치거나 채우고, 관측된 B의 이후 값은 철회한다. 값이 다른 경우에만 이전 A·B를 맞바꾼다. 다른 실험에서는 변경 범위가 달라진다.
+In the main edit grid we separately correct or fill the earlier answer for A and the later answer in the unidentified row. We withdraw B’s later answer when observed and swap the earlier answers of A and B only if they differ. Other experiments use different edits.
 
 [updates.py](updates.py) · [library.py](library.py) · [preserve.py](preserve.py)
 
-응답 정정·추가·철회, A와 B의 이전 값 교환, 대응·부호 판본 변경이나 근거 철회, 대체 가정 철회, 표시명 변경을 한 번씩 따로 적용했다. 같은 변경 66,096건에서 목표 5개를 따로 평가한 330,480건이다. 독립 표본이 아니다. 가정에만 의존한 질문 11,664건은 철회했다. 나머지 318,816건에서 매번 새로 질문하면 458,520항목, 유효한 확인 내용을 보존하면 100,220항목을 물었다. 이 중 바뀐 판본의 재확인이 56,944개, 새로 필요해진 항목이 43,276개였다.
+We separately corrected, supplied or withdrew a response, exchanged the earlier values for A and B, revised or withdrew link or coding evidence, withdrew imputation or renamed the record. Evaluating 5 goals separately on the same 66,096 edits gives 330,480 trials. These are dependent comparisons. We retired 11,664 evaluations tied to the withdrawn assumption. For the remaining 318,816, asking from scratch required 458,520 field checks. Keeping still-valid replies required 100,220, including 56,944 renewed checks on changed versions and 43,276 first requests.
 
-판본 변경을 무시한 경우 답 40,280건이 틀렸다. 이와 별도로 답은 같아도 유효한 근거만으로 뒷받침되지 않는 경우가 16,816건이었다. 아래 세 방식은 현재 자료와 정정 통지를 모두 받았다. Python 자료와 같은 정보를 JSON으로 옮긴 기록에 같은 선택 규칙을 적용했다. 양쪽에서 답과 확인 순서가 같았다. 공통 표현 자체의 우월성을 보여 주는 비교는 아니다.
+Ignoring version changes gave 40,280 wrong answers. Another 16,816 matched the answer but lacked sufficient current evidence. The three methods below received the current data and notices. We applied the same selection rule to Python data and a JSON record carrying the same information. Answers and question order agreed. This comparison does not establish an advantage for the shared representation itself.
 
-| 이전에 보관한 것 | 재계산한 목표 건수 | 새로 계산할 조건별 답 수 |
+| Previously retained | Goal evaluations with a rebuild | Conditional outputs recomputed |
 | --- | ---: | ---: |
-| 답 하나와 그때 확인한 항목 | 160,104 | 384,692 |
-| 같은 답이 나는 조건도 표시 | 155,548 | 361,488 |
-| 조건별 답 여덟 개 | 69,200 | 218,148 |
+| One answer and its supporting fields | 160,104 | 384,692 |
+| Also mark conditions yielding that answer | 155,548 | 361,488 |
+| Eight conditional outputs | 69,200 | 218,148 |
 
-첫 수는 조건별 답을 하나라도 다시 만든 평가 건수다. 둘째 수는 판정에 필요해 다시 계산한 조건별 답의 총수다. 여덟 답을 보관해도 재계산한 뒤 최종 답이 같았던 경우가 36,918건이었다. 사전에 전부 생략할 수 있었다는 뜻은 아니다. 저장·검사 비용이나 사람의 작업 시간은 측정하지 않았다.
+The first count covers evaluations that rebuilt at least one conditional output. The second counts the individual conditional outputs rebuilt for the planner. Even with eight outputs retained, 36,918 evaluations had the same final answer after rebuilding. That does not establish that all those computations could have been skipped in advance. We did not measure storage costs, validation costs or human time.
 
-원래 순차 규칙에서 다시 확인한 56,944항목의 내역은 동일인 여부 15,428개, 이전 부호 13,964개, 이후 부호 27,552개였다.
+Of the 56,944 renewed checks under the original adaptive rule, 15,428 concerned the link, 13,964 the earlier code and 27,552 the later code.
 
-**합계가 작아도 개별 질문은 늘 수 있다.** 이전 부호가 0, 이후 부호가 1이고 두 미상 행은 다른 사람이라고 하자. `000 → 001`에서 이전 부호만 확인한 뒤 `100 → 001`로 정정했다. 새로 시작하면 이후 부호만 물으면 되지만, 이전 답을 주고 동률에서 대응을 우선하면 대응과 이후 부호를 모두 묻는다. 이런 역전은 114건이었다. [비용이 같을 때 처음부터 확인할 순서를 우선](priority.py)하니 0건이 됐다. 전체 확인 수는 100,220개에서 100,276개로 늘었다. 원래 비교는 이후 부호에만 값이 그대로인 재발행을 넣었다. 별도로 세 항목에 반전과 동일 값 재발행을 같은 수로 둔 판본 변경 174,960건만 비교하니 두 규칙 모두 99,616개를 확인했다.
+**A smaller total can hide longer individual paths.** Suppose the earlier yes code is 0, the later code is 1 and the two unidentified people differ. After checking only the earlier code in `000 → 001`, correct the panel to `100 → 001`. Starting over requires only the later code. Keeping the earlier answer and breaking a tie in favor of the link prompts checks of both the link and the later code. This reversal occurred in 114 trials. [Preferring the fresh order on ties](priority.py) reduced this count to 0 and raised the total from 100,220 to 100,276. Originally only the later code had unchanged reissues. In a separate comparison of 174,960 version changes, reversals and unchanged reissues were equally frequent for each of the three fields. Each policy then required 99,616 checks.
 
-## 한 번은 맞고 두 번째에 틀리는 반례
+## A shortcut that fails on the second edit
 
 [chains.py](chains.py) · [notice.py](notice.py) · [complement.py](complement.py)
 
-1이 ‘예’이고 두 미상 행이 서로 다른 사람으로 확인된 `000 → 001`에서 나중 마지막 값을 0으로 정정해도 당장 비교하는 두 명의 결과는 같다. 다음에 동일인으로 정정되면 세 번째 행도 포함해야 한다. 옛 표를 그대로 쓰면 증가로 잘못 판정한다. 실제 변화는 0이다. 한 조건에서만 재사용이 확인된 8,560건을 모든 조건에 유효하다고 간주하면, 다음 변경이 대응 정정일 때 6,838건, 대응 근거 철회일 때 4,598건이 틀렸다.
+Suppose 1 means “yes” and the unidentified rows are known to be different people. In `000 → 001`, correcting the last later response to 0 leaves the two current pairs unchanged. If the link is then corrected to “same person”, the third pair matters. The old table incorrectly gives an increase. The actual change is 0. Among 8,560 trials where reuse was verified for one branch only, treating every branch as current gave 6,838 errors on a link correction and 4,598 on withdrawal of the link evidence.
 
-판본 변경 116,640건에서 변경된 항목의 이름만 알려 주면 70,112항목을 추가로 물었다. 새 값이나 신뢰할 수 있는 변환 규칙을 매번 함께 보내면 추가 질문은 각각 13,072개였다. 대신 116,640건 모두에 추가 정보를 실었다. 새 판본에서 반드시 이진 값이 반전된다고 추정하면 13,632건이 틀린다.
+For 116,640 version changes, naming the revised field alone led to 70,112 further checks. Always including the new value or a trusted transformation rule reduced follow-up checks to 13,072 in either case. This sent additional information on all 116,640 notices. Assuming every new version reverses the old binary value gave 13,632 errors.
 
-두 ‘예’ 부호를 동시에 뒤집으면 원자료에서 가능한 차이의 집합은 부호가 반대로 바뀐다. ‘아니오’ 대체에서는 새 차이가 (이후 응답자 수 − 이전 응답자 수) / 동일인 수 − 반전 전 차이다. 이 보정 없이 수치에 음수 부호만 붙이면 2,916건 중 1,832건이 틀렸다. 각 대응 가설에서 두 시점의 응답자 수와 네 조건의 수치 결과를 알면 나머지 네 가지도 재구성할 수 있었다.
+Reversing both yes codes negates the set of possible changes in the original data. When imputing “no”, the new change equals (later respondent count − earlier respondent count) / number of pairs − change before reversal. Simple negation failed in 1,832 of 2,916 comparisons. Given the two respondent counts for each link hypothesis and the numerical results for four conditions, we reconstructed the other four.
 
-## 현재 표 전체를 보내지 않는다면
+## What if the full current table is unavailable?
 
-위에서는 정정 후의 전체 표를 받았다. [변경분만 받는 실험](patches.py)은 집계와 식별 표시가 빈 두 행의 응답을 남기고 A의 이전 응답을 철회했다는 통지를 받는다. `010 → 010`과 `100 → 010`의 기존 집계와 여덟 결과는 같다. 미상 행은 다른 사람이고 1이 ‘예’라면 철회 후 첫 자료의 증가 주장은 반증되고, 둘째는 보류된다.
+Above, the recipient saw the entire corrected table. In the [patch experiment](patches.py) the recipient keeps only counts and the two separate unidentified responses, then learns that A’s earlier response was withdrawn. Panels `010 → 010` and `100 → 010` had the same summaries and all eight outputs. With different unidentified people and 1 meaning “yes”, the increase is refuted after withdrawal in the first panel and open in the second.
 
-A의 이전 응답을 다른 기호로 바꾼 1,458건에 8가지 조건을 붙인 11,664건 중 1,232건에서 같은 정보로 서로 다른 증가 판정이 가능했다. 실제 오답 수와 구분한다. 신뢰할 수 있는 변경 전 값을 함께 받거나, A와 B의 원응답을 `0, 1, ?` 순으로 정렬했을 때 A의 값이 첫째인지 둘째인지 한 비트로 표시하면 전부 복원된다. 두 응답이 같으면 첫째로 둔다. 이 표시는 정해진 두 사람 중 A 한 명의 해당 시점 응답만 고칠 때 충분하다.
+Replacing A’s earlier answer with a different symbol gave 1,458 edits under 8 conditions each. In 1,232 of 11,664 cases the same retained information permitted different verdicts on the increase. These are ambiguous cases, not observed errors. All results were recovered with either the trusted old value or one bit recording which of the two sorted earlier values belongs to A. Sort A and B’s replies in `0, 1, ?` order and use the first position on ties. This suffices for editing just A’s response at that wave among two fixed people.
 
-**설계 판단.** 이 범위에서 기존 도구는 질문과 재검산을 선별할 수 있었다. 어떤 사람들을 비교하는지, 어느 변경을 신뢰하는지, 철회된 주장을 어떻게 표시할지는 미리 정해야 했다. 집단 비율을 위한 요약만으로 누가 ‘아니오’에서 ‘예’로 바뀌었는지는 알 수 없다. 이 실험은 독립 언어의 필요성을 입증하지 않는다.
+**Design judgment.** Existing tools could select follow-up questions and checks here. We still had to define the population, trusted changes and treatment of withdrawn claims. A summary for group proportions cannot tell us who moved from “no” to “yes”. The experiment does not establish a need for a standalone language.
 
-## 재현
+## Reproduction
 
-이 폴더에서 [실행 파일](check.py)을 사용한다. Python 3.12.10과 SQLite 3.49.1, 표준 라이브러리만 사용했다. 기본 실행은 작은 예시와 최초 질문을, 전체 실행은 수정·인계 검산까지 포함한다.
+Run the [entry point](check.py) in this folder. Tested with Python 3.12.10 and SQLite 3.49.1 using the standard library only. The default run covers the examples and initial questions. The full run adds corrections and transfer checks.
 
 ```sh
 python -B check.py
@@ -81,16 +81,16 @@ python -B crosscheck.py
 python -B report.py
 ```
 
-## 설계·실행·검사
+## Design, execution and checks
 
-‘아니오’ 대체는 무응답을 의미상 ‘아니오’로 둔다. 확인 항목 수를 세며 사람의 소요 시간은 측정하지 않는다. 동일한 모의 자료에서 Python과 SQLite를 대조한다. 자료와 코드는 자작 예제다. 인용할 때 예제 04와 커밋을 밝힌다. [wom contributors (2026)](../../CITATION.cff) · [Apache-2.0 / CC BY 4.0](../../LICENSING.md#ko)
+Imputing “no” assigns that meaning to a missing answer. We count fields checked and do not measure human time. Python and SQLite are compared on the same simulated data. The data and code are original examples. Cite example 04 and the commit used. [wom contributors (2026)](../../CITATION.cff) · [Apache-2.0 / CC BY 4.0](../../LICENSING.md#en)
 
-[확인 항목을 공유한 보고서](REPORT.md#ko) · [주장 색인](claims.tsv) · [RESEARCH](../../RESEARCH.md#ko)
+[Sharing checks across goals](REPORT.md#en) · [Claim index](claims.tsv) · [RESEARCH](../../RESEARCH.md#en)
 
 OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
 
-연구자가 질문과 공개 범위를 정했다. 설계 담당이 가상 자료와 프로그램을 작성하고 본문과 보충 보고의 다섯 언어 전문을 대조했다. 같은 설정의 다른 검토자가 결합판의 재현과 문서 대조를 맡았다.
+The researcher chose the questions and scope. The design lead created the synthetic data and programs and compared the main text and supplement in full across all five languages. A separate reviewer with the same settings is responsible for replication and document checks in the integrated edition.
 
 Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
 
-이전 초안에서 첫 표를 다시 계산하고 다섯 언어의 정의·첫 표·첫 해석을 대조했다. 본문 후반과 보충 보고를 끝까지 읽은 언어는 한국어뿐이었다. 사람의 학술·번역 감수와 사용자 실험은 없었다. wom 문법은 미정이다.
+For the previous draft this reviewer recalculated the first table and compared the definitions, first table and initial interpretation in five languages. Only the Korean text was read in full for the remaining sections and supplement. There was no human scholarly or translation review or user study. The syntax of wom remains open.

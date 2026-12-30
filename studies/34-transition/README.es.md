@@ -1,6 +1,6 @@
 # 34 · ¿Puede conservarse una decisión al cambiar las reglas de corrección?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Invertir el orden de las correcciones permitidas puede dar dos respuestas para un mismo registro. El estudio 34 compara qué registros se pueden transferir a otra regla antes e inmediatamente después de la primera corrección.
 

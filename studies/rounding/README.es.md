@@ -1,6 +1,6 @@
 # ¿Mantiene el modelo su ventaja sin el supuesto de redondeo?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 El modelo puede conservar la ventaja aunque haya que cambiar las pruebas citadas. En este ejemplo, R y Julia efectúan las mismas operaciones en coma flotante binaria y en el mismo orden. La coincidencia muestra que se reproduce el cálculo en ambos entornos. No aporta una demostración independiente de su validez aritmética.
 

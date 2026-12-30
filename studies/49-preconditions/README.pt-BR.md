@@ -1,6 +1,6 @@
 # 49 · É possível detectar uma premissa omitida antes de executar o programa?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Saber se falta uma verificação depende do plano de pesquisa. No estudo 49, um verificador em Python e uma proposta de regras para wom expressa em SQLite detectaram as mesmas omissões. Alguns programas ficaram fora do alcance de ambos.
 

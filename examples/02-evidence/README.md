@@ -1,8 +1,8 @@
-# 응답과 근거를 넘길 때
+# Passing on responses and evidence
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-세 가지 가상 조사로 어떤 정보를 기록해야 다음 분석을 재현할 수 있는지 확인한다. 코드와 수치는 검토 중인 설계 사례다. Python 3.12의 기본 라이브러리만 쓴다. 저장소 최상위에서 다음 명령을 실행한다.
+Three synthetic surveys illustrate what the next analyst needs to reproduce a result. These are design examples under review. Run the following command from the repository root with Python 3.12 and its standard library.
 
 ```sh
 python -B examples/02-evidence/check.py
@@ -14,22 +14,22 @@ python -B examples/02-evidence/check.py
 3  increased=yes  change_pp={+20,+40}  exact_needs=B
 ```
 
-1. 두 사람이 이미 B를 지명했다. C의 미응답과 “아무도 지명하지 않음”은 이 CSV 예제에서 같은 빈칸이다. 응답 여부를 따로 남기면 B의 최종 득표수는 미응답일 때 2표 또는 3표, 명시적 무지명일 때 2표다.
+1. Two people have already named B. In this CSV example, both a missing response from C and an explicit choice of nobody leave an empty cell. Keeping a separate response flag preserves the distinction. B may receive 2 or 3 nominations in the first case and exactly 2 in the second.
 
-2. 네 사람이 자기 외에 한 명까지 지명한다. 총 두 표라는 조건만 알고 있다. 가능한 54가지 중 B 단독 1위가 3가지, B와 C가 서로 지명한 경우가 1가지다. 두 조건이 함께 성립하는 경우는 0가지다. 서로 한 표씩 받으면 동점이다.
+2. Each of four people may name at most one other person. Only the total of two nominations is known. Of 54 possible configurations, B leads outright in 3 and B and C name one another in 1. Both conditions hold in 0 configurations. Reciprocal nominations use both votes and create a tie.
 
-3. 다섯 명 중 이전에 “예”라고 답한 사람은 한 명이다. 이후 조사표 A의 응답값은 (0, 1), B는 (0, 0, 1)이다. 각 조사표에서 “예”가 0인지 1인지 몰라도 비율은 증가했다. 변화량은 +20 또는 +40%포인트이고, 정확한 값을 정하려면 B의 부호만 확인하면 된다.
+3. One of five people previously answered yes. The later responses are (0, 1) on form A and (0, 0, 1) on form B. The share increased regardless of whether each form codes yes as 0 or 1. The change is +20 or +40 percentage points. Only the coding of B is needed to determine which.
 
-각 행은 서로 다른 조사다. 세 번째의 A와 B는 조사표를 가리킨다. 가능한 경우의 개수는 확률이 아니다. 이 예는 독립 언어의 필요성이나 실제 연구 시간 절감을 입증하지 않는다.
+Each line describes a separate survey. A and B in the third example are forms. Counts of possibilities do not give probabilities. These examples establish neither a need for a separate language nor time savings for researchers.
 
-[실행 코드](check.py) · [설계안](../../docs/design.md#ko) · [연구 기록](../../RESEARCH.md#ko) · [Apache-2.0 / CC BY 4.0](../../LICENSING.md#ko)
+[Code](check.py) · [Design proposal](../../docs/design.md#en) · [Research record](../../RESEARCH.md#en) · [Apache-2.0 / CC BY 4.0](../../LICENSING.md#en)
 
-자료와 코드는 이 예제를 위해 만들었다. 인용할 때 예제 번호와 사용한 커밋을 밝힌다. [wom contributors (2026)](../../CITATION.cff) · [주장 색인](../claims.tsv)
+The data and code were created for these examples. Cite the example number and the commit used. [wom contributors (2026)](../../CITATION.cff) · [Claim index](../claims.tsv)
 
 OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
 
-연구자가 질문과 공개 범위를 정했다. 설계 담당이 가상 자료와 코드, 다섯 언어 설명을 작성하고 실행해 대조했다. 같은 설정의 다른 검토자가 이 판본의 예제와 문서 연결을 별도로 검사하는 역할을 맡았다.
+The researcher chose the questions and scope. The design lead created the synthetic data, code and five editions and ran the checks. A separate reviewer with the same settings is responsible for checking the examples and documentation links in this revision.
 
 Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
 
-별도 검토자는 이전 초안의 02·03 주요 수치를 다시 계산하고 03의 다섯 언어 설명을 대조했다. 이번 문서 결합과 변경된 문구는 그 검토 이후에 작성했다. 사람의 학술·번역 감수와 사용자 평가는 없었다.
+A separate reviewer recalculated key results for the earlier drafts of 02 and 03 and compared the five editions of 03. Integration and wording changes followed that review. No human scholarly review, translation review or user study was conducted.

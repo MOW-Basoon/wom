@@ -1,41 +1,41 @@
-# 34 · 규칙을 바꿔도 이전 판정을 쓸 수 있을까?
+# 34 · Can a decision survive a change in correction rules?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-정정을 허용하는 순서를 뒤집으면 같은 기록에서 서로 다른 답이 나올 수 있다. 연구 34는 첫 정정 전과 직후에 어떤 기록을 새 규칙으로 옮겨 쓸 수 있는지 비교한다.
+Reversing the permitted order of corrections can produce two answers from the same record. Study 34 compares what can be transferred to a new rule before and just after the first correction.
 
-## 모의 자료와 판정
+## Synthetic data and decision
 
-가상의 논문 판본에 기본 초록이 있는지(R), 목표 문구와 일치하는지(P), 접수 시점까지 공개됐는지(T)를 순서대로 쓴다. 동시 공개를 포함한다. 거짓은 0, 참은 1이며 111만 통과한다. 가능한 상태는 8개다. 첫 정정은 어느 항목이든 값을 다시 지정할 수 있다. 같은 값을 다시 써도 된다. 둘째 정정은 첫 항목에 따라 제한한다. RR, RP, RT, PR, PP, PT, TR, TP, TT 순으로 각 허용 여부를 낮은 비트부터 적으면 표는 512개다. 예를 들어 PT는 P 다음 T를 고칠 수 있다는 뜻이다.
+For a hypothetical article version, record whether it has a standard abstract (R), matches the target phrase (P) and was public by receipt (T), in that order. Simultaneous publication counts. False is 0, true is 1 and only 111 passes. There are 8 states. The first correction may assign either value to any field, including its current value. The first field restricts the second correction. Encoding permissions from the least significant bit in the order RR, RP, RT, PR, PP, PT, TR, TP, TT gives 512 tables. For example, PT permits correcting T after P.
 
-## 34.1 · 첫 정정 전
+## 34.1 · Before the first correction
 
-옛 표에서 현재 판정과 허용된 모든 후속 판정이 같은 상태에 같은 부호를 준다. 같은 옛 부호에서 새 부호가 하나로 정해지면 기록을 옮길 수 있다. 첫 정정 전에는 서로 다른 두 항목만 쌍으로 센다. 예를 들어 RP와 PR 중 하나라도 허용되면 R과 P를 한 쌍으로 센다. 이렇게 센 쌍이 새 표에서 하나도 추가되지 않는 것이 필요충분조건이다. 실제 정정의 허용 여부에는 순서가 여전히 중요하다.
+Under the old table, states with identical current and permitted future decisions receive the same code. Transfer is possible if each old code determines a single new code. Count a pair of distinct fields if at least one order is allowed. For example, either RP or PR is enough to count R and P as a pair. Transfer works for all initial records if and only if the new table adds no such pair. The direction still matters when authorizing an actual correction.
 
-서로 다른 표의 순서쌍 261632개 중 140096개가 이 조건을 만족한다. 그중 첫 정정의 항목과 값에 따라 보장이 깨질 수 있는 쌍은 120925개다. 모든 첫 정정 직후에도 보장이 유지되는 쌍은 19171개다. 이 구현에서 최초 부호의 숫자까지 같은 31232쌍은 Python에서 따로 확인했다.
+Of 261632 ordered pairs of distinct tables, 140096 meet this condition. Of these, 120925 can lose the guarantee for some first field and value. The guarantee survives every possible first correction in 19171 pairs. Python separately found 31232 pairs with identical numeric initial codes under this numbering.
 
-## 34.2 · 첫 정정 직후
+## 34.2 · Just after the first correction
 
-첫 항목과 지정값, 현재 판정, 옛 표에서 허용한 모든 후속 답만 남긴다. 최초 상태와 최초 부호는 남기지 않는다. 첫 값이 0이면 다른 항목을 고쳐도 계속 탈락하므로 같은 항목을 새로 허용할 때에만 보장이 깨진다. 첫 값이 1이면 그 항목을 다시 고친 결과는 이미 정해지므로 다른 항목을 새로 허용할 때에만 보장이 깨진다. 두 값 모두 보장하려면 해당 항목 다음에 새로 허용된 동작이 없어야 하며, 이 조건으로 충분하다.
+Keep only the first field and assigned value, the current decision and all subsequent answers permitted by the old table. Discard the original state and initial code. With a first value of 0, correcting another field still yields a failure. Only newly permitting the same field breaks the guarantee. With a first value of 1, the result of correcting that field again is already determined. Only newly permitting a different field breaks the guarantee. Both values are covered exactly when the new row adds no action after that first field.
 
-첫 항목 3가지 × 옛 허용 행 8가지 × 새 행 8가지로 192행이다. 두 값 모두 보장하지 못하는 행은 21개, 1만 보장하는 행은 27개, 0만 보장하는 행은 63개, 둘 다 보장하는 행은 81개다. 각 행의 비트는 낮은 쪽부터 R, P, T다.
+There are 3 choices of first field × 8 old rows × 8 new rows, giving 192 rows. Neither value is guaranteed in 21 rows, only 1 in 27, only 0 in 63 and both in 81. Row bits run from least significant to most significant in R, P, T order.
 
-## 34.3 · 방향을 뒤집은 반례
+## 34.3 · Reversing the order
 
-옛 표 32는 PT만, 새 표 128은 TP만 허용한다. 첫 정정 전에는 이전이 가능하다. T1은 T를 참으로 지정한다. 그 직후 옛 표에는 허용된 다음 동작이 없어 두 기록에 모두 탈락만 남는다. 새 표에서 P1을 적용하면 결과가 갈린다.
+Old table 32 allows only PT and new table 128 only TP. Transfer works before the first correction. T1 sets T to true. The old table then permits no next action, so both records retain only a failure. Applying P1 under the new table separates the outcomes.
 
-| 최초 RPT | T1 직후 | 옛 기록 | P1 직후 | 판정 |
+| Initial RPT | After T1 | Old record | After P1 | Decision |
 |---|---|---|---|---|
 | 000 | 001 | 0 | 011 | 0 |
 | 100 | 101 | 0 | 111 | 1 |
 
-## 한계
+## Limits
 
-판본과 두 표, 정정 항목과 그 값이 정확하다고 가정한다. 보장이 깨져도 개별 기록은 옮길 수 있다. 과거 판정 복원, 실제 승인 여부, 긴 정정 이력과 사용자 효용은 확인하지 않았다. 기존 도구로 이 모형을 계산할 수 있다. 독립 언어의 필요성은 미확인이다.
+The version, both tables, the corrected field and its value are taken as accurate. Individual records may transfer even if the guarantee fails. Recovery of past decisions, actual authorization, longer histories and user benefit were not tested. Existing tools can compute this model. The need for a separate language is unproven.
 
-## 재현
+## Reproduction
 
-저장소 루트에서 Python 3.12로 실행한다. Python은 상태에 정정을 적용하고 SQLite는 정정 직후의 가능한 상태를 별도로 구성한다. 두 방식의 행과 전환 집계를 비교한다. check.py는 출력 전에 계산 결과 전체를 results.json과 대조한다. 줄바꿈은 LF와 CRLF를 허용한다. 그 밖의 차이가 있으면 결과를 출력하지 않고 종료 코드 1을 반환한다. claims.json은 각 절에서 확인할 결과 위치를 가리킨다.
+Run from the repository root with Python 3.12. Python applies corrections to states. SQLite constructs the possible states immediately after correction separately. The two methods compare rows and transition totals. Before printing, check.py compares the complete computed output with results.json. It accepts LF and CRLF line endings. Any other difference results in exit status 1 without printing the result. The paths in claims.json locate the results for each section.
 
 ```sh
 python -X utf8 -B studies/34-transition/check.py
@@ -43,14 +43,14 @@ python -X utf8 -B studies/34-transition/check.py
 
 [machine.py](machine.py) · [transfer.py](transfer.py) · [check.py](check.py) · [step.sql](step.sql) · [results.json](results.json) · [claims.json](claims.json)
 
-wom contributors (2026). 정정 허용 규칙 변경과 기록 이전. 연구 34, 개정 1. 자작 모의 자료와 코드다. 사용한 커밋과 함께 인용한다.
+wom contributors (2026). Changes to correction rules and record transfer. Study 34, revision 1. Original synthetic data and code. Cite the commit used.
 
 OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
 
-설계 담당이 모의 자료, 구현, 번역과 자체 검산을 맡았다. 같은 설정의 별도 검토자가 연구 개정판을 대조했다. 공개용 파일 결합과 번역 전문은 별도 검사 대상이다. 사람 감수와 사용자 평가는 없었다.
+The designer created the data, implemented the experiment, translated the text and ran self-checks. Another reviewer with the same settings checked the research revision. Assembly for publication and full translations have a separate verification scope. No human review or user evaluation took place.
 
 Anthropic Claude Code · `claude-opus-5-6` · `high`
 
-검토자가 첫 정정 전후의 차이를 지적하고 개정판에서 전환 수와 지정값별 조건을 다시 계산했다. 공개용 코드 결합과 번역 전문은 그 뒤에 작성했다. 이 검토는 공개 승인과 별개다.
+The reviewer identified the timing issue and recomputed the transition counts and conditions for each assigned value in the revision. Assembly for publication and full translations came later. This review did not authorize publication.
 
-[첫 화면](../../README.md) · [RESEARCH](../../RESEARCH.md#ko) · [CITATION.cff](../../CITATION.cff) · [LICENSING](../../LICENSING.md#ko)
+[Home](../../README.md) · [RESEARCH](../../RESEARCH.md#en) · [CITATION.cff](../../CITATION.cff) · [LICENSING](../../LICENSING.md#en)

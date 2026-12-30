@@ -1,6 +1,6 @@
 # 49 · Can we catch a missing premise before running a program?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Whether a check is missing depends on the research plan. In study 49 a Python checker and a candidate rule for wom expressed in SQLite detected the same omissions. Some programs were beyond the reach of both checkers.
 
@@ -63,4 +63,4 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 The reviewer read the research sources and checked decisions with a separately written reader. The publication package and full translations came later. This review did not authorize publication.
 
-[Home](../../README.en.md) · [RESEARCH](../../RESEARCH.md#en) · [CITATION.cff](../../CITATION.cff) · [LICENSING](../../LICENSING.md#en)
+[Home](../../README.md) · [RESEARCH](../../RESEARCH.md#en) · [CITATION.cff](../../CITATION.cff) · [LICENSING](../../LICENSING.md#en)

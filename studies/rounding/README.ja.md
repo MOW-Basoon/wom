@@ -1,6 +1,6 @@
 # 丸めの仮定を外してもモデルは優位か
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 モデルがより多くの論文を正しく分類したという結論が変わらなくても、引用する根拠の差し替えが必要になることがある。この例の R と Julia は同じ順序で二進浮動小数点演算を行う。両環境の一致は再現性を示すが、計算方法の妥当性を独立に裏づけるものではない。
 

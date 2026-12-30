@@ -1,6 +1,6 @@
 # 34 · Can a decision survive a change in correction rules?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Reversing the permitted order of corrections can produce two answers from the same record. Study 34 compares what can be transferred to a new rule before and just after the first correction.
 
@@ -53,4 +53,4 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 The reviewer identified the timing issue and recomputed the transition counts and conditions for each assigned value in the revision. Assembly for publication and full translations came later. This review did not authorize publication.
 
-[Home](../../README.en.md) · [RESEARCH](../../RESEARCH.md#en) · [CITATION.cff](../../CITATION.cff) · [LICENSING](../../LICENSING.md#en)
+[Home](../../README.md) · [RESEARCH](../../RESEARCH.md#en) · [CITATION.cff](../../CITATION.cff) · [LICENSING](../../LICENSING.md#en)

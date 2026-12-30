@@ -1,6 +1,6 @@
 # Cómo conservar las respuestas y la evidencia
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Tres encuestas ficticias muestran qué información necesita otra persona para reproducir el análisis. Son ejemplos de diseño en revisión. Ejecuta el siguiente comando desde la raíz del repositorio con Python 3.12 y su biblioteca estándar.
 

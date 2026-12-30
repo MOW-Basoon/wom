@@ -1,24 +1,24 @@
-# 31 · 제외했던 판본을 다시 포함하면 무엇이 복원될까?
+# 31 · What does reinstating a version restore?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-한 판본을 잠시 제외할 때 최초 기록에서 그 번호를 지우면, 제외를 철회해도 어떤 판본이 처음에 조건을 만족했는지 확인하기 어려워진다. 최초 기록과 현재 제외한 번호를 따로 두면 이 예제에서는 조건을 만족하는 판본이 남아 있는지 판정할 수 있다.
+Deleting a version number from the initial record during a temporary exclusion can make its original eligibility impossible to recover. Keeping the initial record and the active exclusion separate lets us decide whether any eligible version remains in this example.
 
-한 논문의 가상 판본이 1~4개 있다. 기본 초록이 있고 목표 문구를 포함하며 접수 시점까지 공개된 판본만 남긴다. 동시 공개도 포함한다. 조건 세 개의 참거짓 조합은 판본마다 8가지다. 가능한 목록 4680개에서 조건에 맞는 번호 중 작은 것부터 최대 두 개를 기록한다. 번호는 고정하고 신뢰할 수 있는 통지를 순서대로 받는다.
+A fictional paper has 1–4 versions. A version qualifies if it has a standard abstract, contains the target phrase and was public by submission, including publication at that instant. Each version has 8 possible combinations of the three conditions. Across all 4680 catalogs, record up to the first two qualifying numbers in ascending order. Identifiers are fixed. Notices are trusted and arrive in order.
 
-두 판본 모두 조건을 만족하지 않는 목록과 첫 판본만 만족하는 목록을 비교하자. 첫 번호를 제외할 때 저장한 번호를 지우면 둘 다 빈 기록이 된다. 제외를 철회하면 첫 목록에는 해당 판본이 없고 둘째 목록에는 있다. 복원 통지는 다시 고려할 수 있다는 뜻이다. 원래 조건을 만족했다는 증거로 쓸 수 없다.
+Compare a catalog in which neither version qualifies with one in which only the first qualifies. Deleting the stored number when the first version is excluded leaves both records empty. On reinstatement the first catalog has no qualifying version and the second has one. Reinstatement only lifts the exclusion. It supplies no evidence of original eligibility.
 
-| 단계 | 덮어쓰기 · 모호한 집단 | 덮어쓰기 · 그 안의 이력 | 보존 · 모호한 집단 | 보존 · 그 안의 이력 |
+| Stage | Overwrite · ambiguous groups | Overwrite · histories in them | Preserve · ambiguous groups | Preserve · histories in them |
 |---|---:|---:|---:|---:|
-| 31.1 · 한 번호 제외 | 0/45 | 0/18056 | 0/75 | 0/18056 |
-| 31.2 · 같은 번호 복원 | 10/45 | 12272/18056 | 0/75 | 0/18056 |
-| 31.3 · 다른 번호 제외 | 20/62 | 40508/52352 | 0/182 | 0/52352 |
+| 31.1 · Exclude one version | 0/45 | 0/18056 | 0/75 | 0/18056 |
+| 31.2 · Reinstate it | 10/45 | 12272/18056 | 0/75 | 0/18056 |
+| 31.3 · Exclude a different version | 20/62 | 40508/52352 | 0/182 | 0/52352 |
 
-분자는 같은 수신 기록에 존재와 부재가 모두 가능한 집단 수 또는 그 안의 이력 수다. 분모는 해당 단계와 방법의 전체 집단 수 또는 전체 이력 수다. 마지막 단계에서는 다음에 제외할 다른 번호의 선택도 센다. 실제 오류율을 뜻하지 않는다.
+The numerator counts groups in which the same received record is compatible with both presence and absence, or histories in those groups. The denominator counts all groups or histories for that stage and method. The final stage includes the choice of a different version to exclude. These fractions do not estimate real error rates.
 
-한 번에 한 번호만 제외하므로 최초 두 번호가 모두 사라질 수 없다. 하나만 기록했다면 그 하나가 유일한 충족 번호였다. 처음 기록을 보존하면 존재 여부를 판단하고 남은 번호 하나를 지목할 수 있다. 정확한 잔여 수, 동시 다중 제외, 순서가 바뀐 통지, 복원을 포함한 최소 저장량은 확인하지 않았다. 기존 도구로 이 예제를 계산할 수 있으며 독립 언어의 필요성은 미확인이다.
+At most one version can be excluded at once, so the first two qualifying numbers cannot both be lost. If only one was recorded, it was the only qualifying version. The preserved record supports existence and the identification of one remaining version. The test does not establish an exact remaining count, simultaneous exclusions, reordered delivery or minimum storage with reinstatement. Existing tools handle the example. The need for a separate language remains open.
 
-저장소 루트에서 Python 3.12로 실행한다. Python은 목록을 열거하고 SQLite는 같은 목록을 별도로 생성해 집단별로 집계한다. check.py는 출력 전에 계산 결과 전체를 results.json과 대조한다. 줄바꿈은 LF와 CRLF를 허용한다. 그 밖의 차이가 있으면 결과를 출력하지 않고 종료 코드 1을 반환한다. claims.json의 각 단계에는 덮어쓰기와 보존 순으로 두 행이 연결된다.
+Run Python 3.12 from the repository root. Python enumerates catalogs and SQLite generates the same catalogs separately and groups them. Before printing, check.py compares the complete computed output with results.json. It accepts LF and CRLF line endings. Any other difference results in exit status 1 without printing the result. Each stage in claims.json points to two rows in overwrite and preserve order.
 
 ```sh
 python -X utf8 -B studies/31-restoration/check.py
@@ -26,14 +26,14 @@ python -X utf8 -B studies/31-restoration/check.py
 
 [check.py](check.py) · [restore.sql](restore.sql) · [results.json](results.json) · [claims.json](claims.json)
 
-wom contributors (2026). 판본의 제외와 복원. 연구 31, 개정 2. 이 저장소에서 직접 만든 가상 자료와 코드다. 인용 시 사용한 커밋을 함께 적는다.
+wom contributors (2026). Exclusion and reinstatement of versions. Study 31, revision 2. Original synthetic data and code in this repository. Include the commit used when citing.
 
 OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
 
-설계 담당이 모의 자료, 구현, 번역과 자체 검산을 맡았다. 같은 설정의 별도 검토자가 연구 개정판을 대조했다. 공개용 파일 결합과 번역 전문은 별도 검토 범위로 구분했다. 사람 감수와 사용자 평가는 없었다.
+The designer produced the synthetic inputs, implementation, translations and self-checks. A separate reviewer with the same settings checked the research revision. The packaged files and full translations form a separate review scope. No human review or user evaluation was conducted.
 
 Anthropic Claude Code · `claude-opus-5-6` · `high`
 
-검토자가 이전 설명에서 복원 전제를 지적하고 개정판의 여섯 행을 다시 계산했다. 이번 공개용 코드 결합과 번역 전문은 그 뒤에 작성했다. 이 검토는 공개 승인과 별개다.
+The reviewer identified the reinstatement assumption in an earlier account and recomputed all six rows of the revision. Packaging and full translations followed that review. It did not confer publication approval.
 
-[첫 화면](../../README.md) · [RESEARCH](../../RESEARCH.md#ko) · [CITATION.cff](../../CITATION.cff) · [LICENSING](../../LICENSING.md#ko)
+[Home](../../README.md) · [RESEARCH](../../RESEARCH.md#en) · [CITATION.cff](../../CITATION.cff) · [LICENSING](../../LICENSING.md#en)

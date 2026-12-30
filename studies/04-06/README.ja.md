@@ -1,6 +1,6 @@
 # 04–06 · 前提をどこまで自動で確認できるか
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 **三つの実験で必要な検査は既存のツールで実装できた。** 0と1のどちらが「はい」を表すかを指定すれば、符号が変わったときにどの結論を再検討すべきかを調べられる。変更の記録がなければ、同じ観測値から違う答えが出る。この比較では独立した言語を必要とする問題は見つからなかった。
 

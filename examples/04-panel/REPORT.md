@@ -1,45 +1,12 @@
-# 04 · 한 보고서에서 확인을 공유하면 / Sharing evidence within a report
+# 04 · Sharing evidence within a report / 한 보고서에서 확인을 공유하면
 
-[한국어](#ko) · [English](#en) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
-
-<a name="ko"></a>
-
-## 한국어 · 확인 항목을 공유한 보고서
-
-[기본 예제](README.md)는 목표별로 따로 확인했다. [보충 검산](report.py)은 같은 다섯 답을 한 보고서에서 함께 낸다. 기준 조건은 동일인 여부, 이전 부호, 이후 부호다. 매번 정정 후 표 전체가 제공된다.
-
-- 첫 5,832개 자료의 확인 수는 목표별로 분리하면 45,816개, 답을 공유하면 13,992개였다.
-- 66,096건의 정정 뒤 보고서마다 새로 확인하면 150,808항목이었다. 유효한 이전 답을 유지하면 기존 라이브러리에서 순서대로 처리하든 한꺼번에 계획하든 26,140항목이었다. 18,064항목은 판본 정정 후 재확인이고 8,076항목은 처음 물었다. 판본 변경을 무시한 경우 13,928개 보고서에 40,280개 오답이 있었다.
-
-**같은 요약을 계속 써도 되는가?** 원응답과 이용 가능한 근거의 종류를 알고, ‘아니오’ 대체 가정은 유지한다. 가능한 다섯 출력의 부분집합 32가지를 전부 대조했다. 같은 원자료와 같은 근거 이용 조건에서 두 부호·대응 조합의 보고서가 다르면 남긴 결과에서도 둘을 구별해야 한다. 이 기준으로 모든 경우에 충분한 최소 부분집합은 다음과 같다.
-
-| 접근할 수 없게 된 근거 수의 상한 | 남길 출력 |
-| --- | --- |
-| 0 | 원자료에서 가능한 변화량 집합 |
-| 1 | 위 집합과 대체 후 단일 수치 또는 미확정 |
-| 2 | 위 두 출력과 대체 후 증가 판정 |
-
-이 결과는 그 시점의 보고서 답을 구별하는 조건이다. 미래의 특정인 정정까지 처리하거나 보관 비트 수가 최소라는 뜻은 아니다.
-
-예를 들어 `000 → ??0`에서 대응과 이전 부호의 근거를 함께 철회한다. 이후 ‘예’ 부호가 0이든 1이든 원자료의 가능 집합은 같고 대체 후 변화량은 미확정이다. 하지만 대체 후 증가는 0이 ‘예’이면 보류, 1이 ‘예’이면 반증이다. 원래 유효한 확인을 남겨도 위 표 가운데 방식만으로는 5,832건 중 112건에서 다섯 답을 보장하지 못했다. 이는 잘못 답했다는 건수와 다르다. 필요 이상의 정보를 요구해도 문제가 생긴다. 대응과 이후 부호의 근거를 철회했을 때 두 가능 집합 전체를 요구하면 1,080회, 실제 다섯 답만 요구하면 984회 확인했다.
-
-이 폴더에서 `python -B report.py`로 [출력](report-results.txt)을 재현한다.
-
-‘아니오’ 대체는 무응답을 의미상 ‘아니오’로 둔다. 확인 항목 수를 세며 사람의 소요 시간은 측정하지 않는다. 동일한 모의 자료에서 Python과 SQLite를 대조한다. 자료와 코드는 자작 예제다. 인용할 때 예제 04와 커밋을 밝힌다. [wom contributors (2026)](../../CITATION.cff) · [Apache-2.0 / CC BY 4.0](../../LICENSING.md#ko)
-
-OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
-
-연구자가 질문과 공개 범위를 정했다. 설계 담당이 가상 자료와 프로그램을 작성하고 본문과 보충 보고의 다섯 언어 전문을 대조했다. 같은 설정의 다른 검토자가 결합판의 재현과 문서 대조를 맡았다.
-
-Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
-
-이전 초안에서 첫 표를 다시 계산하고 다섯 언어의 정의·첫 표·첫 해석을 대조했다. 본문 후반과 보충 보고를 끝까지 읽은 언어는 한국어뿐이었다. 사람의 학술·번역 감수와 사용자 실험은 없었다. wom 문법은 미정이다.
+[English](#en) · [한국어](#ko) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
 
 <a name="en"></a>
 
 ## English · Sharing checks across goals
 
-The [base example](README.en.md) checks each goal separately. The [supplement](report.py) produces the same five answers in one report. The fields are the link, the earlier code and the later code. Each edit supplies the full current table.
+The [base example](README.md) checks each goal separately. The [supplement](report.py) produces the same five answers in one report. The fields are the link, the earlier code and the later code. Each edit supplies the full current table.
 
 - The first 5,832 panels required 45,816 field checks when goals were handled separately and 13,992 with sharing.
 - Across 66,096 edits, starting each report afresh required 150,808 checks. Keeping valid replies required 26,140 in an ordinary library both for sequential processing and for planning the goals together. Of these, 18,064 were renewed checks and 8,076 first requests. Ignoring version changes gave 40,280 wrong answers in 13,928 reports.
@@ -67,6 +34,39 @@ The researcher chose the questions and scope. The design lead created the synthe
 Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
 
 For the previous draft this reviewer recalculated the first table and compared the definitions, first table and initial interpretation in five languages. Only the Korean text was read in full for the remaining sections and supplement. There was no human scholarly or translation review or user study. The syntax of wom remains open.
+
+<a name="ko"></a>
+
+## 한국어 · 확인 항목을 공유한 보고서
+
+[기본 예제](README.ko.md)는 목표별로 따로 확인했다. [보충 검산](report.py)은 같은 다섯 답을 한 보고서에서 함께 낸다. 기준 조건은 동일인 여부, 이전 부호, 이후 부호다. 매번 정정 후 표 전체가 제공된다.
+
+- 첫 5,832개 자료의 확인 수는 목표별로 분리하면 45,816개, 답을 공유하면 13,992개였다.
+- 66,096건의 정정 뒤 보고서마다 새로 확인하면 150,808항목이었다. 유효한 이전 답을 유지하면 기존 라이브러리에서 순서대로 처리하든 한꺼번에 계획하든 26,140항목이었다. 18,064항목은 판본 정정 후 재확인이고 8,076항목은 처음 물었다. 판본 변경을 무시한 경우 13,928개 보고서에 40,280개 오답이 있었다.
+
+**같은 요약을 계속 써도 되는가?** 원응답과 이용 가능한 근거의 종류를 알고, ‘아니오’ 대체 가정은 유지한다. 가능한 다섯 출력의 부분집합 32가지를 전부 대조했다. 같은 원자료와 같은 근거 이용 조건에서 두 부호·대응 조합의 보고서가 다르면 남긴 결과에서도 둘을 구별해야 한다. 이 기준으로 모든 경우에 충분한 최소 부분집합은 다음과 같다.
+
+| 접근할 수 없게 된 근거 수의 상한 | 남길 출력 |
+| --- | --- |
+| 0 | 원자료에서 가능한 변화량 집합 |
+| 1 | 위 집합과 대체 후 단일 수치 또는 미확정 |
+| 2 | 위 두 출력과 대체 후 증가 판정 |
+
+이 결과는 그 시점의 보고서 답을 구별하는 조건이다. 미래의 특정인 정정까지 처리하거나 보관 비트 수가 최소라는 뜻은 아니다.
+
+예를 들어 `000 → ??0`에서 대응과 이전 부호의 근거를 함께 철회한다. 이후 ‘예’ 부호가 0이든 1이든 원자료의 가능 집합은 같고 대체 후 변화량은 미확정이다. 하지만 대체 후 증가는 0이 ‘예’이면 보류, 1이 ‘예’이면 반증이다. 원래 유효한 확인을 남겨도 위 표 가운데 방식만으로는 5,832건 중 112건에서 다섯 답을 보장하지 못했다. 이는 잘못 답했다는 건수와 다르다. 필요 이상의 정보를 요구해도 문제가 생긴다. 대응과 이후 부호의 근거를 철회했을 때 두 가능 집합 전체를 요구하면 1,080회, 실제 다섯 답만 요구하면 984회 확인했다.
+
+이 폴더에서 `python -B report.py`로 [출력](report-results.txt)을 재현한다.
+
+‘아니오’ 대체는 무응답을 의미상 ‘아니오’로 둔다. 확인 항목 수를 세며 사람의 소요 시간은 측정하지 않는다. 동일한 모의 자료에서 Python과 SQLite를 대조한다. 자료와 코드는 자작 예제다. 인용할 때 예제 04와 커밋을 밝힌다. [wom contributors (2026)](../../CITATION.cff) · [Apache-2.0 / CC BY 4.0](../../LICENSING.md#ko)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+연구자가 질문과 공개 범위를 정했다. 설계 담당이 가상 자료와 프로그램을 작성하고 본문과 보충 보고의 다섯 언어 전문을 대조했다. 같은 설정의 다른 검토자가 결합판의 재현과 문서 대조를 맡았다.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+이전 초안에서 첫 표를 다시 계산하고 다섯 언어의 정의·첫 표·첫 해석을 대조했다. 본문 후반과 보충 보고를 끝까지 읽은 언어는 한국어뿐이었다. 사람의 학술·번역 감수와 사용자 실험은 없었다. wom 문법은 미정이다.
 
 <a name="ja"></a>
 

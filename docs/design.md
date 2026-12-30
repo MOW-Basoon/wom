@@ -1,18 +1,6 @@
-# wom · 설계 쟁점 / Design question
+# wom · Design question / 설계 쟁점
 
-[한국어](#ko) · [English](#en) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
-
-<a name="ko"></a>
-
-## 한국어 · 설계 쟁점
-
-지명 조사에서 관측값과 가정을 어떻게 따로 보존할까? 설계안 01은 응답 여부와 응답이 담고 있는 지명 집합을 구분한다. 답한 사람이 아무도 지명하지 않으면 집합은 비어 있다. 답하지 않았다면 집합의 크기는 미상이다. 다른 사람이 그를 지명한 기록은 유효하다.
-
-한 가지 방법은 응답을 ‘미응답’과 ‘지명 집합 제출’로 나누는 것이다. 또 하나는 관계별로 지명, 비지명, 미상을 기록하는 것이다. 후자는 부분 응답을 표현할 수 있지만, 모든 칸이 미상인 이유를 보존하려면 응답 상태도 필요하다. 무응답을 0으로 대체한 뒤에도 원래의 관측 상태와 대체 가정을 복원할 수 있는지가 비교 기준이다. 어느 방식도 확정된 문법은 아니다.
-
-[wom-research · 01](https://github.com/Metasociology/wom-research/blob/fcf272c5f7fc0d6a1bcbc2aa4db7c1239e34e4c9/examples/01-advice/README.md) · [wom · 01](../RESEARCH.md#ko)
-
-[← README](../README.md)
+[English](#en) · [한국어](#ko) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
 
 <a name="en"></a>
 
@@ -24,7 +12,19 @@ One representation records either a missing response or a submitted set. Another
 
 [wom-research · 01](https://github.com/Metasociology/wom-research/blob/fcf272c5f7fc0d6a1bcbc2aa4db7c1239e34e4c9/examples/01-advice/README.en.md) · [wom · 01](../RESEARCH.md#en)
 
-[← README](../README.en.md)
+[← README](../README.md)
+
+<a name="ko"></a>
+
+## 한국어 · 설계 쟁점
+
+지명 조사에서 관측값과 가정을 어떻게 따로 보존할까? 설계안 01은 응답 여부와 응답이 담고 있는 지명 집합을 구분한다. 답한 사람이 아무도 지명하지 않으면 집합은 비어 있다. 답하지 않았다면 집합의 크기는 미상이다. 다른 사람이 그를 지명한 기록은 유효하다.
+
+한 가지 방법은 응답을 ‘미응답’과 ‘지명 집합 제출’로 나누는 것이다. 또 하나는 관계별로 지명, 비지명, 미상을 기록하는 것이다. 후자는 부분 응답을 표현할 수 있지만, 모든 칸이 미상인 이유를 보존하려면 응답 상태도 필요하다. 무응답을 0으로 대체한 뒤에도 원래의 관측 상태와 대체 가정을 복원할 수 있는지가 비교 기준이다. 어느 방식도 확정된 문법은 아니다.
+
+[wom-research · 01](https://github.com/Metasociology/wom-research/blob/fcf272c5f7fc0d6a1bcbc2aa4db7c1239e34e4c9/examples/01-advice/README.md) · [wom · 01](../RESEARCH.md#ko)
+
+[← README](../README.ko.md)
 
 <a name="ja"></a>
 

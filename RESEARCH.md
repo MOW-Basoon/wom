@@ -1,196 +1,26 @@
-# wom · 연구 기록 / Research record
+# wom · Research record / 연구 기록
 
-[한국어](#ko) · [English](#en) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
-
-<a name="ko"></a>
-
-## 한국어 · 연구 기록
-
-### [Metasociology 연구 프로그램](README.md) · 2026-12-30
-
-반올림 예제에서는 Python과 SQLite로 판정과 근거를 대조한다. 별도 실행에서 R과 Julia는 같은 순서의 이진 부동소수점 연산을 비교한다. 두 환경의 일치만으로 계산 방식의 타당성을 확인할 수 없다.
-
-연구자가 읽는 순서를 정했다. OpenAI Codex `gpt-6.3-astra` (`ultra`)의 별도 세션들이 연구 간 질문 정리, 다섯 언어 편집과 판본 관리, 최종 문안의 독립 대조를 나누어 맡았다. 대조 범위는 예제와 설명의 대응, 언어 간 의미와 링크다. 이 편집으로 새로운 실증 결과를 검증하지 않았다.
-
-### [반올림 전제를 거둬도 모형이 앞서는가](studies/rounding/README.md) · 2026-12-29
-
-같은 결론을 얻으면 이전 근거도 그대로 인용해도 되는지 확인했다. 최초의 전제 철회 비교는 표시 방법별로 사례를 셌다. 수신자가 구별할 수 있는 기록으로 다시 묶으면 판정이 있던 36건은 20종이다. 같은 반례 유지 4종, 근거 교체 8종, 보류 8종으로 나뉜다. 응답을 추가하는 경우와 전제를 회복하는 경우의 근거를 따로 제시했다. 두 언어의 일치는 공통 산술을 독립적으로 확증하지 않는다.
-
-기존 도구로 결론과 인용 근거를 따로 검사할 수 있었다. 자료를 처음 보는 사람의 실수가 줄어드는지, 다른 계산 방식에서도 검사 입력이 충분한지는 미확인이다. 출력 규칙이나 인용 허용 조건이 바뀌면 다시 검증해야 한다.
-
-OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
-
-Anthropic Claude Code · `claude-opus-5-6` · `high`
-
-연구자는 기존 도구와의 비교를 요청했다. 모의 정정과 검사 기준은 이 연구를 위해 구성했다. OpenAI Codex Desktop의 작성 담당이 설계·구현·번역·자체검사를 맡았다. 같은 모델의 별도 검토자가 선행 계산과 정정을 확인했다. Anthropic Claude Code는 선행 자료에서 중복 제거와 공통 산술의 한계를 지적했다. 이번 통합 프로그램과 다섯 언어 전문은 그 검토에 포함되지 않았다. 사람 감수는 없었다. 통합판의 별도 검토 범위는 이번 구성의 재현과 다섯 언어의 의미 대조다.
-
-### 저장소 이전 · 2026-12-28
-
-연구자의 결정으로 저장소를 Metasociology로 옮겼다. OpenAI Codex `gpt-6.3-astra` (`ultra`)가 이전과 주소·인용 정보 갱신, 다섯 언어 문서 수정 및 자체 점검을 맡았다. 같은 설정의 보조 세션이 이전 전 링크를 조사했다. 연구 결과는 그대로다.
-
-### 검증과 연구 생산성 · 2026-12-28
-
-반복 가능한 검증 절차를 코드로 옮기는 목적 중 하나는 한정된 시간과 계산 자원으로 더 많은 연구 질문을 엄밀하게 검토하는 것이다. 이를 평가하기 위해 검토를 마친 질문 수와 함께 검증 범위와 오류 검출 능력을 기록하기로 했다.
-
-[정정 후 판정의 재사용](studies/67-75/README.md)에서는 결론이 유지되는 경우와 그 결론의 근거까지 유지되는 경우를 구분한다. 계산이 빨라져도 근거가 달라진 사례를 놓치면 같은 수준의 검증을 수행했다고 볼 수 없다.
-
-제안한 비교 방법은 난이도가 비슷한 질문에 같은 판정 기준을 적용하는 것이다. 독립 검토와 수정에 든 시간을 포함한 총 소요 시간, 계산 자원 사용량, 검토를 마친 질문 수를 기록한다. 의도적으로 넣은 오류 중 검출하지 못한 비율도 비교한다. 같은 질문에 여러 번 답해도 한 건으로 센다.
-
-AI 모델과 추론 수준을 역할별로 달리하면 생산성이 높아지는지는 아직 확인하지 않았다.
-
-연구자가 평가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (`high`)가 비교 절차를 제안하고 다섯 언어로 작성해 자체 점검했다. 이 기록은 독립 검토와 사람의 번역 감수를 거치지 않았다.
-
-### 문서와 색인 · 2026-12-28
-
-[README](README.md) · [INDEX](INDEX.md) · [documents.tsv](documents.tsv)
-
-연구자가 문서 개편 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (`high`)가 다섯 언어의 첫 화면과 주제별 목록을 편집하고, 자료 경로와 예제 출력을 대조했다. 이번 문서 변경은 자체 검사만 거쳤다. 독립 검토와 사람의 번역 감수는 받지 않았다. 기존 연구의 검토 범위는 아래 판본별 기록을 따른다. 기존 자동 검사에 색인 링크 대조를 추가했다.
-
-### [CI · 공개 자료 재현 검사](docs/ci.md#ko)
-
-OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
-
-구현 담당이 검사와 다섯 언어 안내를 작성하고 정상·오류 사례를 자체 검사했다. 같은 설정의 별도 검토자 범위는 이 변경분이다. 사람 감수와 사용자 평가는 없었다.
-
-### 01 · 2026-12-26
-
-무응답 사례의 두 표현을 비교하고 보존할 정보와 미결 사항을 정리했다. 언어 구현체는 없다.
-
-[design.md](docs/design.md#ko)
-
-OpenAI Codex · `gpt-6.3-astra` · `ultra`
-
-연구자가 주제와 공개 범위를 정했다. 주 세션이 저장소 설정, 설계 문서와 검증을 담당했다. 같은 설정의 보조 세션 한 개가 README의 다섯 언어 초안을 작성했다. 자체 검사만 마쳤으며 독립적인 학술 검토와 번역 감수는 아직 없다.
-
-### 04–06 · 2026-12-27 · 전제 인계와 정정, 공동 성립, 확인 순서
-
-[전제는 어디까지 자동으로 확인할 수 있을까?](studies/04-06/README.md) · [check.py](studies/04-06/check.py)
-
-기준 1,792건과 중복·미등록 이름, 정정 전파, 지명 관계와 확인 순서를 재현한다. 모든 결과는 자작 모의 사례에 한정하며 독립 언어의 필요성을 입증하지 않는다.
-
-OpenAI Codex · `gpt-6.3-astra` · `ultra`
-
-연구자가 질문과 공개 범위를 정했다. 언어 설계 담당이 실험·코드·수정·다섯 언어 작성과 자체 검산을 맡았다. 같은 설정의 별도 담당이 공개 범위 조율과 통합 검사를 맡는다.
-
-Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
-
-같은 검토자가 원판과 개정 2를 두 차례에 걸쳐 검토하고 주요 수치를 별도 계산했다. 첫 검토에서 04·06에 조건을 달고 05의 결론 범위를 좁히도록 권고했다. 두 번째에는 기존 지적 9건의 해결을 확인했고 05·06을 통과로, 04를 입력 검사 보완 조건부로 판단했다.
-
-개정 3의 원문 검사 수정, 공개 코드와 설명, 다섯 언어판과 파일 구성은 자체 검사만 했다. 이 판본의 별도 재검토와 사람의 학술·번역 감수는 없었다.
-
-### 정정과 응답의 근거 · 02–03 · 2026-12-27
-
-무응답을 따로 기록하면 무엇이 달라질까? 어떤 가정이 늦은 응답과 함께 효력을 잃을까? 두 예제는 Python으로 가능한 경우와 서로 모순되는 조건을 확인한다.
-
-[02 · 응답과 근거를 넘길 때](examples/02-evidence/README.md) · [03 · 정정 뒤에도 근거가 남는가](examples/03-corrections/README.md) · [주장 색인](examples/claims.tsv)
-
-자료와 코드는 이 예제를 위해 만들었다. 인용할 때 예제 번호와 사용한 커밋을 밝힌다. [wom contributors (2026)](CITATION.cff)
-
-OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
-
-연구자가 질문과 공개 범위를 정했다. 설계 담당이 가상 자료와 코드, 다섯 언어 설명을 작성하고 실행해 대조했다. 같은 설정의 다른 검토자가 이 판본의 예제와 문서 연결을 별도로 검사하는 역할을 맡았다.
-
-Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
-
-별도 검토자는 이전 초안의 02·03 주요 수치를 다시 계산하고 03의 다섯 언어 설명을 대조했다. 이번 문서 결합과 변경된 문구는 그 검토 이후에 작성했다. 사람의 학술·번역 감수와 사용자 평가는 없었다.
-
-### [04 · 식별 표시가 비었을 때, 언제 다시 물어야 할까?](examples/04-panel/README.md) · 2026-12-27
-
-응답이 정정되면 두 행이 같은 사람을 가리키는지, 두 시점의 ‘예’ 부호가 무엇인지 언제 다시 물어야 할까? 가상 조사에서 증가 여부와 정확한 변화량에 필요한 확인을 따로 센다.
-
-[확인 항목을 공유한 보고서](examples/04-panel/REPORT.md#ko) · [주장 색인](examples/04-panel/claims.tsv) · [check.py](examples/04-panel/check.py)
-
-OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
-
-연구자가 질문과 공개 범위를 정했다. 설계 담당이 가상 자료와 프로그램을 작성하고 본문과 보충 보고의 다섯 언어 전문을 대조했다. 같은 설정의 다른 검토자가 결합판의 재현과 문서 대조를 맡았다.
-
-Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
-
-이전 초안에서 첫 표를 다시 계산하고 다섯 언어의 정의·첫 표·첫 해석을 대조했다. 본문 후반과 보충 보고를 끝까지 읽은 언어는 한국어뿐이었다. 사람의 학술·번역 감수와 사용자 실험은 없었다. wom 문법은 미정이다.
-
-자료와 코드는 자작 예제다. 인용할 때 예제 04와 커밋을 밝힌다. [wom contributors (2026)](CITATION.cff)
-
-[← README](README.md)
-
-### [31 · 제외했던 판본을 다시 포함하면 무엇이 복원될까?](studies/31-restoration/README.md) · 2026-12-27
-
-개정 2에서 최초 기록과 현재 제외를 구분했다. Python과 SQLite가 세 단계의 여섯 행을 대조한다. 복원까지 지원하는 최소 저장량은 주장하지 않는다. 공개 예제는 복원 비교만 독립 실행할 수 있게 구성했다.
-
-OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
-
-설계 담당이 모의 자료, 구현, 번역과 자체 검산을 맡았다. 같은 설정의 별도 검토자가 연구 개정판을 대조했다. 공개용 파일 결합과 번역 전문은 별도 검토 범위로 구분했다. 사람 감수와 사용자 평가는 없었다.
-
-Anthropic Claude Code · `claude-opus-5-6` · `high`
-
-검토자가 이전 설명에서 복원 전제를 지적하고 개정판의 여섯 행을 다시 계산했다. 이번 공개용 코드 결합과 번역 전문은 그 뒤에 작성했다. 이 검토는 공개 승인과 별개다.
-
-### [34 · 규칙을 바꿔도 이전 판정을 쓸 수 있을까?](studies/34-transition/README.md) · 2026-12-27
-
-개정 1은 규칙을 바꾸는 시점과 허용 순서를 구분한다. 첫 정정 뒤에는 최초 부호를 보유하지 않는 모형이다. Python과 SQLite로 조건을 대조하는 예제만 독립 실행하도록 구성했다.
-
-OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
-
-설계 담당이 모의 자료, 구현, 번역과 자체 검산을 맡았다. 같은 설정의 별도 검토자가 연구 개정판을 대조했다. 공개용 파일 결합과 번역 전문은 별도 검사 대상이다. 사람 감수와 사용자 평가는 없었다.
-
-Anthropic Claude Code · `claude-opus-5-6` · `high`
-
-검토자가 첫 정정 전후의 차이를 지적하고 개정판에서 전환 수와 지정값별 조건을 다시 계산했다. 공개용 코드 결합과 번역 전문은 그 뒤에 작성했다. 이 검토는 공개 승인과 별개다.
-
-### 31·34 · 저장 결과 자동 대조 · 2026-12-27
-
-OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
-
-설계 담당이 두 예제에 전체 출력 대조를 추가하고 다섯 언어 안내를 고쳤다. 정상 출력과 저장값을 바꾼 경우의 실패를 자체 검사했다. 계산식과 저장 결과는 유지했다. 사람 감수와 사용자 평가는 없었다.
-
-Anthropic Claude Code · `claude-opus-5-6` · `high`
-
-검토자가 이전 공개판에서 저장값 변경을 프로그램이 감지하지 못함을 확인하고 자동 대조를 권고했다. 변경한 코드는 이 검토의 범위 밖이다.
-
-### 49 · 저장 결과 자동 대조 · 2026-12-27
-
-OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
-
-설계 담당이 저장 결과 대조를 구현하고 다섯 언어의 안내를 수정했다. 정상 출력과 저장값 변경 시 실패를 자체 검사했다. 같은 설정의 별도 검토자는 변경분의 재현과 안내 대조를 맡았다. 계산과 저장 결과는 그대로다. 사람 감수와 사용자 평가는 없었다.
-
-Anthropic Claude Code · `claude-opus-5-6` · `high`
-
-검토자는 이전 공개판의 검사기가 저장값 변경을 감지하지 못함을 확인하고 자동 대조를 권고했다. 이번 수정과 번역은 그 검토 이후에 작성했다.
-
-### [49 · 빠뜨린 전제를 실행 전에 찾을 수 있을까?](studies/49-preconditions/README.md) · 2026-12-27
-
-실행 전 검사의 기본 사례와 추가 반례만 묶었다. 같은 경로를 받는 Python과 SQLite를 비교한다. 읽지 못한 표현은 범위 밖으로 남긴다. 실제 프로그램 실행과 사용자 효과는 이 예제에서 다루지 않는다.
-
-OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
-
-설계 담당이 사례 작성, 구현, 번역과 자체 검산을 맡았다. 같은 설정의 별도 검토자가 연구판의 프로그램과 판정을 대조했다. 공개용 실행 전 검사와 번역 전문은 별도 검토 범위다. 사람 감수와 사용성 평가는 없었다.
-
-Anthropic Claude Code · `claude-opus-5-6` · `high`
-
-검토자가 연구판의 소스를 읽고 별도 판독기로 판정을 대조했다. 공개용 구성과 번역 전문은 그 뒤에 작성했다. 이 검토는 공개 승인과 별개다.
-
-### [67–75 · 미리 물어볼 수 있는 것과 나중에 확인할 수 있는 것](studies/67-75/README.md) · 2026-12-27
-
-한 번의 실행으로 원래 판정표와 누락 대조를 재현하고, 지목 조사에서 근거 선택·철회·열람 조건과 공동 판정을 비교한다. 같은 입력을 쓰는 부분을 통합하고 67의 모호한 예 선택과 분기 방향을 명시했다.
-
-OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
-
-설계·구현·다섯 언어 초안·자체 검사와 동일 모델의 별도 대화 검토는 담당을 나눴다. 별도 검토는 기존 계산과 67의 정정을 확인했다. 이 묶음의 실행부와 안내도 같은 설정의 별도 검토 대상이다.
-
-Anthropic Claude Code · `claude-opus-5-6` · `high`
-
-기존 실험과 요약을 읽고 주요 수치를 별도 계산했다. 새 통합 실행부와 다섯 언어 전문은 당시 검토 범위 밖이다. 사람 감수는 없었다.
+[English](#en) · [한국어](#ko) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
 
 <a name="en"></a>
 
 ## English · Research record
 
-### [Metasociology research programme](README.en.md) · 2026-12-30
+### Reading across the four projects · 2026-12-30
+
+Each project opens with a different part of the research question. English is the default. Korean editions use `.ko.md` and existing `.en.md` addresses retain the same English text.
+
+[Metasociology](https://github.com/Metasociology) · [The wom problem](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md)
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) contributed to editing, translation, comparison of the five editions and navigation checks in separate sessions. Separate sessions reviewed the copy and links. This edition reports no new empirical results and has had no human translation review.
+
+### [Metasociology research programme](README.md) · 2026-12-30
 
 The rounding example checks decisions against their supporting evidence in Python and SQLite. A separate comparison in R and Julia uses the same sequence of binary floating-point operations. Agreement across these two environments alone cannot validate the arithmetic.
 
 The researcher set the reading order. Separate OpenAI Codex `gpt-6.3-astra` (`ultra`) sessions outlined the connections, edited and versioned the five language editions, and independently checked the final text against the examples, translations and links. This editorial review did not validate new empirical results.
 
-### [Does the model still lead without the rounding assumption?](studies/rounding/README.en.md) · 2026-12-29
+### [Does the model still lead without the rounding assumption?](studies/rounding/README.md) · 2026-12-29
 
 We asked whether an unchanged conclusion still warrants its earlier citations. The initial withdrawal analysis counted cases by display method. Grouping by what the recipient can distinguish reduces 36 decided cases to 20 distinct observations. Of these, 4 keep the same witness, 8 require revised support and 8 are withheld. The note distinguishes a new response from reinstatement of the premise. Agreement between languages does not independently confirm the shared arithmetic.
 
@@ -210,7 +40,7 @@ The researcher chose to move this repository to Metasociology. OpenAI Codex `gpt
 
 One reason to encode repeatable research checks is to examine more questions rigorously with limited time and computing resources. We therefore decided to assess research productivity alongside the scope of verification and the ability to detect errors.
 
-The [study of decisions after corrections](studies/67-75/README.en.md) distinguishes an unchanged decision from one whose supporting evidence also remains unchanged. A faster check that misses changes in evidence does not provide equivalent coverage.
+The [study of decisions after corrections](studies/67-75/README.md) distinguishes an unchanged decision from one whose supporting evidence also remains unchanged. A faster check that misses changes in evidence does not provide equivalent coverage.
 
 The proposed comparison applies the same criteria to questions of similar difficulty. It counts questions reviewed, records computing resources used and measures total time including independent review and revisions. It also measures how often deliberately introduced errors go undetected. Repeated runs of the same question count once.
 
@@ -220,7 +50,7 @@ The researcher set the evaluation objective. OpenAI Codex `gpt-6.3-astra` (`high
 
 ### Documentation and index · 2026-12-28
 
-[README](README.en.md) · [INDEX](INDEX.en.md) · [documents.tsv](documents.tsv)
+[README](README.md) · [INDEX](INDEX.md) · [documents.tsv](documents.tsv)
 
 The researcher set the editorial scope. OpenAI Codex `gpt-6.3-astra` (`high`) edited the landing pages and topical indexes in five languages and checked file paths and example outputs. This documentation revision was self-checked. It received no independent review or human translation review. The entries below describe the review of each study. The existing checks now also verify index links.
 
@@ -242,7 +72,7 @@ The researcher chose the topic and publication scope. The lead session set up th
 
 ### 04–06 · 2026-12-27 · Transferring and correcting assumptions, joint feasibility and check order
 
-[Which assumptions can software check?](studies/04-06/README.en.md) · [check.py](studies/04-06/check.py)
+[Which assumptions can software check?](studies/04-06/README.md) · [check.py](studies/04-06/check.py)
 
 The examples reproduce 1,792 baseline cases, duplicate and unregistered keys, the effects of corrections, nominations and check order. These original simulations do not establish a need for a standalone language.
 
@@ -260,7 +90,7 @@ The raw input fixes in revision 3, public code, explanations, five language edit
 
 What changes if we record nonresponse separately? Which assumption expires when a late reply arrives? Two Python examples check possible outcomes and conflicting conditions.
 
-[02 · Passing on responses and evidence](examples/02-evidence/README.en.md) · [03 · Does the evidence still hold after a correction?](examples/03-corrections/README.en.md) · [Claim index](examples/claims.tsv)
+[02 · Passing on responses and evidence](examples/02-evidence/README.md) · [03 · Does the evidence still hold after a correction?](examples/03-corrections/README.md) · [Claim index](examples/claims.tsv)
 
 The data and code were created for these examples. Cite the example number and the commit used. [wom contributors (2026)](CITATION.cff)
 
@@ -272,7 +102,7 @@ Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
 
 A separate reviewer recalculated key results for the earlier drafts of 02 and 03 and compared the five editions of 03. Integration and wording changes followed that review. No human scholarly review, translation review or user study was conducted.
 
-### [04 · When does a blank identifier require a follow-up?](examples/04-panel/README.en.md) · 2026-12-27
+### [04 · When does a blank identifier require a follow-up?](examples/04-panel/README.md) · 2026-12-27
 
 After a correction, when must we recheck a link between records or the two codes for “yes”? A synthetic survey separates the checks needed to establish an increase from those needed to quantify it.
 
@@ -288,9 +118,9 @@ For the previous draft this reviewer recalculated the first table and compared t
 
 The data and code are original examples. Cite example 04 and the commit used. [wom contributors (2026)](CITATION.cff)
 
-[← README](README.en.md)
+[← README](README.md)
 
-### [31 · What does reinstating a version restore?](studies/31-restoration/README.en.md) · 2026-12-27
+### [31 · What does reinstating a version restore?](studies/31-restoration/README.md) · 2026-12-27
 
 Revision 2 separates the original record from the active exclusion. Python and SQLite cross-check six rows across three stages. No minimum storage claim covers reinstatement. The public example runs the reinstatement comparison on its own.
 
@@ -302,7 +132,7 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 The reviewer identified the reinstatement assumption in an earlier account and recomputed all six rows of the revision. Packaging and full translations followed that review. It did not confer publication approval.
 
-### [34 · Can a decision survive a change in correction rules?](studies/34-transition/README.en.md) · 2026-12-27
+### [34 · Can a decision survive a change in correction rules?](studies/34-transition/README.md) · 2026-12-27
 
 Revision 1 distinguishes when the rules change and which order is permitted. The model drops the initial code after the first correction. The standalone example compares conditions in Python and SQLite.
 
@@ -334,7 +164,7 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 The reviewer found that the earlier public script did not detect changes to saved results and recommended automatic comparison. The current changes and translations came after that review.
 
-### [49 · Can we catch a missing premise before running a program?](studies/49-preconditions/README.en.md) · 2026-12-27
+### [49 · Can we catch a missing premise before running a program?](studies/49-preconditions/README.md) · 2026-12-27
 
 The example covers the initial pre-execution checks and later counterexamples. Python and SQLite use the same paths. Unsupported constructs remain outside scope. The public example does not run the programs or measure user effects.
 
@@ -346,7 +176,7 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 The reviewer read the research sources and checked decisions with a separately written reader. The publication package and full translations came later. This review did not authorize publication.
 
-### [67–75 · What can we ask in advance and verify later?](studies/67-75/README.en.md) · 2026-12-27
+### [67–75 · What can we ask in advance and verify later?](studies/67-75/README.md) · 2026-12-27
 
 One run reproduces the policy table and missing-reply comparisons, then examines evidence selection, withdrawal, visibility and joint verdicts in nomination surveys. We combined common inputs and made the selection of ambiguous examples and split direction in 67 explicit.
 
@@ -358,9 +188,203 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 Reviewed the underlying experiments and summaries and independently recalculated key results. That review did not cover the new combined runner or the five full texts. No human review.
 
+<a name="ko"></a>
+
+## 한국어 · 연구 기록
+
+### 네 연구를 이어 읽는 방법 · 2026-12-30
+
+연구자가 제시한 질문을 따라 네 연구를 연결했다. 각 연구의 첫 화면은 서로 다른 질문에서 출발한다. 영어를 기본으로 표시하며 한국어는 `.ko.md`에서 읽을 수 있다. 기존 영문 주소도 같은 내용을 가리킨다.
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [wom 문제](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ko.md)
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) 세션들이 편집, 초벌 번역, 다섯 언어 대조와 문서 경로 검사에 각각 참여했다. 별도 세션에서 편집안과 링크를 검토했다. 새 실증 결과나 사람의 번역 감수를 포함하지 않는다.
+
+### [Metasociology 연구 프로그램](README.ko.md) · 2026-12-30
+
+반올림 예제에서는 Python과 SQLite로 판정과 근거를 대조한다. 별도 실행에서 R과 Julia는 같은 순서의 이진 부동소수점 연산을 비교한다. 두 환경의 일치만으로 계산 방식의 타당성을 확인할 수 없다.
+
+연구자가 읽는 순서를 정했다. OpenAI Codex `gpt-6.3-astra` (`ultra`)의 별도 세션들이 연구 간 질문 정리, 다섯 언어 편집과 판본 관리, 최종 문안의 독립 대조를 나누어 맡았다. 대조 범위는 예제와 설명의 대응, 언어 간 의미와 링크다. 이 편집으로 새로운 실증 결과를 검증하지 않았다.
+
+### [반올림 전제를 거둬도 모형이 앞서는가](studies/rounding/README.ko.md) · 2026-12-29
+
+같은 결론을 얻으면 이전 근거도 그대로 인용해도 되는지 확인했다. 최초의 전제 철회 비교는 표시 방법별로 사례를 셌다. 수신자가 구별할 수 있는 기록으로 다시 묶으면 판정이 있던 36건은 20종이다. 같은 반례 유지 4종, 근거 교체 8종, 보류 8종으로 나뉜다. 응답을 추가하는 경우와 전제를 회복하는 경우의 근거를 따로 제시했다. 두 언어의 일치는 공통 산술을 독립적으로 확증하지 않는다.
+
+기존 도구로 결론과 인용 근거를 따로 검사할 수 있었다. 자료를 처음 보는 사람의 실수가 줄어드는지, 다른 계산 방식에서도 검사 입력이 충분한지는 미확인이다. 출력 규칙이나 인용 허용 조건이 바뀌면 다시 검증해야 한다.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+연구자는 기존 도구와의 비교를 요청했다. 모의 정정과 검사 기준은 이 연구를 위해 구성했다. OpenAI Codex Desktop의 작성 담당이 설계·구현·번역·자체검사를 맡았다. 같은 모델의 별도 검토자가 선행 계산과 정정을 확인했다. Anthropic Claude Code는 선행 자료에서 중복 제거와 공통 산술의 한계를 지적했다. 이번 통합 프로그램과 다섯 언어 전문은 그 검토에 포함되지 않았다. 사람 감수는 없었다. 통합판의 별도 검토 범위는 이번 구성의 재현과 다섯 언어의 의미 대조다.
+
+### 저장소 이전 · 2026-12-28
+
+연구자의 결정으로 저장소를 Metasociology로 옮겼다. OpenAI Codex `gpt-6.3-astra` (`ultra`)가 이전과 주소·인용 정보 갱신, 다섯 언어 문서 수정 및 자체 점검을 맡았다. 같은 설정의 보조 세션이 이전 전 링크를 조사했다. 연구 결과는 그대로다.
+
+### 검증과 연구 생산성 · 2026-12-28
+
+반복 가능한 검증 절차를 코드로 옮기는 목적 중 하나는 한정된 시간과 계산 자원으로 더 많은 연구 질문을 엄밀하게 검토하는 것이다. 이를 평가하기 위해 검토를 마친 질문 수와 함께 검증 범위와 오류 검출 능력을 기록하기로 했다.
+
+[정정 후 판정의 재사용](studies/67-75/README.ko.md)에서는 결론이 유지되는 경우와 그 결론의 근거까지 유지되는 경우를 구분한다. 계산이 빨라져도 근거가 달라진 사례를 놓치면 같은 수준의 검증을 수행했다고 볼 수 없다.
+
+제안한 비교 방법은 난이도가 비슷한 질문에 같은 판정 기준을 적용하는 것이다. 독립 검토와 수정에 든 시간을 포함한 총 소요 시간, 계산 자원 사용량, 검토를 마친 질문 수를 기록한다. 의도적으로 넣은 오류 중 검출하지 못한 비율도 비교한다. 같은 질문에 여러 번 답해도 한 건으로 센다.
+
+AI 모델과 추론 수준을 역할별로 달리하면 생산성이 높아지는지는 아직 확인하지 않았다.
+
+연구자가 평가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (`high`)가 비교 절차를 제안하고 다섯 언어로 작성해 자체 점검했다. 이 기록은 독립 검토와 사람의 번역 감수를 거치지 않았다.
+
+### 문서와 색인 · 2026-12-28
+
+[README](README.ko.md) · [INDEX](INDEX.ko.md) · [documents.tsv](documents.tsv)
+
+연구자가 문서 개편 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (`high`)가 다섯 언어의 첫 화면과 주제별 목록을 편집하고, 자료 경로와 예제 출력을 대조했다. 이번 문서 변경은 자체 검사만 거쳤다. 독립 검토와 사람의 번역 감수는 받지 않았다. 기존 연구의 검토 범위는 아래 판본별 기록을 따른다. 기존 자동 검사에 색인 링크 대조를 추가했다.
+
+### [CI · 공개 자료 재현 검사](docs/ci.md#ko)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+구현 담당이 검사와 다섯 언어 안내를 작성하고 정상·오류 사례를 자체 검사했다. 같은 설정의 별도 검토자 범위는 이 변경분이다. 사람 감수와 사용자 평가는 없었다.
+
+### 01 · 2026-12-26
+
+무응답 사례의 두 표현을 비교하고 보존할 정보와 미결 사항을 정리했다. 언어 구현체는 없다.
+
+[design.md](docs/design.md#ko)
+
+OpenAI Codex · `gpt-6.3-astra` · `ultra`
+
+연구자가 주제와 공개 범위를 정했다. 주 세션이 저장소 설정, 설계 문서와 검증을 담당했다. 같은 설정의 보조 세션 한 개가 README의 다섯 언어 초안을 작성했다. 자체 검사만 마쳤으며 독립적인 학술 검토와 번역 감수는 아직 없다.
+
+### 04–06 · 2026-12-27 · 전제 인계와 정정, 공동 성립, 확인 순서
+
+[전제는 어디까지 자동으로 확인할 수 있을까?](studies/04-06/README.ko.md) · [check.py](studies/04-06/check.py)
+
+기준 1,792건과 중복·미등록 이름, 정정 전파, 지명 관계와 확인 순서를 재현한다. 모든 결과는 자작 모의 사례에 한정하며 독립 언어의 필요성을 입증하지 않는다.
+
+OpenAI Codex · `gpt-6.3-astra` · `ultra`
+
+연구자가 질문과 공개 범위를 정했다. 언어 설계 담당이 실험·코드·수정·다섯 언어 작성과 자체 검산을 맡았다. 같은 설정의 별도 담당이 공개 범위 조율과 통합 검사를 맡는다.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+같은 검토자가 원판과 개정 2를 두 차례에 걸쳐 검토하고 주요 수치를 별도 계산했다. 첫 검토에서 04·06에 조건을 달고 05의 결론 범위를 좁히도록 권고했다. 두 번째에는 기존 지적 9건의 해결을 확인했고 05·06을 통과로, 04를 입력 검사 보완 조건부로 판단했다.
+
+개정 3의 원문 검사 수정, 공개 코드와 설명, 다섯 언어판과 파일 구성은 자체 검사만 했다. 이 판본의 별도 재검토와 사람의 학술·번역 감수는 없었다.
+
+### 정정과 응답의 근거 · 02–03 · 2026-12-27
+
+무응답을 따로 기록하면 무엇이 달라질까? 어떤 가정이 늦은 응답과 함께 효력을 잃을까? 두 예제는 Python으로 가능한 경우와 서로 모순되는 조건을 확인한다.
+
+[02 · 응답과 근거를 넘길 때](examples/02-evidence/README.ko.md) · [03 · 정정 뒤에도 근거가 남는가](examples/03-corrections/README.ko.md) · [주장 색인](examples/claims.tsv)
+
+자료와 코드는 이 예제를 위해 만들었다. 인용할 때 예제 번호와 사용한 커밋을 밝힌다. [wom contributors (2026)](CITATION.cff)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+연구자가 질문과 공개 범위를 정했다. 설계 담당이 가상 자료와 코드, 다섯 언어 설명을 작성하고 실행해 대조했다. 같은 설정의 다른 검토자가 이 판본의 예제와 문서 연결을 별도로 검사하는 역할을 맡았다.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+별도 검토자는 이전 초안의 02·03 주요 수치를 다시 계산하고 03의 다섯 언어 설명을 대조했다. 이번 문서 결합과 변경된 문구는 그 검토 이후에 작성했다. 사람의 학술·번역 감수와 사용자 평가는 없었다.
+
+### [04 · 식별 표시가 비었을 때, 언제 다시 물어야 할까?](examples/04-panel/README.ko.md) · 2026-12-27
+
+응답이 정정되면 두 행이 같은 사람을 가리키는지, 두 시점의 ‘예’ 부호가 무엇인지 언제 다시 물어야 할까? 가상 조사에서 증가 여부와 정확한 변화량에 필요한 확인을 따로 센다.
+
+[확인 항목을 공유한 보고서](examples/04-panel/REPORT.md#ko) · [주장 색인](examples/04-panel/claims.tsv) · [check.py](examples/04-panel/check.py)
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+연구자가 질문과 공개 범위를 정했다. 설계 담당이 가상 자료와 프로그램을 작성하고 본문과 보충 보고의 다섯 언어 전문을 대조했다. 같은 설정의 다른 검토자가 결합판의 재현과 문서 대조를 맡았다.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
+
+이전 초안에서 첫 표를 다시 계산하고 다섯 언어의 정의·첫 표·첫 해석을 대조했다. 본문 후반과 보충 보고를 끝까지 읽은 언어는 한국어뿐이었다. 사람의 학술·번역 감수와 사용자 실험은 없었다. wom 문법은 미정이다.
+
+자료와 코드는 자작 예제다. 인용할 때 예제 04와 커밋을 밝힌다. [wom contributors (2026)](CITATION.cff)
+
+[← README](README.ko.md)
+
+### [31 · 제외했던 판본을 다시 포함하면 무엇이 복원될까?](studies/31-restoration/README.ko.md) · 2026-12-27
+
+개정 2에서 최초 기록과 현재 제외를 구분했다. Python과 SQLite가 세 단계의 여섯 행을 대조한다. 복원까지 지원하는 최소 저장량은 주장하지 않는다. 공개 예제는 복원 비교만 독립 실행할 수 있게 구성했다.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+설계 담당이 모의 자료, 구현, 번역과 자체 검산을 맡았다. 같은 설정의 별도 검토자가 연구 개정판을 대조했다. 공개용 파일 결합과 번역 전문은 별도 검토 범위로 구분했다. 사람 감수와 사용자 평가는 없었다.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+검토자가 이전 설명에서 복원 전제를 지적하고 개정판의 여섯 행을 다시 계산했다. 이번 공개용 코드 결합과 번역 전문은 그 뒤에 작성했다. 이 검토는 공개 승인과 별개다.
+
+### [34 · 규칙을 바꿔도 이전 판정을 쓸 수 있을까?](studies/34-transition/README.ko.md) · 2026-12-27
+
+개정 1은 규칙을 바꾸는 시점과 허용 순서를 구분한다. 첫 정정 뒤에는 최초 부호를 보유하지 않는 모형이다. Python과 SQLite로 조건을 대조하는 예제만 독립 실행하도록 구성했다.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+설계 담당이 모의 자료, 구현, 번역과 자체 검산을 맡았다. 같은 설정의 별도 검토자가 연구 개정판을 대조했다. 공개용 파일 결합과 번역 전문은 별도 검사 대상이다. 사람 감수와 사용자 평가는 없었다.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+검토자가 첫 정정 전후의 차이를 지적하고 개정판에서 전환 수와 지정값별 조건을 다시 계산했다. 공개용 코드 결합과 번역 전문은 그 뒤에 작성했다. 이 검토는 공개 승인과 별개다.
+
+### 31·34 · 저장 결과 자동 대조 · 2026-12-27
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+설계 담당이 두 예제에 전체 출력 대조를 추가하고 다섯 언어 안내를 고쳤다. 정상 출력과 저장값을 바꾼 경우의 실패를 자체 검사했다. 계산식과 저장 결과는 유지했다. 사람 감수와 사용자 평가는 없었다.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+검토자가 이전 공개판에서 저장값 변경을 프로그램이 감지하지 못함을 확인하고 자동 대조를 권고했다. 변경한 코드는 이 검토의 범위 밖이다.
+
+### 49 · 저장 결과 자동 대조 · 2026-12-27
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+설계 담당이 저장 결과 대조를 구현하고 다섯 언어의 안내를 수정했다. 정상 출력과 저장값 변경 시 실패를 자체 검사했다. 같은 설정의 별도 검토자는 변경분의 재현과 안내 대조를 맡았다. 계산과 저장 결과는 그대로다. 사람 감수와 사용자 평가는 없었다.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+검토자는 이전 공개판의 검사기가 저장값 변경을 감지하지 못함을 확인하고 자동 대조를 권고했다. 이번 수정과 번역은 그 검토 이후에 작성했다.
+
+### [49 · 빠뜨린 전제를 실행 전에 찾을 수 있을까?](studies/49-preconditions/README.ko.md) · 2026-12-27
+
+실행 전 검사의 기본 사례와 추가 반례만 묶었다. 같은 경로를 받는 Python과 SQLite를 비교한다. 읽지 못한 표현은 범위 밖으로 남긴다. 실제 프로그램 실행과 사용자 효과는 이 예제에서 다루지 않는다.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+설계 담당이 사례 작성, 구현, 번역과 자체 검산을 맡았다. 같은 설정의 별도 검토자가 연구판의 프로그램과 판정을 대조했다. 공개용 실행 전 검사와 번역 전문은 별도 검토 범위다. 사람 감수와 사용성 평가는 없었다.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+검토자가 연구판의 소스를 읽고 별도 판독기로 판정을 대조했다. 공개용 구성과 번역 전문은 그 뒤에 작성했다. 이 검토는 공개 승인과 별개다.
+
+### [67–75 · 미리 물어볼 수 있는 것과 나중에 확인할 수 있는 것](studies/67-75/README.ko.md) · 2026-12-27
+
+한 번의 실행으로 원래 판정표와 누락 대조를 재현하고, 지목 조사에서 근거 선택·철회·열람 조건과 공동 판정을 비교한다. 같은 입력을 쓰는 부분을 통합하고 67의 모호한 예 선택과 분기 방향을 명시했다.
+
+OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
+
+설계·구현·다섯 언어 초안·자체 검사와 동일 모델의 별도 대화 검토는 담당을 나눴다. 별도 검토는 기존 계산과 67의 정정을 확인했다. 이 묶음의 실행부와 안내도 같은 설정의 별도 검토 대상이다.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high`
+
+기존 실험과 요약을 읽고 주요 수치를 별도 계산했다. 새 통합 실행부와 다섯 언어 전문은 당시 검토 범위 밖이다. 사람 감수는 없었다.
+
 <a name="ja"></a>
 
 ## 日本語 · 研究記録
+
+### 四つの研究をつなぐ問い · 2026-12-30
+
+四つの研究の入口に、それぞれの研究が受け持つ問いを置いた。英語を標準とし、韓国語版は `.ko.md` に移した。従来の `.en.md` でも同じ英語版を読める。
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [wom問題](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ja.md)
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`)が、編集、翻訳、五言語の照合、リンク検査を分担した。別のセッションで文面とリンクを確認した。新たな実証結果の報告や人による翻訳の監修は含まない。
 
 ### [Metasociology 研究プログラム](README.ja.md) · 2026-12-30
 
@@ -540,6 +564,14 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 ## Español · Registro de investigación
 
+### Cómo se relacionan los cuatro proyectos · 2026-12-30
+
+Cada proyecto parte de una pregunta distinta. El inglés es el idioma predeterminado. La versión coreana se encuentra en `.ko.md` y las direcciones anteriores con `.en.md` conservan el mismo texto en inglés.
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [El problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.es.md)
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) participó en la edición, la traducción, el cotejo de las cinco versiones y las pruebas de navegación en sesiones separadas. Otras sesiones revisaron los textos y los enlaces. No se presentan nuevos resultados empíricos ni se ha realizado una revisión humana de las traducciones.
+
 ### [Programa de investigación Metasociology](README.es.md) · 2026-12-30
 
 En el ejemplo de redondeo se contrastan las decisiones con sus fundamentos en Python y SQLite. En una prueba aparte se compara la misma secuencia de operaciones binarias de coma flotante en R y Julia. La coincidencia entre ambos entornos no basta para validar el método de cálculo.
@@ -717,6 +749,14 @@ Revisó los experimentos y resúmenes originales y recalculó por separado los r
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
+
+### Como os quatro projetos se relacionam · 2026-12-30
+
+Cada projeto parte de uma pergunta diferente. O inglês é o idioma padrão. A versão em coreano está em `.ko.md` e os endereços anteriores com `.en.md` mantêm o mesmo texto em inglês.
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.pt-BR.md) · [O problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.pt-BR.md)
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) participou da edição, da tradução, da comparação das cinco versões e dos testes de navegação em sessões distintas. Outras sessões revisaram os textos e os links. Esta edição não apresenta novos resultados empíricos. As traduções ainda não passaram por revisão humana.
 
 ### [Programa de pesquisa Metasociology](README.pt-BR.md) · 2026-12-30
 

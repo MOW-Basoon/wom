@@ -1,6 +1,6 @@
 # 31 · ¿Qué se recupera al reincorporar una versión?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Borrar el número de una versión del registro inicial al excluirla temporalmente puede impedir saber si cumplía los criterios al principio. En este ejemplo, conservar por separado el registro inicial y la exclusión vigente permite determinar si queda alguna versión admisible.
 

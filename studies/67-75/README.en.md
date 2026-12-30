@@ -1,6 +1,6 @@
 # 67–75 · What can we ask in advance and verify later?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Can we reuse a finding after a correction? Its supporting records can change even when its value stays the same. And each pair of answers can be plausible without all three fitting together. We test both issues with simulated disclosure policies and nominations.
 
@@ -75,4 +75,4 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 Reviewed the underlying experiments and summaries and independently recalculated key results. That review did not cover the new combined runner or the five full texts. No human review.
 
-[Home](../../README.en.md) · [RESEARCH](../../RESEARCH.md#en) · [CITATION.cff](../../CITATION.cff) · [LICENSING](../../LICENSING.md#en)
+[Home](../../README.md) · [RESEARCH](../../RESEARCH.md#en) · [CITATION.cff](../../CITATION.cff) · [LICENSING](../../LICENSING.md#en)

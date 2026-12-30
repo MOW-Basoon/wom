@@ -1,26 +1,8 @@
 # wom · CI
 
-[한국어](#ko) · [English](#en) · [日本語](#ja) · [Español](#es) · [Português do Brasil](#pt-br)
+[English](#en) · [한국어](#ko) · [日本語](#ja) · [Español](#es) · [Português do Brasil](#pt-br)
 
 [public.yml](../.github/workflows/public.yml) · [verify_public.py](../tools/verify_public.py)
-
-<a name="ko"></a>
-
-## 한국어 · 공개 자료 재현 검사
-
-저장소 루트에서 Python 3.12와 표준 라이브러리의 SQLite, Node.js로 실행한다. 추가 패키지는 필요 없다.
-
-```sh
-python -X utf8 -B tools/verify_public.py all
-```
-
-`metadata`는 소스 구문, 다섯 언어의 문서 구성과 내부 링크, 예제 색인과 연구별 결과 위치, 파일 지문을 검사한다. `examples`는 예제 02·03·04를 실행하고 04의 기본·전체 계산, 항목 대조와 저장된 보고서를 확인한다. `studies`는 연구 04–06의 Python·SQLite·JavaScript 비교를 실행하고 31·34·49·67–75의 전체 출력과 저장값을 대조한다. 또한 [반올림 연구](../studies/rounding/README.md)의 Python·SQLite 계산을 대조한다. `--native`로 R과 Julia를 직접 실행하는 검사는 별도다.
-
-공개 저장소의 `main`으로 보내는 PR과 `main` 푸시가 대상이다. 검사 실패 시 종료 코드는 0이 아니다. 생략·취소된 실행으로는 재현을 확인할 수 없다. 일부 표의 숫자를 대조한다. 번역 의미, 외부 출처, 실제 조사 결과의 타당성은 별도 검토가 필요하다.
-
-[OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`](../RESEARCH.md#ko)
-
-구현 담당이 검사와 다섯 언어 안내를 작성하고 정상·오류 사례를 자체 검사했다. 같은 설정의 별도 검토자 범위는 이 변경분이다. 사람 감수와 사용자 평가는 없었다.
 
 <a name="en"></a>
 
@@ -32,13 +14,31 @@ Run from the repository root with Python 3.12, SQLite from the standard library 
 python -X utf8 -B tools/verify_public.py all
 ```
 
-`metadata` checks source syntax, document structure and local links across five languages, example indexes, study result paths and file hashes. `examples` runs examples 02, 03 and 04, including the core and full calculations for 04, field comparisons and a check against the saved report. `studies` runs the Python, SQLite and JavaScript comparison in studies 04–06 and compares the full output of 31, 34, 49 and 67–75 with the saved results. It also checks the Python and SQLite results in the [rounding study](../studies/rounding/README.en.md). Direct R and Julia execution with `--native` is separate.
+`metadata` checks source syntax, document structure and local links across five languages, example indexes, study result paths and file hashes. `examples` runs examples 02, 03 and 04, including the core and full calculations for 04, field comparisons and a check against the saved report. `studies` runs the Python, SQLite and JavaScript comparison in studies 04–06 and compares the full output of 31, 34, 49 and 67–75 with the saved results. It also checks the Python and SQLite results in the [rounding study](../studies/rounding/README.md). Direct R and Julia execution with `--native` is separate.
 
 Checks run on pull requests targeting `main` and pushes to `main` in the public repository. Failures exit with a nonzero status. Skipped or cancelled runs cannot confirm reproduction. The checks compare numbers in selected tables. Translation accuracy, external sources and the validity of real survey results need separate review.
 
 [OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`](../RESEARCH.md#en)
 
 The implementer wrote the checks and the five language editions and tested valid and faulty cases. A separate reviewer with the same settings covers this change. There was no human review or user evaluation.
+
+<a name="ko"></a>
+
+## 한국어 · 공개 자료 재현 검사
+
+저장소 루트에서 Python 3.12와 표준 라이브러리의 SQLite, Node.js로 실행한다. 추가 패키지는 필요 없다.
+
+```sh
+python -X utf8 -B tools/verify_public.py all
+```
+
+`metadata`는 소스 구문, 다섯 언어의 문서 구성과 내부 링크, 예제 색인과 연구별 결과 위치, 파일 지문을 검사한다. `examples`는 예제 02·03·04를 실행하고 04의 기본·전체 계산, 항목 대조와 저장된 보고서를 확인한다. `studies`는 연구 04–06의 Python·SQLite·JavaScript 비교를 실행하고 31·34·49·67–75의 전체 출력과 저장값을 대조한다. 또한 [반올림 연구](../studies/rounding/README.ko.md)의 Python·SQLite 계산을 대조한다. `--native`로 R과 Julia를 직접 실행하는 검사는 별도다.
+
+공개 저장소의 `main`으로 보내는 PR과 `main` 푸시가 대상이다. 검사 실패 시 종료 코드는 0이 아니다. 생략·취소된 실행으로는 재현을 확인할 수 없다. 일부 표의 숫자를 대조한다. 번역 의미, 외부 출처, 실제 조사 결과의 타당성은 별도 검토가 필요하다.
+
+[OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`](../RESEARCH.md#ko)
+
+구현 담당이 검사와 다섯 언어 안내를 작성하고 정상·오류 사례를 자체 검사했다. 같은 설정의 별도 검토자 범위는 이 변경분이다. 사람 감수와 사용자 평가는 없었다.
 
 <a name="ja"></a>
 

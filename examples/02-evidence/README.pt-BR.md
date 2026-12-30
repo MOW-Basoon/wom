@@ -1,6 +1,6 @@
 # Como preservar as respostas e as evidências
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Três pesquisas fictícias mostram quais informações outra pessoa precisa receber para reproduzir a análise. São exemplos de projeto em revisão. Na raiz do repositório, execute o comando abaixo com o Python 3.12 e a biblioteca padrão.
 

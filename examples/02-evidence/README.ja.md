@@ -1,6 +1,6 @@
 # 回答と判断の根拠を引き継ぐとき
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 架空の調査を三つ用いて、別の分析者が結果を再現するために必要な情報を確認する。設計検討中の例である。リポジトリのルートで次のコマンドを実行する。Python 3.12 の標準ライブラリのみを使う。
 

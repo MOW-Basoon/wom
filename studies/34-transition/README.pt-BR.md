@@ -1,6 +1,6 @@
 # 34 · É possível manter a decisão quando mudam as regras de correção?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Inverter a ordem permitida das correções pode gerar duas respostas para o mesmo registro. O estudo 34 compara quais registros podem ser transferidos para uma nova regra antes e logo depois da primeira correção.
 

@@ -1,6 +1,6 @@
 # 04–06 · Which assumptions can software check?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 **Existing tools supported all three sets of checks.** Given a rule saying whether 0 or 1 means “yes”, a program can identify conclusions to revisit after a coding change. If the change leaves no trace, the same observations can support different answers. These comparisons did not identify a problem requiring a standalone language.
 
@@ -89,4 +89,4 @@ The same reviewer examined the original and revision 2 in two rounds, independen
 
 The raw input fixes in revision 3, public code, explanations, five language editions and packaging have only been self-checked. This edition has had no separate re-review or human scholarly or translation review.
 
-[← wom](../../README.en.md) · [Research record and review scope](../../RESEARCH.md#en) · [Licensing](../../LICENSING.md#en)
+[← wom](../../README.md) · [Research record and review scope](../../RESEARCH.md#en) · [Licensing](../../LICENSING.md#en)

@@ -1,6 +1,6 @@
 # 訂正後も判断の根拠は残るか
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 架空の指名調査を使い、回答が遅れて届いたときに仮定の適用がいつ終わるのか、以前の判断を何が支えるのかを調べる。
 

@@ -1,10 +1,10 @@
-# 정정 뒤에도 근거가 남는가
+# Does the evidence still hold after a correction?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-가상의 지명 조사에서 응답이 늦게 들어왔을 때 이전 가정이 계속 적용되는지와 종전 판정을 무엇으로 뒷받침할 수 있는지 살핀다.
+A synthetic nomination survey shows when a late reply ends an assumption and what can still support an earlier conclusion.
 
-네 사람 A·B·C·D가 각각 자신을 제외한 한 명까지 지명한다. Python 3.12 표준 라이브러리로 실행한다. 저장소 최상위에서 다음 명령을 쓴다.
+Each of A, B, C and D may nominate at most one other person. Run the example from the repository root with the Python 3.12 standard library.
 
 ```sh
 python -B examples/03-corrections/check.py
@@ -17,24 +17,24 @@ tie = BAAB A=2 B=2
 total = 0:no 1:no 2:open
 ```
 
-1. A와 D는 B를 지명했고 B는 아무도 지명하지 않았다. C는 아직 응답하지 않았다. B가 정확히 두 표인가? 무응답 동안만 무지명으로 가정하면 확정(yes), 그 가정을 풀면 보류(open)다. C가 B를 지명했다는 응답이 도착하면 임시 가정은 풀려 두 표라는 문장이 반증된다(no). 별도 기록이 계속 C의 무지명을 요구하면 응답과 충돌한다(conflict).
+1. A and D name B. B names nobody. C has yet to reply. Did B receive exactly two nominations? Treating C as naming nobody only while the reply is missing gives yes. Dropping that assumption leaves the answer open. If C then reports naming B, the temporary assumption expires and the answer is no. A separate record that still requires C to have named nobody would conflict with the reply.
 
-2. C가 답할 수 있는 네 가지를 비교한다. 아무도 지명하지 않거나(-) A나 D를 지명하면 B는 두 표, B를 지명하면 세 표다. 두 표인지는 C의 응답에 달렸지만, B의 단독 1위는 이미 정해졌다.
+2. Compare four possible replies from C. Naming nobody (-), A or D gives B two nominations. Naming B gives B three. We need C’s reply to settle the exact count, but B is already the sole leader.
 
-3. 별도 사례 BAAB에서 네 글자는 A·B·C·D 순서로 각자가 지명한 사람이다. A와 B가 두 표씩이다. 따라서 ‘두 표’와 ‘두 표이면서 단독 1위’는 서로 다른 질문이다.
+3. In a separate case, BAAB lists the nominees chosen by A, B, C and D in that order. A and B each receive two nominations. “Exactly two” and “exactly two and the sole leader” are different questions.
 
-4. 이번에는 전체 지명 수만 안다. 0표에서 1표로 정정돼도 B의 두 표는 계속 반증되지만 그 근거가 되는 전체 표 수는 바뀐다. 전체가 2표면 B가 두 표일 수도 있고 아닐 수도 있다.
+4. Now only the total number of nominations is known. A correction from 0 to 1 still rules out two nominations for B, although the total supporting that conclusion has changed. With a total of 2, B may or may not have received both.
 
-이 예제는 가정의 적용 범위를 입력으로 받는다. 그 범위를 데이터만 보고 알아내거나 독립 프로그래밍 언어가 필요함을 입증하지 않는다. wom의 문법은 미정이다.
+The example takes the scope of the assumption as input. It cannot infer that scope from the data or establish a need for a separate programming language. The syntax of wom remains open.
 
-[실행 코드](check.py) · [설계안](../../docs/design.md#ko) · [연구 기록](../../RESEARCH.md#ko) · [Apache-2.0 / CC BY 4.0](../../LICENSING.md#ko)
+[Code](check.py) · [Design](../../docs/design.md#en) · [Research record](../../RESEARCH.md#en) · [Apache-2.0 / CC BY 4.0](../../LICENSING.md#en)
 
-자료와 코드는 이 예제를 위해 만들었다. 인용할 때 예제 번호와 사용한 커밋을 밝힌다. [wom contributors (2026)](../../CITATION.cff) · [주장 색인](../claims.tsv)
+The data and code were created for these examples. Cite the example number and the commit used. [wom contributors (2026)](../../CITATION.cff) · [Claim index](../claims.tsv)
 
 OpenAI Codex Desktop · `gpt-6.3-astra` · `ultra`
 
-연구자가 질문과 공개 범위를 정했다. 설계 담당이 가상 자료와 코드, 다섯 언어 설명을 작성하고 실행해 대조했다. 같은 설정의 다른 검토자가 이 판본의 예제와 문서 연결을 별도로 검사하는 역할을 맡았다.
+The researcher chose the questions and scope. The design lead created the synthetic data, code and five editions and ran the checks. A separate reviewer with the same settings is responsible for checking the examples and documentation links in this revision.
 
 Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`
 
-별도 검토자는 이전 초안의 02·03 주요 수치를 다시 계산하고 03의 다섯 언어 설명을 대조했다. 이번 문서 결합과 변경된 문구는 그 검토 이후에 작성했다. 사람의 학술·번역 감수와 사용자 평가는 없었다.
+A separate reviewer recalculated key results for the earlier drafts of 02 and 03 and compared the five editions of 03. Integration and wording changes followed that review. No human scholarly review, translation review or user study was conducted.

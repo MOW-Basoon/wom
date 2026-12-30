@@ -1,6 +1,8 @@
 # wom
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+
+**Si retiramos uno de los supuestos iniciales, ¿qué conclusiones tendríamos que revisar?**
 
 wom es un lenguaje de programación en fase de diseño para expresar reglas de medición y supuestos de inferencia en ciencias sociales. La sintaxis está por definir y todavía no existe un entorno de ejecución.
 
@@ -8,10 +10,9 @@ wom es un lenguaje de programación en fase de diseño para expresar reglas de m
 
 ## Programa de investigación Metasociology · 2/4
 
-1. [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.es.md) · Reproducir en varios lenguajes las reglas de medición de artículos de ciencias sociales e identificar cuándo los mismos datos producen resultados distintos.
-2. **wom** · Diseñar un lenguaje que permita revisar el razonamiento al registrar los supuestos de la medición y la inferencia junto con las conclusiones y sus fundamentos.
-3. [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md) · Comparar las relaciones de citación entre artículos con su similitud semántica y examinar qué interpretaciones respalda el contexto de una cita.
-4. [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.es.md) · Investigar cómo interactúan las condiciones psicológicas y sociales que influyen en la manera de hablar y escribir.
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [El problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.es.md)
+
+[wom-research](https://github.com/Metasociology/wom-research/blob/main/README.es.md) · **wom** · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.es.md)
 
 [Relación entre los estudios y alcance de la revisión editorial](RESEARCH.md#es)
 

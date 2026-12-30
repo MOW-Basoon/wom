@@ -1,6 +1,6 @@
 # 34 · 規則が変わっても以前の判定を使えるか
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 許可される訂正の順序を逆にすると、同じ記録から異なる答えが生じうる。研究 34 では、最初の訂正の前と直後で、どの記録を新しい規則に移せるかを比較する。
 

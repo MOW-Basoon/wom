@@ -1,6 +1,6 @@
 # 31 · 除外した版を戻すと何が復元できるか
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 ある版を一時的に除外する際に最初の記録からその番号を消すと、除外を取り消しても元の適格性を判定できなくなることがある。この例では、最初の記録と現在除外中の番号を分けておけば、条件を満たす版が残っているかを判定できる。
 

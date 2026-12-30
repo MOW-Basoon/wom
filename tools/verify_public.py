@@ -12,8 +12,9 @@ import sys
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-LANGS = ("ko", "en", "ja", "es", "pt-br")
-EDITIONS = ("README.md", "README.en.md", "README.ja.md", "README.es.md", "README.pt-BR.md")
+LANGS = {"en": "", "ko": ".ko", "ja": ".ja", "es": ".es", "pt-br": ".pt-BR"}
+LABELS = ("English", "한국어", "日本語", "Español", "Português (Brasil)")
+EDITIONS = tuple(f"README{suffix}.md" for suffix in LANGS.values())
 PANEL = "examples/04-panel"
 COMPARISON = "studies/04-06"
 INDEXED = ("31-restoration", "34-transition", "49-preconditions", "rounding")
@@ -163,6 +164,28 @@ def indexes():
     print(f"{len(ids)} example claims, {len(INDEXED)} result indexes, {paths} result pointers")
 
 
+def language_menu(path, targets):
+    menu = next((s for s in read(path).splitlines() if "English" in s and "한국어" in s), "")
+    menu = menu.replace("Português do Brasil", "Português (Brasil)")
+    items = re.findall(r"\[([^\]]+)\]\(([^)]+)\)", menu)
+    require(items == list(zip(LABELS, targets, strict=True)), f"Language menu: {path}")
+
+
+def document_routes():
+    columns = "document_id ko en ja es pt-BR claims_or_input local_check group".split()
+    rows = csv.DictReader(read("documents.tsv").splitlines(), delimiter="\t")
+    require(rows.fieldnames == columns, "Unexpected documents.tsv columns")
+    pending = set(GROUPS)
+    for row in rows:
+        folder = row["document_id"]
+        require(folder in pending, f"Unknown or duplicate document: {folder}")
+        pending.remove(folder)
+        for col in columns[1:6]:
+            expected = f"{folder}/README{LANGS[col.lower()]}.md"
+            require(row[col] == expected, f"documents.tsv {col}: expected {expected}")
+    require(not pending, f"Missing documents.tsv entries: {sorted(pending)}")
+
+
 def documents():
     links = 0
     docs = [*ROOT.glob("*.md")]
@@ -178,6 +201,7 @@ def documents():
             require(not url.scheme and not url.netloc, ref)
             target = (file.parent / unquote(url.path)).resolve() if url.path else file
             require(target.is_relative_to(ROOT) and target.is_file(), f"{file.name}: {ref}")
+            require(not unquote(url.path).endswith(".en.md"), f"Use the canonical English path in {file}: {ref}")
             if url.fragment:
                 anchor = unquote(url.fragment)
                 require(f'name="{anchor}"' in read(target) or f'id="{anchor}"' in read(target), ref)
@@ -185,12 +209,21 @@ def documents():
     for name in ("CONTRIBUTING.md", "RESEARCH.md", "LICENSING.md", "docs/design.md",
                  "docs/ci.md", PANEL + "/REPORT.md"):
         parts = re.split(r'<a name="([^"]+)"></a>', read(name))
-        require(tuple(parts[1::2]) == LANGS and all(s.strip() for s in parts[2::2]), name)
+        require(parts[1::2] == list(LANGS) and all(s.strip() for s in parts[2::2]), name)
+        language_menu(name, ["#" + lang for lang in LANGS])
     actual = {p.parent.relative_to(ROOT).as_posix() for root in ("examples", "studies")
               for p in (ROOT / root).rglob("check.py")}
     nested = {f"{SERIES}/study-{i}" for i in range(69, 76)}
     require(actual == set(GROUPS) | nested, "Check the list of public examples and studies")
+    document_routes()
     indexes = {name.replace("README", "INDEX") for name in EDITIONS}
+    for path in [Path("INDEX.md"), *(Path(group) / "README.md" for group in (".", *GROUPS))]:
+        mirror = path.with_suffix(".en.md")
+        require((ROOT / mirror).is_file() and (ROOT / mirror).read_bytes() == (ROOT / path).read_bytes(),
+                f"Missing or stale English mirror: {mirror}")
+        family = [path.stem + suffix + ".md" for suffix in LANGS.values()]
+        for filename in family:
+            language_menu(path.with_name(filename), family)
     for name in EDITIONS:
         index = name.replace("README", "INDEX")
         root_links = set(re.findall(r"\]\(([^)]+)\)", read(name)))

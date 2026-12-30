@@ -1,6 +1,6 @@
 # 04–06 · Quais pressupostos um programa consegue verificar?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 **As ferramentas existentes permitiram implementar as verificações dos três experimentos.** Quando se informa se 0 ou 1 significa “sim”, um programa pode determinar quais conclusões rever após uma mudança de código. Sem registro da mudança, as mesmas observações podem levar a respostas diferentes. Nestes casos, não encontramos um problema que exigisse uma linguagem independente.
 

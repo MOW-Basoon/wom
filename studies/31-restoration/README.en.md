@@ -1,6 +1,6 @@
 # 31 · What does reinstating a version restore?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Deleting a version number from the initial record during a temporary exclusion can make its original eligibility impossible to recover. Keeping the initial record and the active exclusion separate lets us decide whether any eligible version remains in this example.
 
@@ -36,4 +36,4 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 The reviewer identified the reinstatement assumption in an earlier account and recomputed all six rows of the revision. Packaging and full translations followed that review. It did not confer publication approval.
 
-[Home](../../README.en.md) · [RESEARCH](../../RESEARCH.md#en) · [CITATION.cff](../../CITATION.cff) · [LICENSING](../../LICENSING.md#en)
+[Home](../../README.md) · [RESEARCH](../../RESEARCH.md#en) · [CITATION.cff](../../CITATION.cff) · [LICENSING](../../LICENSING.md#en)

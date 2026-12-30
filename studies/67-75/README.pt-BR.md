@@ -1,6 +1,6 @@
 # 67–75 · O que perguntar de antemão e o que conferir depois
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 É possível reutilizar uma conclusão após uma correção? Seus fundamentos podem mudar mesmo quando o resultado permanece igual. Além disso, cada par de respostas pode ser compatível sem que as três o sejam ao mesmo tempo. Examinamos essas questões com regras de comunicação e pesquisas de indicação simuladas.
 

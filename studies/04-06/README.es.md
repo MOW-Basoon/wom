@@ -1,6 +1,6 @@
 # 04–06 · ¿Qué supuestos puede comprobar un programa?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 **Las herramientas existentes permitieron implementar las comprobaciones de los tres experimentos.** Si se especifica si 0 o 1 significa «sí», un programa puede identificar qué conclusiones revisar al cambiar el código. Si el cambio no deja constancia, las mismas observaciones admiten respuestas distintas. No encontramos en estos casos un problema que exigiera un lenguaje independiente.
 

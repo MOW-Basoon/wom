@@ -1,6 +1,6 @@
 # 04 · 識別子が空欄のとき、再確認が必要になるのはいつか
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 両時点で実際に調査された人に占める「はい」の割合は増えたか。各時点の3行はA、B、識別子が空欄の人の順である。AとBの対応は確認済みで、空欄の2行はAにもBにも該当しない。両者は同一人物かもしれず、別人かもしれない。外部の情報源でこの対応を確認できると仮定する。
 

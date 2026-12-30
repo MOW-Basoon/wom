@@ -44,7 +44,7 @@ Se prefiere citar menos respuestas y, en caso de empate, las primeras posiciones
 
 ## ¿Qué se puede reproducir?
 
-Para la secuencia completa, los pares de recuentos compatibles con los porcentajes de cada año y la ventaja inicial, contrastamos las respuestas obtenidas en (1, 3, 115), (1, 3, 29) y (1, 29), respectivamente, con el cálculo completo. En ambos lenguajes, dos fórmulas que parten de la tasa de error difirieron del redondeo al par en 85 y 91. Los 4 errores al identificar la secuencia completa corresponden al mismo patrón. Se identificaron bien los pares y la ventaja del primer año. Las pruebas requieren otra validación para nuevas implementaciones.
+Para la secuencia completa, los pares de recuentos compatibles con los porcentajes de cada año y la ventaja del modelo en el primer año, contrastamos las respuestas obtenidas en (1, 3, 115), (1, 3, 29) y (1, 29), respectivamente, con el cálculo completo. En ambos lenguajes, dos fórmulas que parten de la tasa de error difirieron del redondeo al par en 85 y 91. Los 4 errores al identificar la secuencia completa corresponden al mismo patrón. Se identificaron bien los pares y la ventaja del primer año. Las pruebas requieren otra validación para nuevas implementaciones.
 
 Desde la raíz del repositorio, el primer comando contrasta las decisiones y sus pruebas con Python 3.12 y SQLite y reconstruye las columnas de referencia. El segundo requiere Rscript 4.6.2 y Julia 1.13.6 en PATH. Comprueba directamente 201 filas y 7 columnas de salida por entorno. La verificación automática predeterminada no ejecuta el segundo comando.
 

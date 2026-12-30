@@ -6,6 +6,12 @@
 
 ## 한국어 · 연구 기록
 
+### [Metasociology 연구 프로그램](README.md) · 2026-12-30
+
+반올림 예제에서는 Python과 SQLite로 판정과 근거를 대조한다. 별도 실행에서 R과 Julia는 같은 순서의 이진 부동소수점 연산을 비교한다. 두 환경의 일치만으로 계산 방식의 타당성을 확인할 수 없다.
+
+연구자가 읽는 순서를 정했다. OpenAI Codex `gpt-6.3-astra` (`ultra`)의 별도 세션들이 연구 간 질문 정리, 다섯 언어 편집과 판본 관리, 최종 문안의 독립 대조를 나누어 맡았다. 대조 범위는 예제와 설명의 대응, 언어 간 의미와 링크다. 이 편집으로 새로운 실증 결과를 검증하지 않았다.
+
 ### [반올림 전제를 거둬도 모형이 앞서는가](studies/rounding/README.md) · 2026-12-29
 
 같은 결론을 얻으면 이전 근거도 그대로 인용해도 되는지 확인했다. 최초의 전제 철회 비교는 표시 방법별로 사례를 셌다. 수신자가 구별할 수 있는 기록으로 다시 묶으면 판정이 있던 36건은 20종이다. 같은 반례 유지 4종, 근거 교체 8종, 보류 8종으로 나뉜다. 응답을 추가하는 경우와 전제를 회복하는 경우의 근거를 따로 제시했다. 두 언어의 일치는 공통 산술을 독립적으로 확증하지 않는다.
@@ -177,6 +183,12 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 <a name="en"></a>
 
 ## English · Research record
+
+### [Metasociology research programme](README.en.md) · 2026-12-30
+
+The rounding example checks decisions against their supporting evidence in Python and SQLite. A separate comparison in R and Julia uses the same sequence of binary floating-point operations. Agreement across these two environments alone cannot validate the arithmetic.
+
+The researcher set the reading order. Separate OpenAI Codex `gpt-6.3-astra` (`ultra`) sessions outlined the connections, edited and versioned the five language editions, and independently checked the final text against the examples, translations and links. This editorial review did not validate new empirical results.
 
 ### [Does the model still lead without the rounding assumption?](studies/rounding/README.en.md) · 2026-12-29
 
@@ -350,6 +362,12 @@ Reviewed the underlying experiments and summaries and independently recalculated
 
 ## 日本語 · 研究記録
 
+### [Metasociology 研究プログラム](README.ja.md) · 2026-12-30
+
+丸めの例では、Python と SQLite で判定とその根拠を照合する。別途、R と Julia で同じ順序の二進浮動小数点演算を比較する。両環境での一致だけでは計算方法の妥当性を確認できない。
+
+研究者が読む順序を定めた。OpenAI Codex `gpt-6.3-astra`（`ultra`）の別々のセッションが、問いの関係の整理、5言語の編集と版管理、最終稿の独立した照合を分担した。照合の対象は事例と記述の対応、各言語の意味、リンクであり、新たな実証結果の検証は含まない。
+
 ### [丸めの仮定を外してもモデルは優位か](studies/rounding/README.ja.md) · 2026-12-29
 
 結論が同じなら以前の根拠を引き続き引用できるかを調べた。最初の撤回分析は表示方式別に数えた。受け手が区別できる記録でまとめると、当初判定できた 36 件は 20 種類となる。同じ反例を維持したものが 4 種類、根拠の差し替えが 8 種類、保留が 8 種類である。回答追加と仮定の再適用を区別した。言語間の一致は共通の演算を独立に裏づけない。
@@ -522,6 +540,12 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 ## Español · Registro de investigación
 
+### [Programa de investigación Metasociology](README.es.md) · 2026-12-30
+
+En el ejemplo de redondeo se contrastan las decisiones con sus fundamentos en Python y SQLite. En una prueba aparte se compara la misma secuencia de operaciones binarias de coma flotante en R y Julia. La coincidencia entre ambos entornos no basta para validar el método de cálculo.
+
+La persona responsable de la investigación fijó el orden de lectura. Distintas sesiones de OpenAI Codex `gpt-6.3-astra` (`ultra`) se repartieron la descripción de los vínculos, la edición en cinco idiomas y el control de versiones, y la revisión independiente del texto final. Se contrastaron los ejemplos, el sentido de las traducciones y los enlaces. Esta revisión editorial no validó resultados empíricos nuevos.
+
 ### [¿Mantiene el modelo su ventaja sin el supuesto de redondeo?](studies/rounding/README.es.md) · 2026-12-29
 
 Estudiamos si puede conservarse la cita anterior cuando la conclusión se mantiene. El análisis inicial de la retirada del supuesto contó los casos por método de presentación. Al agrupar según lo que distingue el receptor, los 36 casos con decisión se reducen a 20 observaciones distintas. En 4 se mantiene el contraejemplo, en 8 se sustituyen las pruebas y en 8 se suspende el juicio. Distinguimos una respuesta nueva del restablecimiento del supuesto. La coincidencia entre lenguajes no confirma de manera independiente la aritmética compartida.
@@ -693,6 +717,12 @@ Revisó los experimentos y resúmenes originales y recalculó por separado los r
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
+
+### [Programa de pesquisa Metasociology](README.pt-BR.md) · 2026-12-30
+
+No exemplo de arredondamento, as decisões são confrontadas com seus fundamentos em Python e SQLite. Em uma verificação separada, compara-se a mesma sequência de operações binárias de ponto flutuante em R e Julia. A concordância entre os dois ambientes não basta para validar o método de cálculo.
+
+A pessoa responsável pela pesquisa definiu a ordem de leitura. Sessões distintas do OpenAI Codex `gpt-6.3-astra` (`ultra`) dividiram a descrição dos vínculos, a edição nos cinco idiomas e o controle de versões, e a revisão independente do texto final. A revisão abrangeu a correspondência com os exemplos, o sentido das traduções e os links. Não houve validação de novos resultados empíricos nessa revisão editorial.
 
 ### [O modelo mantém a vantagem sem a hipótese de arredondamento?](studies/rounding/README.pt-BR.md) · 2026-12-29
 

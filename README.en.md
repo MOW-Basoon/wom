@@ -4,7 +4,7 @@
 
 **If we withdraw one of our original assumptions, which conclusions do we need to revisit?**
 
-wom is a programming language under development for expressing measurement rules and the assumptions behind inferences in social research. The syntax is still under discussion and there is no runtime yet.
+We are designing wom, a programming language for social science research. We want researchers to be able to record in code what they measured, how they measured it and which assumptions each conclusion rests on. The goal is for a computer to flag the conclusions that need another look when an assumption changes. The syntax is still under discussion, and there is no runtime yet.
 
 [Full index](INDEX.md) · [documents.tsv](documents.tsv)
 

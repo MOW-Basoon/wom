@@ -4,7 +4,7 @@
 
 **Se abandonarmos uma das premissas iniciais, quais conclusões teremos de reexaminar?**
 
-wom é uma linguagem de programação em fase de concepção para expressar regras de mensuração e pressupostos de inferência nas ciências sociais. A sintaxe está em discussão e ainda não há um ambiente de execução.
+Estamos projetando wom, uma linguagem de programação para a pesquisa em ciências sociais. Queremos registrar no código o que foi medido, como foi medido e em quais premissas cada conclusão se apoia. O objetivo é que, quando uma premissa mudar, o computador indique quais conclusões precisam ser revistas. A sintaxe está em aberto e ainda não há um ambiente de execução.
 
 [Índice completo](INDEX.pt-BR.md) · [documents.tsv](documents.tsv)
 

@@ -4,7 +4,7 @@
 
 **Si retiramos uno de los supuestos iniciales, ¿qué conclusiones tendríamos que revisar?**
 
-wom es un lenguaje de programación en fase de diseño para expresar reglas de medición y supuestos de inferencia en ciencias sociales. La sintaxis está por definir y todavía no existe un entorno de ejecución.
+Estamos diseñando wom, un lenguaje de programación para la investigación en ciencias sociales. Queremos que el código refleje qué se midió, cómo se midió y en qué supuestos se apoya cada conclusión. El objetivo es que, si cambia un supuesto, el sistema señale qué conclusiones hay que revisar. La sintaxis sigue sin definirse y todavía no hay un entorno de ejecución.
 
 [Índice completo](INDEX.es.md) · [documents.tsv](documents.tsv)
 

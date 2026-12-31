@@ -40,6 +40,8 @@ SERIES_FIELDS = {
     "75": ("known", "examples", "controls"),
 }
 GROUPS = (*EXAMPLES, COMPARISON, *("studies/" + name for name in INDEXED), SERIES)
+DISCUSSIONS = ("docs/philosophy", "cases", "cases/01")
+GUIDES = (*GROUPS, *DISCUSSIONS)
 
 
 def series_index():
@@ -175,7 +177,7 @@ def document_routes():
     columns = "document_id ko en ja es pt-BR claims_or_input local_check group".split()
     rows = csv.DictReader(read("documents.tsv").splitlines(), delimiter="\t")
     require(rows.fieldnames == columns, "Unexpected documents.tsv columns")
-    pending = set(GROUPS)
+    pending = set(GUIDES)
     for row in rows:
         folder = row["document_id"]
         require(folder in pending, f"Unknown or duplicate document: {folder}")
@@ -189,7 +191,7 @@ def document_routes():
 def documents():
     links = 0
     docs = [*ROOT.glob("*.md")]
-    for folder in ("docs", "examples", "studies"):
+    for folder in ("docs", "examples", "studies", "cases"):
         docs.extend((ROOT / folder).rglob("*.md"))
     for file in docs:
         content = read(file)
@@ -217,7 +219,7 @@ def documents():
     require(actual == set(GROUPS) | nested, "Check the list of public examples and studies")
     document_routes()
     indexes = {name.replace("README", "INDEX") for name in EDITIONS}
-    for path in [Path("INDEX.md"), *(Path(group) / "README.md" for group in (".", *GROUPS))]:
+    for path in [Path("INDEX.md"), *(Path(group) / "README.md" for group in (".", *GUIDES))]:
         mirror = path.with_suffix(".en.md")
         require((ROOT / mirror).is_file() and (ROOT / mirror).read_bytes() == (ROOT / path).read_bytes(),
                 f"Missing or stale English mirror: {mirror}")
@@ -229,9 +231,9 @@ def documents():
         root_links = set(re.findall(r"\]\(([^)]+)\)", read(name)))
         index_links = set(re.findall(r"\]\(([^)]+)\)", read(index)))
         require({index, "documents.tsv"} <= root_links, f"Missing index: {name}")
-        entries = {f"{group}/{name}" for group in GROUPS}
+        entries = {f"{group}/{name}" for group in GUIDES}
         require(indexes | entries | {name, "documents.tsv"} <= index_links, f"Incomplete index: {index}")
-    for group in (".", *GROUPS):
+    for group in (".", *GUIDES):
         versions = [read(Path(group) / name) for name in EDITIONS]
         for name, text in zip(EDITIONS, versions):
             require(all(f"]({p})" in text for p in EDITIONS), f"{group}/{name}")

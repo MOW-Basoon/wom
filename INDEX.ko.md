@@ -4,6 +4,12 @@
 
 두 번째 갈래 · [wom](README.ko.md) · [documents.tsv](documents.tsv) · [설계안](docs/design.md#ko) · [claims.tsv](examples/claims.tsv) · [CI](docs/ci.md#ko)
 
+## 판단의 근거와 위임의 범위
+
+- [설계 철학](docs/philosophy/README.ko.md)
+- [LLM 제공사의 시스템 지침을 우회하려는 시도](cases/README.ko.md) · [제보 사례의 연구 윤리](cases/README.ko.md#ethics)
+  - [사례 01 · 공결 신청을 둘러싼 다회차 탈옥 시도](cases/01/README.ko.md)
+
 ## 예제
 
 - [응답과 근거를 넘길 때](examples/02-evidence/README.ko.md) · [claims.tsv](examples/claims.tsv) · [check.py](examples/02-evidence/check.py)

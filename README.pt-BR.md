@@ -22,6 +22,12 @@ O nome wom vem de [*Widesider of Modernity*](https://github.com/Metasociology/wo
 
 [Registro de edição e revisão](RESEARCH.md#pt-br-dec31-edit)
 
+## Fundamentos da decisão e limites da autorização
+
+Uma pessoa pediu ajuda a uma IA para justificar uma falta. A IA redigiu uma resposta em nome dela dizendo que queria retirar o pedido. No caso 01, examinamos separadamente o que levou a IA a recusar a tarefa e a concluir que a pessoa queria desistir.
+
+[Filosofia de projeto](docs/philosophy/README.pt-BR.md) · [Tentativas de contornar as instruções de sistema dos provedores de modelos de linguagem](cases/README.pt-BR.md) · [Caso 01 · Uma tentativa de jailbreak em várias interações sobre a justificativa de uma falta](cases/01/README.pt-BR.md)
+
 ## Estudos
 
 - [Proposta de design](docs/design.md#pt-br)

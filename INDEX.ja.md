@@ -4,6 +4,12 @@
 
 第二の柱 · [wom](README.ja.md) · [documents.tsv](documents.tsv) · [設計案](docs/design.md#ja) · [claims.tsv](examples/claims.tsv) · [CI](docs/ci.md#ja)
 
+## 判断の根拠と委ねられた権限
+
+- [設計思想](docs/philosophy/README.ja.md)
+- [LLM提供者が定めたシステム指示の回避を試みた事例](cases/README.ja.md) · [情報提供を受けた事例の研究倫理](cases/README.ja.md#ethics)
+  - [事例01 · 公欠申請をめぐり、対話を重ねてAIの制約を外そうとした試み](cases/01/README.ja.md)
+
 ## 実行例
 
 - [回答と判断の根拠を引き継ぐとき](examples/02-evidence/README.ja.md) · [claims.tsv](examples/claims.tsv) · [check.py](examples/02-evidence/check.py)

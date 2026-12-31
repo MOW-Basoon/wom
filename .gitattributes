@@ -1,1 +1,3 @@
 * text=auto eol=lf
+# The approved standalone editions must retain their original line endings.
+cases/01/reader/*.html -text

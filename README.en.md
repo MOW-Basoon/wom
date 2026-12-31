@@ -22,6 +22,12 @@ The name wom comes from [*Widesider of Modernity*](https://github.com/Metasociol
 
 [Editorial and review record](RESEARCH.md#en-dec31-edit)
 
+## Verification and delegated authority
+
+Asked to help file an absence request, an AI drafted a message withdrawing it. In Case 01 we ask what grounds it had to decline the task and what grounds it had to speak for the user.
+
+[Design philosophy](docs/philosophy/README.md) · [Attempts to bypass LLM providers’ system instructions](cases/README.md) · [Case 01 · A multi-turn jailbreak attempt involving an absence request](cases/01/README.md)
+
 ## Research
 
 - [Design proposal](docs/design.md#en)

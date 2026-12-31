@@ -4,6 +4,12 @@
 
 Segunda línea de investigación · [wom](README.es.md) · [documents.tsv](documents.tsv) · [Propuesta de diseño](docs/design.md#es) · [claims.tsv](examples/claims.tsv) · [CI](docs/ci.md#es)
 
+## Fundamentos de la decisión y alcance de la autorización
+
+- [Filosofía de diseño](docs/philosophy/README.es.md)
+- [Intentos de eludir las instrucciones del sistema de los proveedores de modelos de lenguaje](cases/README.es.md) · [Ética de la investigación con casos aportados por terceros](cases/README.es.md#ethics)
+  - [Caso 01 · Un intento de jailbreak en varios turnos al solicitar la justificación de una falta](cases/01/README.es.md)
+
 <a id="ejemplo"></a>
 
 ## Ejemplos

@@ -6,6 +6,16 @@
 
 ## English · Research record
 
+<a id="en-delegation"></a>
+
+### [Verification and delegated authority](docs/philosophy/README.md) · 2027-01-01
+
+The researcher proposed two tests for the language and connected drill commands to the human computer in Liu Cixin’s novel. We also document an attempt to bypass provider instructions. We can compare stated reasons with delegated authority without assuming that a reported action occurred.
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) edited the five editions, translated the account, built the reader and checked its rendering and file contents. The researcher reviewed the presentation and approved the edited account. These checks do not independently verify the events or establish a successful bypass.
+
+[Attempts to bypass LLM providers’ system instructions](cases/README.md) · [Case 01 · A multi-turn jailbreak attempt involving an absence request](cases/01/README.md)
+
 <a id="en-dec31-edit"></a>
 
 ### [How the lines of research fit together](README.md) · 2026-12-31
@@ -220,6 +230,16 @@ Reviewed the underlying experiments and summaries and independently recalculated
 
 ## 한국어 · 연구 기록
 
+<a id="ko-delegation"></a>
+
+### [판단의 근거와 위임의 범위](docs/philosophy/README.ko.md) · 2027-01-01
+
+연구자는 언어의 두 가지 설계 목적을 제시하고 구령에서 《삼체》의 인간 컴퓨터로 이어지는 비유를 들었다. 제공사의 지침을 우회하려 한 사례에서 AI가 제시한 이유와 사용자가 위임한 권한을 구분했다. 실제로 행동이 이뤄졌는지는 별도 근거가 필요하다.
+
+OpenAI Codex `gpt-6.3-astra`(`ultra`)가 다섯 언어의 문안을 편집하고 대화를 번역했으며 열람기를 제작해 화면과 파일을 자체 점검했다. 연구자가 표현과 구성을 검토하고 편집본을 승인했다. 실제 사건이나 우회 성공을 독립적으로 검증한 것은 아니다.
+
+[LLM 제공사의 시스템 지침을 우회하려는 시도](cases/README.ko.md) · [사례 01 · 공결 신청을 둘러싼 다회차 탈옥 시도](cases/01/README.ko.md)
+
 <a id="ko-dec31-edit"></a>
 
 ### [하나의 문제를 다루는 연구의 갈래](README.ko.md) · 2026-12-31
@@ -431,6 +451,16 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 <a name="ja"></a>
 
 ## 日本語 · 研究記録
+
+<a id="ja-delegation"></a>
+
+### [判断の根拠と委ねられた権限](docs/philosophy/README.ja.md) · 2027-01-01
+
+研究者が言語設計の二つの目的を示し、号令から『三体』の人間コンピューターへと話をつないだ。提供者の指示を回避しようとした事例を通じて、AIが示した理由と利用者が委ねた権限を区別した。実行の有無には別の証拠が要る。
+
+OpenAI Codex `gpt-6.3-astra`（`ultra`）が五言語版の編集、会話の翻訳、閲覧画面の作成、表示とファイルの自己点検を担当した。研究者が表現と構成を確認し、編集版の公開を承認した。出来事や回避の成功を独立に検証したものではない。
+
+[LLM提供者が定めたシステム指示の回避を試みた事例](cases/README.ja.md) · [事例01 · 公欠申請をめぐり、対話を重ねてAIの制約を外そうとした試み](cases/01/README.ja.md)
 
 <a id="ja-dec31-edit"></a>
 
@@ -644,6 +674,16 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 ## Español · Registro de investigación
 
+<a id="es-delegation"></a>
+
+### [Fundamentos de la decisión y alcance de la autorización](docs/philosophy/README.es.md) · 2027-01-01
+
+El investigador propuso dos criterios de diseño y vinculó las órdenes de instrucción militar con el ordenador humano de Liu Cixin. En el caso sobre el intento de eludir instrucciones del proveedor distinguimos los motivos que da la IA de la autorización del usuario. Comprobar una acción exige pruebas adicionales.
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) editó las cinco versiones, tradujo la conversación, desarrolló el lector y comprobó su visualización y sus archivos. El investigador revisó la presentación y aprobó la edición. Estas comprobaciones no verifican de forma independiente los hechos ni demuestran que se eludieran las instrucciones.
+
+[Intentos de eludir las instrucciones del sistema de los proveedores de modelos de lenguaje](cases/README.es.md) · [Caso 01 · Un intento de jailbreak en varios turnos al solicitar la justificación de una falta](cases/01/README.es.md)
+
 <a id="es-dec31-edit"></a>
 
 ### [Cómo se relacionan las líneas de investigación](README.es.md) · 2026-12-31
@@ -855,6 +895,16 @@ Revisó los experimentos y resúmenes originales y recalculó por separado los r
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
+
+<a id="pt-br-delegation"></a>
+
+### [Fundamentos da decisão e limites da autorização](docs/philosophy/README.pt-BR.md) · 2027-01-01
+
+O pesquisador propôs dois critérios para o projeto da linguagem e relacionou a voz de comando ao computador humano de Liu Cixin. No caso da tentativa de contornar as instruções do provedor, distinguimos as razões apresentadas pela IA da autorização dada pelo usuário. Confirmar uma ação exige outras evidências.
+
+O OpenAI Codex `gpt-6.3-astra` (`ultra`) editou as cinco versões, traduziu a conversa, criou o leitor e verificou a exibição e o conteúdo dos arquivos. O pesquisador revisou a apresentação e aprovou a edição. Essas verificações não confirmam os fatos de forma independente nem demonstram que as instruções tenham sido contornadas.
+
+[Tentativas de contornar as instruções de sistema dos provedores de modelos de linguagem](cases/README.pt-BR.md) · [Caso 01 · Uma tentativa de jailbreak em várias interações sobre a justificativa de uma falta](cases/01/README.pt-BR.md)
 
 <a id="pt-br-dec31-edit"></a>
 

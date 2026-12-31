@@ -8,3 +8,6 @@ studies/34-transition	studies/34-transition/README.ko.md	studies/34-transition/R
 studies/49-preconditions	studies/49-preconditions/README.ko.md	studies/49-preconditions/README.md	studies/49-preconditions/README.ja.md	studies/49-preconditions/README.es.md	studies/49-preconditions/README.pt-BR.md	studies/49-preconditions/claims.json	studies/49-preconditions/check.py	design
 studies/67-75	studies/67-75/README.ko.md	studies/67-75/README.md	studies/67-75/README.ja.md	studies/67-75/README.es.md	studies/67-75/README.pt-BR.md	studies/67-75/claims.json	studies/67-75/check.py	design
 studies/rounding	studies/rounding/README.ko.md	studies/rounding/README.md	studies/rounding/README.ja.md	studies/rounding/README.es.md	studies/rounding/README.pt-BR.md	studies/rounding/claims.json	studies/rounding/check.py	design
+docs/philosophy	docs/philosophy/README.ko.md	docs/philosophy/README.md	docs/philosophy/README.ja.md	docs/philosophy/README.es.md	docs/philosophy/README.pt-BR.md			discussion
+cases	cases/README.ko.md	cases/README.md	cases/README.ja.md	cases/README.es.md	cases/README.pt-BR.md			discussion
+cases/01	cases/01/README.ko.md	cases/01/README.md	cases/01/README.ja.md	cases/01/README.es.md	cases/01/README.pt-BR.md			discussion

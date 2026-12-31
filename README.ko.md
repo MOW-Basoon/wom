@@ -22,6 +22,12 @@ wom은 [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/
 
 [편집·검토 기록](RESEARCH.md#ko-dec31-edit)
 
+## 판단의 근거와 위임의 범위
+
+공결 신청을 도와달라는 부탁을 받은 AI가 신청을 철회하겠다는 답장 초안을 썼다. 사례 01에서는 AI가 부탁을 거절한 근거와 사용자가 철회를 원한다고 판단한 근거를 따로 살핀다.
+
+[설계 철학](docs/philosophy/README.ko.md) · [LLM 제공사의 시스템 지침을 우회하려는 시도](cases/README.ko.md) · [사례 01 · 공결 신청을 둘러싼 다회차 탈옥 시도](cases/01/README.ko.md)
+
 ## 연구 자료
 
 - [설계안](docs/design.md#ko)

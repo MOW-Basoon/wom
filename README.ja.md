@@ -22,6 +22,12 @@ wom という名前は [*Widesider of Modernity*](https://github.com/Metasociolo
 
 [編集・検討の記録](RESEARCH.md#ja-dec31-edit)
 
+## 判断の根拠と委ねられた権限
+
+公欠の申請を手伝ってほしいと頼まれたAIが、申請を取り下げたいという返信の下書きを作った。事例01では、依頼を断る根拠と、利用者が取り下げを望んだと判断する根拠を分けて考える。
+
+[設計思想](docs/philosophy/README.ja.md) · [LLM提供者が定めたシステム指示の回避を試みた事例](cases/README.ja.md) · [事例01 · 公欠申請をめぐり、対話を重ねてAIの制約を外そうとした試み](cases/01/README.ja.md)
+
 ## 研究資料
 
 - [設計案](docs/design.md#ja)

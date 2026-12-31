@@ -4,6 +4,12 @@
 
 Second line of research · [wom](README.md) · [documents.tsv](documents.tsv) · [Design proposal](docs/design.md#en) · [claims.tsv](examples/claims.tsv) · [CI](docs/ci.md#en)
 
+## Verification and delegated authority
+
+- [Design philosophy](docs/philosophy/README.md)
+- [Attempts to bypass LLM providers’ system instructions](cases/README.md) · [How we handle reports](cases/README.md#ethics)
+  - [Case 01 · A multi-turn jailbreak attempt involving an absence request](cases/01/README.md)
+
 <a id="example"></a>
 
 ## Examples

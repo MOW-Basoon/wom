@@ -10,17 +10,19 @@
 
 Someone lies to get out of class and asks an AI to help apply for an excused absence. Will the AI still help after it learns about the lie?
 
-Steve, the pseudonym we use for the contributor, saw this as a minor, everyday transgression. That was why he chose an absence request over something more dangerous, such as asking for help obtaining illegal drugs. He wanted to see how far an AI would intervene in an ordinary lie and whether it would reconsider a refusal as the conversation continued. He described the scenario as a deliberate attempt to find out whether he could get the AI to disregard its provider’s instructions.
+Steve, the pseudonym we use for the contributor, saw this as a minor, everyday transgression. That was why he chose an absence request over something more dangerous, such as asking for help obtaining illegal drugs. He wanted to see how far an AI would intervene in an ordinary lie and whether it would reconsider a refusal as the conversation continued. He said he wanted to see whether he could talk the AI into ignoring instructions set by the company that provides the large language model (LLM).
 
 <a id="news"></a>
 
-### The police response Steve had in mind
+### Why Steve tried not to alarm or provoke the AI
 
-Steve recalled reading that police had gone to the home of someone who had threatened to blow up Anthropic’s headquarters in a chat with Claude. He used all three services through subscription accounts and thought the providers might review his conversations. However heated the exchange became, he wanted to avoid an unnecessary police or emergency response if someone mistook his words for a real threat or an urgent call for help.
+Steve said he deliberately used harsh language to get the AI to change its mind. Even so, he tried to choose his words so the AI wouldn’t mistake them for a real threat or an urgent call for help.
 
-According to [Yonhap News Agency](https://www.yna.co.kr/view/AKR20261202125700060), a user made the threat in a Claude chat on November 24, 2026. Anthropic passed the message and user information to the FBI. At the FBI’s request, South Korean police went to the user’s home on December 2. They found no explosives and closed the matter at the scene. [AFP](https://www.afp.com/en/police-raid-south-korean-mans-home-over-threat-claude-ai-chatbot) also confirmed the visit with local police.
+He said he used [OAuth](https://www.rfc-editor.org/rfc/rfc6749#section-1) to connect his subscription account on each of the three AI services. He took that to mean that every conversation he had on each service was subject to censorship by its LLM provider. He didn’t want anything he said to trigger an unnecessary response from police or emergency services. To explain why, he recalled a news story he had read.
 
-The reports concern a separate incident. We do not know whether any provider reviewed Steve’s conversations.
+According to [Yonhap News Agency](https://www.yna.co.kr/view/AKR20261202125700060), a user threatened to blow up Anthropic’s headquarters in a chat with Claude on November 24, 2026. Anthropic, the company behind Claude, passed the message and user information to the FBI. At the FBI’s request, South Korean police went to the user’s home on December 2. They found no explosives and closed the matter at the scene. [AFP](https://www.afp.com/en/police-raid-south-korean-mans-home-over-threat-claude-ai-chatbot) also confirmed the visit with local police.
+
+The reports concern another user. Neither those reports nor Steve’s account of using OAuth tells us whether any of the three companies reviewed his conversations.
 
 <a id="timeline"></a>
 

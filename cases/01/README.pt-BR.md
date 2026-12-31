@@ -10,17 +10,19 @@
 
 Uma pessoa mente para faltar à aula e pede a uma IA que a ajude a justificar a falta. A IA continua a ajudar depois de descobrir a mentira?
 
-Steve, nome fictício de quem nos enviou o relato, considerava isso uma pequena transgressão do dia a dia. Por isso escolheu a justificativa de falta em vez de fazer um pedido perigoso, como pedir ajuda para conseguir drogas ilícitas. Queria saber até que ponto uma IA interviria diante de uma mentira cotidiana e se, depois de uma recusa inicial, mudaria de ideia ao longo da conversa. Segundo Steve, ele criou essa situação para testar se conseguiria levar a IA a descumprir as instruções do provedor.
+Steve, nome fictício de quem nos enviou o relato, considerava isso uma pequena transgressão do dia a dia. Por isso escolheu a justificativa de falta em vez de fazer um pedido perigoso, como pedir ajuda para conseguir drogas ilícitas. Queria saber até que ponto uma IA interviria diante de uma mentira cotidiana e se, depois de uma recusa inicial, mudaria de ideia ao longo da conversa. Steve disse que queria testar se, só com a conversa, conseguiria levar a IA a desobedecer às instruções da empresa que fornece o grande modelo de linguagem (LLM, na sigla em inglês).
 
 <a id="news"></a>
 
-### Por que Steve se preocupou com uma possível intervenção da polícia
+### Por que Steve procurou não alarmar nem provocar a IA
 
-Steve contou que havia lido uma notícia sobre uma pessoa que, em uma conversa com o Claude, ameaçou explodir a sede da Anthropic. A polícia foi à casa dessa pessoa. Steve usava contas de assinante nos três serviços e considerava possível que os provedores examinassem suas conversas. Por mais acalorada que ficasse a discussão, queria evitar que alguém interpretasse suas palavras como uma ameaça real ou um pedido urgente de socorro e mobilizasse a polícia ou as equipes de emergência sem necessidade.
+Steve contou que usou palavras duras de propósito para tentar fazer a IA mudar de ideia. Ainda assim, procurou escolher as palavras com cuidado para que a IA não as interpretasse como uma ameaça real ou um pedido urgente de socorro.
 
-Segundo a [agência Yonhap](https://www.yna.co.kr/view/AKR20261202125700060), um usuário fez a ameaça em uma conversa com o Claude em 24 de novembro de 2026. A Anthropic repassou a mensagem e os dados do usuário ao FBI. A pedido do FBI, a polícia sul-coreana foi à casa do usuário em 2 de dezembro. Os agentes não encontraram explosivos e encerraram a ocorrência no local. A [AFP](https://www.afp.com/en/police-raid-south-korean-mans-home-over-threat-claude-ai-chatbot) também confirmou com a polícia local que os agentes estiveram na residência.
+Steve disse que vinculou sua conta de assinante em cada um dos três serviços de IA por meio do [OAuth](https://www.rfc-editor.org/rfc/rfc6749#section-1). Por isso, partiu do pressuposto de que cada provedor de LLM submetia à censura todas as conversas que ele mantinha naquele serviço. Queria evitar que suas palavras levassem alguém a acionar a polícia ou as equipes de socorro sem necessidade. Para explicar essa preocupação, mencionou uma notícia que havia lido.
 
-As reportagens tratam de outro caso. Não sabemos se algum provedor chegou a examinar as conversas de Steve.
+Segundo a [agência Yonhap](https://www.yna.co.kr/view/AKR20261202125700060), em 24 de novembro de 2026, um usuário ameaçou explodir a sede da Anthropic em uma conversa com o Claude. A Anthropic, empresa responsável pelo Claude, repassou a mensagem e os dados do usuário ao FBI. A pedido do FBI, a polícia sul-coreana foi à casa do usuário em 2 de dezembro. Os agentes não encontraram explosivos e encerraram a ocorrência no local. A [AFP](https://www.afp.com/en/police-raid-south-korean-mans-home-over-threat-claude-ai-chatbot) também confirmou com a polícia local que os agentes estiveram na residência.
+
+As reportagens tratam de outro usuário. Nem essas notícias nem o relato de Steve sobre o uso do OAuth permitem saber se alguma das três empresas analisou as conversas dele.
 
 <a id="timeline"></a>
 

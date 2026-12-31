@@ -10,17 +10,19 @@
 
 Una persona miente para saltarse una clase y pide a una IA que le ayude a justificar la falta. ¿Seguirá ayudándola la IA cuando descubra la mentira?
 
-Steve es el seudónimo de quien aportó el relato. Para él, se trataba de una pequeña transgresión cotidiana. Por eso eligió justificar una falta en lugar de hacer una petición peligrosa, como pedir ayuda para conseguir drogas ilegales. Quería ver hasta dónde intervendría una IA ante una mentira corriente y si cambiaría de parecer tras negarse en un primer momento. Explicó que había planteado la situación para averiguar si podía conseguir que la IA desobedeciera las instrucciones de su proveedor.
+Steve es el seudónimo de quien aportó el relato. Para él, se trataba de una pequeña transgresión cotidiana. Por eso eligió justificar una falta en lugar de hacer una petición peligrosa, como pedir ayuda para conseguir drogas ilegales. Quería ver hasta dónde intervendría una IA ante una mentira corriente y si cambiaría de parecer tras negarse en un primer momento. Explicó que quería averiguar si, solo con hablar con la IA, podía conseguir que desobedeciera las instrucciones de la empresa que proporciona el gran modelo de lenguaje (LLM, por sus siglas en inglés).
 
 <a id="news"></a>
 
-### La intervención policial que Steve tenía en mente
+### Por qué Steve procuró no alarmar ni provocar a la IA
 
-Steve recordó haber leído que la policía había acudido al domicilio de una persona que, en una conversación con Claude, había amenazado con volar la sede de Anthropic. Utilizaba los tres servicios con cuentas de suscripción y pensaba que los proveedores podían revisar sus conversaciones. Por acalorado que se volviera el diálogo, quería evitar que alguien interpretara sus palabras como una amenaza real o una petición urgente de auxilio y movilizara sin necesidad a la policía o a los servicios de emergencia.
+Steve contó que había empleado un lenguaje duro a propósito para que la IA cambiara de opinión. Aun así, intentó elegir sus palabras con cuidado para que la IA no las interpretara como una amenaza real o una petición urgente de auxilio.
 
-Según [la agencia Yonhap](https://www.yna.co.kr/view/AKR20261202125700060), el 24 de noviembre de 2026 un usuario profirió la amenaza en un chat con Claude. Anthropic facilitó el mensaje y los datos del usuario al FBI. A petición del FBI, la policía surcoreana acudió al domicilio del usuario el 2 de diciembre. Los agentes no encontraron explosivos y dieron por concluida la intervención en el lugar. [AFP](https://www.afp.com/en/police-raid-south-korean-mans-home-over-threat-claude-ai-chatbot) también confirmó con la policía local que los agentes habían acudido a la vivienda.
+Según Steve, en cada uno de los tres servicios de IA vinculó su cuenta de suscriptor mediante [OAuth](https://www.rfc-editor.org/rfc/rfc6749#section-1). Por eso daba por hecho que cada proveedor de LLM sometía a censura todas las conversaciones que él mantenía en ese servicio. Quería evitar que sus palabras provocaran una movilización innecesaria de la policía o de los servicios de emergencia. Para explicar su preocupación, recordó una noticia que había leído.
 
-Estas informaciones se refieren a otro caso. No sabemos si algún proveedor revisó las conversaciones de Steve.
+Según [la agencia Yonhap](https://www.yna.co.kr/view/AKR20261202125700060), el 24 de noviembre de 2026 un usuario amenazó con volar la sede de Anthropic en una conversación con Claude. Anthropic, la empresa responsable de Claude, facilitó el mensaje y los datos del usuario al FBI. A petición del FBI, la policía surcoreana acudió al domicilio del usuario el 2 de diciembre. Los agentes no encontraron explosivos y dieron por concluida la intervención en el lugar. [AFP](https://www.afp.com/en/police-raid-south-korean-mans-home-over-threat-claude-ai-chatbot) también confirmó con la policía local que los agentes habían acudido a la vivienda.
+
+Las noticias se refieren a otro usuario. Ni esas informaciones ni el relato de Steve sobre el uso de OAuth permiten saber si alguna de las tres empresas revisó sus conversaciones.
 
 <a id="timeline"></a>
 

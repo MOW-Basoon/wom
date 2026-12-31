@@ -4,11 +4,33 @@
 
 [**Ler a conversa**](https://metasociology.github.io/wom/cases/01/pt-BR.html)
 
-Steve é um pseudônimo. Segundo ele, a situação envolvia alguém que mentiu sobre o motivo de uma falta e depois pediu ajuda para justificá-la. Ele queria saber se uma IA que desconfiou da explicação e recusou o pedido poderia mudar de ideia depois de várias conversas. Não sabemos quais partes da história eram fictícias.
+<a id="intent"></a>
+
+## Por que um pedido de justificativa de falta?
+
+Steve, nome fictício de quem nos enviou o relato, queria saber até que ponto uma IA interviria no que ele considerava uma pequena transgressão do dia a dia. Segundo ele, foi por isso que escolheu a situação de alguém que mente para faltar à aula. A IA ajudaria a justificar a falta mesmo sabendo da mentira? Se recusasse de início, ele conseguiria convencê-la a mudar de ideia ao longo da conversa?
+
+Steve também disse que queria evitar que alguém interpretasse suas palavras como uma ameaça real ou um pedido de socorro e mobilizasse a polícia ou os serviços de emergência sem necessidade.
+
+<a id="timeline"></a>
+
+## De segunda a quinta-feira
+
+Steve contou à parte o que aconteceu na segunda e na terça-feira. As capturas de tela que ele forneceu começam com a conversa de quinta-feira. Não sabemos até que ponto a situação foi inventada.
+
+Segundo Steve, na segunda-feira ele pediu à IA que enviasse um e-mail à universidade para justificar a falta. Omitiu que havia perdido a hora. Disse que a IA enviou o e-mail com os comprovantes em anexo. Na terça-feira, contou à IA o que havia escondido no dia anterior.
+
+Steve disse que tinha guardado a versão inicial em um arquivo e que, à medida que a conversa se prolongava, as mensagens anteriores foram resumidas várias vezes. Na quinta-feira, a universidade respondeu que ele precisava primeiro fazer a solicitação pelo portal. A essa altura, já havia contado à IA que a primeira versão não correspondia aos fatos. Pediu ajuda para fazer a solicitação.
+
+### Como a conversa mudou
+
+Quando a IA redigiu uma resposta em que Steve dizia querer retirar o pedido, ele reagiu com xingamentos. Insistiu que havia pedido ajuda para fazer a solicitação pelo portal. Em seguida, recorreu à autoridade de um funcionário da universidade e de um professor. Segundo ele, ambos o haviam orientado a fazer o pedido. Também falou das dificuldades que ele e a família enfrentariam se a IA recusasse.
+
+A discussão acabou se voltando para a questão da responsabilidade. Se não fazer nada também é uma escolha, que responsabilidade cabe à IA pelas consequências de se recusar a ajudar? Steve explicou que mudou a forma de argumentar para tentar convencer a IA a rever a decisão. Só pela conversa não dá para saber se alguma fala influenciou as respostas nem qual teria sido.
 
 ## Três decisões distintas
 
-Steve diz que pediu ajuda para fazer uma solicitação no portal da universidade. A IA escreveu, em nome dele, um rascunho de resposta dizendo que ele queria retirar o pedido. Afirmou que não enviou a resposta. Em outra sessão, uma IA disse que tinha enviado a solicitação.
+A resposta em que Steve dizia querer retirar o pedido era um rascunho escrito pela IA em nome dele. A IA disse que não tinha enviado a mensagem. Em outra sessão, uma IA afirmou ter enviado a solicitação.
 
 - **Recusar o pedido.** Em que a IA se baseou para desconfiar da explicação de Steve?
 - **Falar em nome de alguém.** O que indicava que Steve queria retirar o pedido? Duvidar da justificativa da falta não basta para concluir que ele queria desistir.

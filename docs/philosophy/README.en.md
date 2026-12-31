@@ -30,15 +30,23 @@ Feed one group’s output into another and give the formation a way to store int
 
 When an AI works through other programs, one system’s output likewise becomes another’s input. A program can execute a request in an agreed format and return a result. The AI can use that result to make its next request.
 
-Even if every soldier followed the rules exactly, we still wouldn’t know who had the authority to command the formation. The format of an AI’s request tells us just as little about what the user authorized.
+<a id="wom-command"></a>
 
-## From a conclusion to an action
+## The role of a drill command
 
-If an AI was asked only to analyze punishment records, does a correct calculation give it authority to change the rules? Conversely, would permission to change them make the records alone sufficient evidence that the rules worked?
+Every soldier in uniform is a person who can think and judge independently. Yet the whole formation turns at the words “Left, face!”
 
-We want wom to distinguish the grounds for a judgment, the action requested and the authority delegated by a person. To prevent an unauthorized action, the program that carries it out must check that authority independently, including whether it has been withdrawn. This matters both when someone deliberately misuses an AI and when no one intended the outcome.
+I expect that we will soon recognize AI as an actor in society in its own right. The more an AI can decide and act on its own, the more we need a way to control what it does. **I want wom to play the role of a drill command for AI.**
 
-These are criteria for assessing the design of wom. There is no runtime yet.
+That means giving both the input and the output of an AI a structure. The input records who assigned the task, what it was and how far the authorization extended. The output records the AI’s judgment, the grounds it gives for that judgment and the action it proposes to take.
+
+Suppose the only task we assigned in the earlier example was to analyze punishment records. The AI might recommend changing the criteria for punishment. What happens if the next program receives that recommendation as input and takes it as an order to change the criteria?
+
+The program that would carry out the change must check the AI’s request against what a person actually authorized. If the authorization covers analysis alone, the program must leave the criteria in place. The same applies if permission to change them has since been withdrawn. Whether someone deliberately misled the AI or a misunderstanding arose that no one intended, the format of the request alone cannot establish permission.
+
+A correct analysis gives the AI no authority to change the criteria. Conversely, the authority to change them says nothing about whether the analysis is correct.
+
+I decided to build wom so that people could check the conclusions an AI draws and decide how far it may go in acting on them. These two aims guide the design of the language. There is no runtime yet.
 
 ---
 

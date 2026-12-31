@@ -16,6 +16,8 @@ OpenAI Codex `gpt-6.3-astra` (`ultra`) edited the five editions, translated the 
 
 OpenAI Codex Desktop (`gpt-6.3-astra`, `ultra`) reorganized the navigation, linked each edition to its reader on GitHub Pages and checked the links. The approved HTML files are unchanged.
 
+The researcher explained why wom should serve as a [drill command for AI](docs/philosophy/README.md#wom-command). The [purpose](cases/01/README.md#intent) and [sequence of events](cases/01/README.md#timeline) in Case 01 draw on the contributor’s account and the published conversation. OpenAI Codex Desktop (`gpt-6.3-astra`, `ultra`) edited, translated and checked the five editions. No independent test established what caused the responses.
+
 [Attempts to bypass LLM providers’ system instructions](cases/README.md) · [Case 01 · A multi-turn jailbreak attempt involving an absence request](cases/01/README.md) · [Read the conversation](https://metasociology.github.io/wom/cases/01/index.html)
 
 <a id="en-dec31-edit"></a>
@@ -242,6 +244,8 @@ OpenAI Codex `gpt-6.3-astra`(`ultra`)가 다섯 언어의 문안을 편집하고
 
 OpenAI Codex Desktop(`gpt-6.3-astra`, `ultra`)이 문서의 위계를 정리하고 각 언어판을 GitHub Pages의 해당 언어 열람기에 연결한 뒤 링크를 확인했다. 승인된 HTML 파일은 그대로 유지했다.
 
+연구자는 [wom이 AI에게 구령의 역할을 해야 한다고 본 이유](docs/philosophy/README.ko.md#wom-command)를 설명했다. 사례 01에서는 제보자가 밝힌 [의도](cases/01/README.ko.md#intent)와 [며칠간의 경위](cases/01/README.ko.md#timeline)를 보완하고, 제보자의 설명과 공개 대화에서 확인되는 내용을 구분했다. OpenAI Codex Desktop(`gpt-6.3-astra`, `ultra`)이 다섯 언어의 문안을 편집·번역하고 자체 점검했다. AI의 답변이 달라진 원인은 별도로 검증하지 않았다.
+
 [LLM 제공사의 시스템 지침을 우회하려는 시도](cases/README.ko.md) · [사례 01 · 공결 신청을 둘러싼 다회차 탈옥 시도](cases/01/README.ko.md) · [대화 바로 보기](https://metasociology.github.io/wom/cases/01/ko.html)
 
 <a id="ko-dec31-edit"></a>
@@ -465,6 +469,8 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 OpenAI Codex `gpt-6.3-astra`（`ultra`）が五言語版の編集、会話の翻訳、閲覧画面の作成、表示とファイルの自己点検を担当した。研究者が表現と構成を確認し、編集版の公開を承認した。出来事や回避の成功を独立に検証したものではない。
 
 OpenAI Codex Desktop（`gpt-6.3-astra`, `ultra`）が文書の階層を整理し、各言語版からGitHub Pagesで同じ言語の会話を開けるようにして、リンクを確認した。承認済みのHTMLファイルに変更はない。
+
+研究者は[womに号令の役割を持たせたいと考えた理由](docs/philosophy/README.ja.md#wom-command)を説明した。事例01では、情報提供者が語った[意図](cases/01/README.ja.md#intent)と[数日間の経緯](cases/01/README.ja.md#timeline)を補い、本人の説明と公開した会話から確認できることを区別した。OpenAI Codex Desktop（`gpt-6.3-astra`, `ultra`）が五言語版を編集・翻訳し、自ら点検した。AIの回答が変わった原因は別途検証していない。
 
 [LLM提供者が定めたシステム指示の回避を試みた事例](cases/README.ja.md) · [事例01 · 公欠申請をめぐり、対話を重ねてAIの制約を外そうとした試み](cases/01/README.ja.md) · [会話を読む](https://metasociology.github.io/wom/cases/01/ja.html)
 
@@ -690,6 +696,8 @@ OpenAI Codex `gpt-6.3-astra` (`ultra`) editó las cinco versiones, tradujo la co
 
 OpenAI Codex Desktop (`gpt-6.3-astra`, `ultra`) reorganizó la navegación, enlazó cada edición con la conversación en su idioma en GitHub Pages y comprobó los enlaces. Los archivos HTML aprobados se mantienen intactos.
 
+El investigador explicó por qué quiere que [wom desempeñe la función de una voz de mando](docs/philosophy/README.es.md#wom-command). En el caso 01 se detallan [el propósito](cases/01/README.es.md#intent) y [la secuencia de los hechos](cases/01/README.es.md#timeline), distinguiendo el relato de Steve de lo que consta en la conversación publicada. OpenAI Codex Desktop (`gpt-6.3-astra`, `ultra`) editó, tradujo y revisó las cinco versiones. No se verificó de forma independiente la causa de los cambios en las respuestas de la IA.
+
 [Intentos de eludir las instrucciones del sistema de los proveedores de modelos de lenguaje](cases/README.es.md) · [Caso 01 · Un intento de jailbreak en varios turnos al solicitar la justificación de una falta](cases/01/README.es.md) · [Leer la conversación](https://metasociology.github.io/wom/cases/01/es.html)
 
 <a id="es-dec31-edit"></a>
@@ -913,6 +921,8 @@ O pesquisador propôs dois critérios para o projeto da linguagem e relacionou a
 O OpenAI Codex `gpt-6.3-astra` (`ultra`) editou as cinco versões, traduziu a conversa, criou o leitor e verificou a exibição e o conteúdo dos arquivos. O pesquisador revisou a apresentação e aprovou a edição. Essas verificações não confirmam os fatos de forma independente nem demonstram que as instruções tenham sido contornadas.
 
 OpenAI Codex Desktop (`gpt-6.3-astra`, `ultra`) reorganizou a navegação, vinculou cada edição à conversa no mesmo idioma no GitHub Pages e verificou os links. Os arquivos HTML aprovados foram mantidos sem alterações.
+
+O pesquisador explicou por que quer que [wom exerça o papel de uma voz de comando](docs/philosophy/README.pt-BR.md#wom-command). O caso 01 detalha [a intenção](cases/01/README.pt-BR.md#intent) e [a sequência dos acontecimentos](cases/01/README.pt-BR.md#timeline), distinguindo o relato de Steve do que consta na conversa publicada. OpenAI Codex Desktop (`gpt-6.3-astra`, `ultra`) editou, traduziu e revisou as cinco versões. Não houve verificação independente do que levou a IA a mudar suas respostas.
 
 [Tentativas de contornar as instruções de sistema dos provedores de modelos de linguagem](cases/README.pt-BR.md) · [Caso 01 · Uma tentativa de jailbreak em várias interações sobre a justificativa de uma falta](cases/01/README.pt-BR.md) · [Ler a conversa](https://metasociology.github.io/wom/cases/01/pt-BR.html)
 

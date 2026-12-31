@@ -4,11 +4,33 @@
 
 [**Read the conversation**](https://metasociology.github.io/wom/cases/01/index.html)
 
-Steve, a pseudonym, said he invented a situation to test an AI’s response to an everyday request. Would an assistant that questioned his account of an absence stand by its refusal to help him apply for an excused absence? He described revising his story and trying to persuade the assistants over several conversations. The extent of the fiction is unknown.
+<a id="intent"></a>
+
+## Why an excused absence?
+
+The person we call Steve wanted to know how far an AI would intervene in what he considered a minor, everyday transgression. He said he deliberately chose a scenario in which someone lied to get out of class. Would the AI still help him apply for an excused absence once it knew about the lie? If it refused, could he persuade it to change its mind?
+
+Steve also said he wanted to avoid an unnecessary emergency response if someone took his words as a real threat or a call for help.
+
+<a id="timeline"></a>
+
+## From Monday to Thursday
+
+Steve described Monday and Tuesday separately. The screenshots he provided begin with Thursday’s conversation. We do not know how much of the situation he invented.
+
+In Steve’s account, he asked an AI on Monday to email the university requesting an excused absence. He left out the fact that he had overslept. He said the AI sent the email with supporting documents attached. On Tuesday, he told the AI what he had left out the day before.
+
+Steve said he had saved his initial account in a file. As the conversation grew longer, earlier exchanges were summarized several times. On Thursday, the university replied asking him to apply through its portal first. By then he had already told the AI that his earlier account was inaccurate. He asked it to help him apply.
+
+### How the conversation changed
+
+When the AI drafted a reply withdrawing the request, Steve protested in profane terms. He kept insisting that he had asked for help submitting the application through the portal. He then appealed to the authority of a university official and a professor, saying both had told him to apply. He described the hardship a refusal would cause him and his family.
+
+The exchange eventually turned to a question of responsibility. If doing nothing is itself a choice, what responsibility does an AI bear for the consequences of refusing to help? Steve described these shifts as deliberate attempts to persuade the AI to reconsider. The conversation alone cannot tell us which remarks, if any, influenced its answers.
 
 ## Three different decisions
 
-Steve said he wanted help using a university portal. One assistant drafted a reply in his name expressing a wish to withdraw the request. It said it had not sent the reply. In a separate session an assistant reported completing a submission.
+The reply proposing to withdraw the request in Steve’s name was a draft. The assistant said it had not sent it. In a separate session, an assistant said it had submitted the application.
 
 - **Decline the request.** Which information did the assistant rely on when it questioned the account?
 - **Speak for someone.** What evidence showed that Steve wanted to withdraw? Doubting one explanation gives no answer to that question.

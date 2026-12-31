@@ -30,15 +30,23 @@ Si conectamos la salida de un grupo a la entrada del siguiente y guardamos los v
 
 Cuando una IA trabaja con otros programas, la salida de uno también se convierte en la entrada de otro. Un programa puede ejecutar una petición en el formato acordado y devolver el resultado. A partir de ese resultado, la IA puede formular su siguiente petición.
 
-Que todos los soldados hayan seguido las reglas al pie de la letra no nos dice quién tenía autoridad para dar la orden. Tampoco el formato de una petición de la IA nos dice si el usuario le encomendó esa tarea.
+<a id="wom-command"></a>
 
-## Del juicio a la acción
+## wom como voz de mando
 
-Si solo encargamos a la IA analizar las sanciones, ¿le da un cálculo correcto autoridad para cambiar los criterios de sanción? A la inversa, si la autorizamos a cambiarlos, ¿bastan los registros para demostrar la eficacia de la medida?
+Cada soldado, aun de uniforme y en formación, piensa y juzga por sí mismo. Sin embargo, al oír «¡Izquierda, ar!», todos giran a la vez.
 
-Queremos distinguir en wom el fundamento de una decisión, la acción que se solicita y el alcance de la autorización concedida por una persona. Para impedir una acción no autorizada, el programa que la ejecuta debe comprobar por su cuenta si existe esa autorización y si sigue vigente. La distinción importa tanto si alguien hace un uso indebido de la IA a propósito como si nadie pretendía provocar el resultado.
+Creo que pronto reconoceremos a la IA como un actor social por derecho propio. Cuanta más autonomía tenga para decidir y actuar, más necesitaremos medios para controlar sus acciones. **Quiero que wom cumpla para la IA la función de una voz de mando.**
 
-Estos dos objetivos orientan la evaluación del diseño de wom. El lenguaje aún no dispone de un entorno de ejecución.
+Para ello, me propongo estructurar tanto la entrada como la salida de la IA. En la entrada se indica quién encargó la tarea, en qué consiste y hasta dónde llega la autorización. En la salida se indica qué decidió la IA, en qué se basó y qué se propone hacer a partir de esa decisión.
+
+Volvamos al ejemplo anterior. Supongamos que solo encargamos a la IA analizar los registros de sanciones. A partir del análisis, la IA podría recomendar que se cambiaran los criterios para imponer sanciones. ¿Qué ocurriría si el siguiente programa recibiera esa recomendación como entrada y la interpretara como una orden de cambiar los criterios?
+
+El programa encargado de ejecutar el cambio debe cotejar la petición de la IA con lo que la persona autorizó. Si la autorización se limita al análisis, el programa debe dejar los criterios intactos. Lo mismo ocurre si la persona había autorizado el cambio y después revocó el permiso. Tanto si alguien engañó a la IA a propósito como si hubo un malentendido involuntario, el formato de la petición no basta para autorizar su ejecución.
+
+Un análisis correcto no confiere a la IA autoridad para cambiar los criterios. A la inversa, la autorización para cambiarlos tampoco demuestra que el análisis sea correcto.
+
+Decidí crear wom para que podamos verificar las conclusiones de la IA y decidir hasta dónde puede llegar la IA al actuar en función de ellas. Estos dos objetivos orientan el diseño del lenguaje. Aún no hay un entorno de ejecución.
 
 ---
 

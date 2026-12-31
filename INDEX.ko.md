@@ -2,7 +2,7 @@
 
 [English](INDEX.md) · [한국어](INDEX.ko.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
 
-[README](README.ko.md) · [documents.tsv](documents.tsv) · [설계안](docs/design.md#ko) · [claims.tsv](examples/claims.tsv) · [CI](docs/ci.md#ko)
+두 번째 갈래 · [wom](README.ko.md) · [documents.tsv](documents.tsv) · [설계안](docs/design.md#ko) · [claims.tsv](examples/claims.tsv) · [CI](docs/ci.md#ko)
 
 ## 예제
 

@@ -8,9 +8,11 @@ Estamos projetando wom, uma linguagem de programação para a pesquisa em ciênc
 
 [Índice completo](INDEX.pt-BR.md) · [documents.tsv](documents.tsv)
 
-## Programa de pesquisa Metasociology · 2/4
+<a id="programa-de-pesquisa-metasociology--24"></a>
 
-[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.pt-BR.md) · [O problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.pt-BR.md)
+## Segunda linha de pesquisa da Metasociology
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.pt-BR.md) · [O problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.pt-BR.md) · [Os quatro temas de wom-research](https://github.com/Metasociology/wom-research/blob/main/INDEX.pt-BR.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.pt-BR.md) · **wom** · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.pt-BR.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.pt-BR.md)
 

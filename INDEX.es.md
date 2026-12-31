@@ -2,7 +2,7 @@
 
 [English](INDEX.md) · [한국어](INDEX.ko.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
 
-[README](README.es.md) · [documents.tsv](documents.tsv) · [Propuesta de diseño](docs/design.md#es) · [claims.tsv](examples/claims.tsv) · [CI](docs/ci.md#es)
+Segunda línea de investigación · [wom](README.es.md) · [documents.tsv](documents.tsv) · [Propuesta de diseño](docs/design.md#es) · [claims.tsv](examples/claims.tsv) · [CI](docs/ci.md#es)
 
 ## Ejemplo
 

@@ -8,9 +8,11 @@ wom(옴)은 사회과학 연구를 위해 설계 중인 프로그래밍 언어�
 
 [전체 목록](INDEX.ko.md) · [documents.tsv](documents.tsv)
 
-## Metasociology 연구 프로그램 · 2/4
+<a id="metasociology-연구-프로그램--24"></a>
 
-[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [wom 문제](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ko.md)
+## Metasociology의 두 번째 갈래
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [wom 문제](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ko.md) · [wom-research의 네 꼭지](https://github.com/Metasociology/wom-research/blob/main/INDEX.ko.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ko.md) · **wom** · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ko.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ko.md)
 

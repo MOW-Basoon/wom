@@ -12,11 +12,15 @@ wom(옴)은 사회과학 연구를 위해 설계 중인 프로그래밍 언어�
 
 ## Metasociology의 두 번째 갈래
 
+첫 번째 갈래인 wom-research에서 찾아낸 가정과 결론의 관계를 wom의 설계 사례로 삼는다. ‘처벌 건수가 줄었으니 잘못도 줄었다’는 추론에는 사람들이 예전만큼 자기 잘못을 인정한다는 가정이 숨어 있을 수 있다. 이 가정을 거두면 그 결론을 인용한 논문 중 어느 것을 다시 읽어야 할까? 이 질문은 세 번째 갈래인 Black Box et al.로 이어진다.
+
+wom은 [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ko.md#name-and-scope)에서 이름을 따왔다.
+
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [wom 문제](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ko.md) · [wom-research의 꼭지별 안내](https://github.com/Metasociology/wom-research/blob/main/INDEX.ko.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ko.md) · **wom** · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ko.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ko.md)
 
-[연구 간 연결과 편집·검토 범위](RESEARCH.md#ko)
+[편집·검토 기록](RESEARCH.md#ko-dec31-edit)
 
 ## 연구 자료
 
@@ -28,7 +32,7 @@ wom(옴)은 사회과학 연구를 위해 설계 중인 프로그래밍 언어�
 <details>
 <summary>입문 예제</summary>
 
-가상 조사에서 두 사람이 B를 지명했다. C도 B를 지명할 수 있었지만 C의 응답란은 비어 있다.
+가상 조사에서 두 사람이 B를 지명했다. C도 B를 지명할 수 있었지만 C의 응답란은 비어 있다. B가 몇 번 지명됐다고 말할 수 있을까?
 
 저장소 최상위에서 Python 3.12로 실행한다.
 
@@ -64,7 +68,7 @@ python -B examples/02-evidence/check.py
 
 [기존 연구의 AI 기여](RESEARCH.md#ko) · OpenAI Codex `gpt-6.3-astra` (`ultra`) · Anthropic Claude Code `claude-opus-5-6` (`high`)
 
-[첫 화면과 색인](RESEARCH.md#ko) · OpenAI Codex `gpt-6.3-astra` (`high`) · 별도 검토 없음
+[초기 첫 화면과 색인](RESEARCH.md#ko) · OpenAI Codex `gpt-6.3-astra` (`high`) · 별도 검토 없음
 
 연구자의 결정으로 저장소를 Metasociology로 옮겼다. OpenAI Codex `gpt-6.3-astra` (`ultra`)가 이전과 주소·인용 정보 갱신, 다섯 언어 문서 수정 및 자체 점검을 맡았다. 같은 설정의 보조 세션이 이전 전 링크를 조사했다. 연구 결과는 그대로다.
 

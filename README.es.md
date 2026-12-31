@@ -12,11 +12,15 @@ Estamos diseñando wom, un lenguaje de programación para la investigación en c
 
 ## Segunda línea de investigación de Metasociology
 
+Para diseñar wom, partimos de los vínculos entre supuestos y conclusiones que identificamos en la primera línea de investigación, wom-research. Quien deduce de la caída del número de sanciones que se cometieron menos faltas quizá dé por hecho que la gente sigue igual de dispuesta a reconocerlas. Si retiramos ese supuesto, ¿cuáles de los artículos que citan esa conclusión debemos releer? Esta pregunta nos lleva a la tercera línea, Black Box et al.
+
+El nombre wom proviene de [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.es.md#name-and-scope).
+
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [El problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.es.md) · [Temas de wom-research](https://github.com/Metasociology/wom-research/blob/main/INDEX.es.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.es.md) · **wom** · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.es.md)
 
-[Relación entre los estudios y alcance de la revisión editorial](RESEARCH.md#es)
+[Registro de edición y revisión](RESEARCH.md#es-dec31-edit)
 
 ## Estudios
 
@@ -28,7 +32,7 @@ Estamos diseñando wom, un lenguaje de programación para la investigación en c
 <details>
 <summary>Ejemplo introductorio</summary>
 
-En una encuesta simulada, dos personas mencionan a B. C también podría mencionar a B, pero su casilla está en blanco. ¿Cuántas nominaciones recibió B?
+En una encuesta simulada, dos personas nominan a B. C también podría nominar a B, pero su casilla está en blanco. ¿Cuántas nominaciones recibió B?
 
 Ejecuta el ejemplo desde la raíz del repositorio con Python 3.12.
 
@@ -36,7 +40,7 @@ Ejecuta el ejemplo desde la raíz del repositorio con Python 3.12.
 python -B examples/02-evidence/check.py
 ```
 
-En el primer ejemplo en Python, si C no respondió, B pudo recibir dos o tres nominaciones. Si C indicó expresamente que no mencionaba a nadie, B recibió dos.
+En el primer ejemplo en Python, si C no respondió, B pudo recibir dos o tres nominaciones. Si C indicó expresamente que no nominaba a nadie, B recibió dos.
 
 [Cómo conservar las respuestas y la evidencia](examples/02-evidence/README.es.md) · [claims.tsv](examples/claims.tsv)
 
@@ -64,7 +68,7 @@ En el primer ejemplo en Python, si C no respondió, B pudo recibir dos o tres no
 
 [Contribuciones de la IA a los estudios previos](RESEARCH.md#es) · OpenAI Codex `gpt-6.3-astra` (`ultra`) · Anthropic Claude Code `claude-opus-5-6` (`high`)
 
-[Página de inicio e índice](RESEARCH.md#es) · OpenAI Codex `gpt-6.3-astra` (`high`) · Sin revisión independiente
+[Portada e índice originales](RESEARCH.md#es) · OpenAI Codex `gpt-6.3-astra` (`high`) · Sin revisión independiente
 
 Por decisión de la persona responsable de la investigación, se transfirió el repositorio a Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) realizó la transferencia, actualizó los enlaces y los datos de citación, editó las cinco versiones y efectuó comprobaciones propias. Una sesión de apoyo con la misma configuración examinó los enlaces antes del traslado. Los resultados de investigación no han cambiado.
 

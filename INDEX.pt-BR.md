@@ -4,7 +4,9 @@
 
 Segunda linha de pesquisa · [wom](README.pt-BR.md) · [documents.tsv](documents.tsv) · [Proposta de design](docs/design.md#pt-br) · [claims.tsv](examples/claims.tsv) · [CI](docs/ci.md#pt-br)
 
-## Exemplo
+<a id="exemplo"></a>
+
+## Exemplos
 
 - [Como preservar as respostas e as evidências](examples/02-evidence/README.pt-BR.md) · [claims.tsv](examples/claims.tsv) · [check.py](examples/02-evidence/check.py)
 - [As evidências continuam válidas após uma correção?](examples/03-corrections/README.pt-BR.md) · [claims.tsv](examples/claims.tsv) · [check.py](examples/03-corrections/check.py)

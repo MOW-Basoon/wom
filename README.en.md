@@ -12,11 +12,15 @@ We are designing wom, a programming language for social science research. We wan
 
 ## Metasociology · Second line of research
 
+The links between assumptions and conclusions we uncover in wom-research, our first line of research, guide the design of wom. Consider the inference that fewer punishments mean fewer offenses. It may rest on the assumption that people are as likely as before to admit fault. If we drop that assumption, which papers citing the conclusion need another look? That question leads to our third line of research, Black Box et al.
+
+The name wom comes from [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md#name-and-scope).
+
 [Metasociology](https://github.com/Metasociology) · [The wom problem](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md) · [Topics in wom-research](https://github.com/Metasociology/wom-research/blob/main/INDEX.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.md) · **wom** · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.md)
 
-[Connections between studies and scope of editorial review](RESEARCH.md#en)
+[Editorial and review record](RESEARCH.md#en-dec31-edit)
 
 ## Research
 
@@ -64,7 +68,7 @@ In the first Python example, B may have received two or three nominations if C d
 
 [AI contributions to prior work](RESEARCH.md#en) · OpenAI Codex `gpt-6.3-astra` (`ultra`) · Anthropic Claude Code `claude-opus-5-6` (`high`)
 
-[README and index](RESEARCH.md#en) · OpenAI Codex `gpt-6.3-astra` (`high`) · No independent review
+[Original README and index](RESEARCH.md#en) · OpenAI Codex `gpt-6.3-astra` (`high`) · No independent review
 
 The researcher chose to move this repository to Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) handled the transfer, link and citation updates, edits in five languages and self-checks. A supporting session with the same settings inspected the links before the move. Research results are unchanged.
 

@@ -4,7 +4,9 @@
 
 Second line of research · [wom](README.md) · [documents.tsv](documents.tsv) · [Design proposal](docs/design.md#en) · [claims.tsv](examples/claims.tsv) · [CI](docs/ci.md#en)
 
-## Example
+<a id="example"></a>
+
+## Examples
 
 - [Passing on responses and evidence](examples/02-evidence/README.md) · [claims.tsv](examples/claims.tsv) · [check.py](examples/02-evidence/check.py)
 - [Does the evidence still hold after a correction?](examples/03-corrections/README.md) · [claims.tsv](examples/claims.tsv) · [check.py](examples/03-corrections/check.py)

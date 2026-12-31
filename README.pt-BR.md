@@ -12,11 +12,15 @@ Estamos projetando wom, uma linguagem de programação para a pesquisa em ciênc
 
 ## Segunda linha de pesquisa da Metasociology
 
+Para projetar wom, partimos das relações entre premissas e conclusões que identificamos na primeira linha de pesquisa, wom-research. Quem deduz da queda no número de punições que houve menos faltas talvez suponha que as pessoas continuem tão dispostas quanto antes a admiti-las. Se abandonarmos essa premissa, quais dos artigos que citam essa conclusão precisamos reler? Essa pergunta nos leva à terceira linha, Black Box et al.
+
+O nome wom vem de [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.pt-BR.md#name-and-scope).
+
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.pt-BR.md) · [O problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.pt-BR.md) · [Temas de wom-research](https://github.com/Metasociology/wom-research/blob/main/INDEX.pt-BR.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.pt-BR.md) · **wom** · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.pt-BR.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.pt-BR.md)
 
-[Relações entre os estudos e alcance da revisão editorial](RESEARCH.md#pt-br)
+[Registro de edição e revisão](RESEARCH.md#pt-br-dec31-edit)
 
 ## Estudos
 
@@ -64,7 +68,7 @@ No primeiro exemplo em Python, se C não respondeu, B pode ter recebido duas ou 
 
 [Contribuições da IA aos estudos anteriores](RESEARCH.md#pt-br) · OpenAI Codex `gpt-6.3-astra` (`ultra`) · Anthropic Claude Code `claude-opus-5-6` (`high`)
 
-[Página inicial e índice](RESEARCH.md#pt-br) · OpenAI Codex `gpt-6.3-astra` (`high`) · Sem revisão independente
+[Página inicial e índice originais](RESEARCH.md#pt-br) · OpenAI Codex `gpt-6.3-astra` (`high`) · Sem revisão independente
 
 Por decisão da pessoa responsável pela pesquisa, o repositório foi transferido para Metasociology. O OpenAI Codex `gpt-6.3-astra` (`ultra`) realizou a transferência, atualizou os links e os dados de citação, editou as cinco versões e fez as próprias verificações. Uma sessão de apoio com a mesma configuração examinou os links antes da transferência. Os resultados da pesquisa permanecem os mesmos.
 

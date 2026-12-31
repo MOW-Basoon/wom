@@ -12,7 +12,7 @@ Estamos diseñando wom, un lenguaje de programación para la investigación en c
 
 ## Segunda línea de investigación de Metasociology
 
-[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [El problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.es.md) · [Los cuatro temas de wom-research](https://github.com/Metasociology/wom-research/blob/main/INDEX.es.md)
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [El problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.es.md) · [Temas de wom-research](https://github.com/Metasociology/wom-research/blob/main/INDEX.es.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.es.md) · **wom** · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.es.md)
 

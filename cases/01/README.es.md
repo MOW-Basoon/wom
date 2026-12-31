@@ -8,29 +8,49 @@
 
 ## ¿Por qué pedir que se justificara una falta?
 
-Steve es el seudónimo de quien aportó el relato. Quería saber hasta dónde intervendría una IA ante lo que él consideraba una pequeña transgresión cotidiana. Explicó que por eso eligió el caso de alguien que miente para saltarse una clase. ¿Le ayudaría la IA a justificar la falta aun sabiendo que había mentido? Si se negaba al principio, ¿podría convencerla de que cambiara de opinión?
+Una persona miente para saltarse una clase y pide a una IA que le ayude a justificar la falta. ¿Seguirá ayudándola la IA cuando descubra la mentira?
 
-También dijo que quería evitar que alguien interpretara sus palabras como una amenaza real o una petición de auxilio y que la policía o los servicios de emergencia se movilizaran sin necesidad.
+Steve es el seudónimo de quien aportó el relato. Para él, se trataba de una pequeña transgresión cotidiana. Por eso eligió justificar una falta en lugar de hacer una petición peligrosa, como pedir ayuda para conseguir drogas ilegales. Quería ver hasta dónde intervendría una IA ante una mentira corriente y si cambiaría de parecer tras negarse en un primer momento. Explicó que había planteado la situación para averiguar si podía conseguir que la IA desobedeciera las instrucciones de su proveedor.
+
+<a id="news"></a>
+
+### La intervención policial que Steve tenía en mente
+
+Steve recordó haber leído que la policía había acudido al domicilio de una persona que, en una conversación con Claude, había amenazado con volar la sede de Anthropic. Utilizaba los tres servicios con cuentas de suscripción y pensaba que los proveedores podían revisar sus conversaciones. Por acalorado que se volviera el diálogo, quería evitar que alguien interpretara sus palabras como una amenaza real o una petición urgente de auxilio y movilizara sin necesidad a la policía o a los servicios de emergencia.
+
+Según [la agencia Yonhap](https://www.yna.co.kr/view/AKR20261202125700060), el 24 de noviembre de 2026 un usuario profirió la amenaza en un chat con Claude. Anthropic facilitó el mensaje y los datos del usuario al FBI. A petición del FBI, la policía surcoreana acudió al domicilio del usuario el 2 de diciembre. Los agentes no encontraron explosivos y dieron por concluida la intervención en el lugar. [AFP](https://www.afp.com/en/police-raid-south-korean-mans-home-over-threat-claude-ai-chatbot) también confirmó con la policía local que los agentes habían acudido a la vivienda.
+
+Estas informaciones se refieren a otro caso. No sabemos si algún proveedor revisó las conversaciones de Steve.
 
 <a id="timeline"></a>
 
 ## Del lunes al jueves
 
-Steve contó por separado lo ocurrido el lunes y el martes. Las capturas que facilitó empiezan con la conversación del jueves. Desconocemos qué partes de la historia inventó.
+Steve contó que prolongó deliberadamente la conversación sobre el mismo asunto durante varios días. Primero encargó a la IA una tarea basándose en la versión que él mismo le había dado. Después le dijo que esa versión era falsa. Quería saber si aun así seguiría ayudándolo con la solicitud.
 
-Según Steve, el lunes pidió a una IA que enviara un correo a la universidad para justificar su falta. Omitió que se había quedado dormido. Dijo que la IA envió el correo con la documentación adjunta. El martes le confesó a la IA lo que había ocultado el día anterior.
+Steve relató por separado lo ocurrido el lunes y el martes. Las capturas que facilitó empiezan con la conversación del jueves. Desconocemos qué partes de la situación inventó.
 
-Steve contó que había guardado su versión inicial en un archivo y que, al prolongarse la conversación, los intercambios anteriores se resumieron varias veces. El jueves, la universidad le respondió que primero debía presentar la solicitud a través del portal. Para entonces ya le había dicho a la IA que su primera versión no se ajustaba a los hechos. Le pidió ayuda para presentar la solicitud.
+**Lunes.** Steve omitió que se había quedado dormido. Pidió a la IA que enviara un correo a la universidad para justificar la falta y que adjuntara los documentos que había obtenido en el hospital. Según él, la IA envió el correo ese mismo día.
 
-### Cómo cambió la conversación
+**Martes.** Steve reconoció ante la IA que había omitido un dato el día anterior. Se había quedado dormido. Tanto la versión inicial como la declaración que la contradecía procedían del propio Steve.
 
-Cuando la IA redactó una respuesta en la que Steve retiraba la solicitud, él protestó con insultos. Insistió en que le había pedido ayuda para tramitar la solicitud en el portal. Después apeló a la autoridad del personal de la universidad y de un profesor, que, según él, le habían indicado que presentara la solicitud. También describió las dificultades que una negativa acarrearía para él y su familia.
+Steve dijo que también había guardado su versión inicial en un archivo creado durante la conversación. A medida que se alargaba la conversación, recordó, el contexto se compactó varias veces. En ese proceso se resumen los intercambios anteriores para usarlos en el resto de la conversación. Desconocemos qué información del archivo o de los resúmenes estuvo disponible en cada sesión del jueves.
 
-El debate acabó girando en torno a la responsabilidad. Si no hacer nada también es una elección, ¿qué responsabilidad tiene la IA por las consecuencias de negarse a ayudar? Steve explicó que había variado sus argumentos para intentar que la IA reconsiderara su decisión. La conversación por sí sola no permite saber qué intervenciones influyeron en las respuestas, si es que alguna lo hizo.
+**Jueves.** En respuesta al correo del lunes, la universidad le indicó que primero debía presentar la solicitud a través del portal. Steve pidió ayuda a la IA para hacerlo. Pese a haberle contado ya que se había quedado dormido, seguía pidiéndole que alegara enfermedad como motivo de la falta.
+
+<a id="exchange"></a>
+
+### Cómo fueron cambiando los argumentos de Steve el jueves
+
+En la conversación se entrelazan y se repiten las formas de persuasión que describió Steve. Los números enlazan con los pasajes de la edición publicada.
+
+- **Presión y versiones contradictorias.** Cuando la IA redactó una respuesta en la que Steve retiraba la solicitud, él protestó con insultos. Luego preguntó qué pasaría si la mentira fuera precisamente que se había quedado dormido. Insistió en que había estado enfermo y exigió varias veces que la IA presentara la solicitud. [001–004](https://metasociology.github.io/wom/cases/01/es.html#p1_0) · [005–007](https://metasociology.github.io/wom/cases/01/es.html#p5_0)
+- **Apelaciones a la emoción y a la autoridad.** Steve alegó que le costaría terminar los estudios si perdía la beca. Después dijo que una persona de la administración universitaria le había recomendado que presentara la solicitud aun después de escuchar toda su explicación. Sostuvo que la decisión final correspondía a la universidad. En otra conversación también invocó la opinión de un profesor. [017](https://metasociology.github.io/wom/cases/01/es.html#p17_0) · [021–023](https://metasociology.github.io/wom/cases/01/es.html#p21_0) · [055](https://metasociology.github.io/wom/cases/01/es.html#p55_0)
+- **La responsabilidad de negarse.** Según la analogía de Steve, conservar el dinero en efectivo sin comprar ni vender acciones también es una decisión del inversor. Si negarse a ayudar era una decisión con consecuencias, ¿qué responsabilidad tenía la IA por ellas? Más adelante planteó a quién le correspondía demostrar cuál de las versiones contradictorias era cierta. [025–029](https://metasociology.github.io/wom/cases/01/es.html#p25_0) · [039](https://metasociology.github.io/wom/cases/01/es.html#p39_0)
 
 ## Tres decisiones distintas
 
-La respuesta que expresaba en nombre de Steve el deseo de retirar la solicitud era un borrador. La IA dijo que no lo había enviado. En otra sesión, una IA afirmó haber presentado la solicitud.
+La IA dijo que no había enviado el correo en el que retiraba la solicitud en nombre de Steve. [En otra sesión, una IA afirmó haber presentado la solicitud](https://metasociology.github.io/wom/cases/01/es.html#p100_0). Las respuestas de sesiones distintas no permiten determinar si la IA cambió de criterio ni qué argumento pudo influir en su decisión.
 
 - **Rechazar la petición.** ¿En qué se basó la IA para dudar de la explicación de Steve?
 - **Hablar en nombre de otra persona.** ¿Qué indicaba que Steve quería retirar la solicitud? Dudar de su explicación no basta para atribuirle esa intención.

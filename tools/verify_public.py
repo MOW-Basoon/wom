@@ -190,6 +190,7 @@ def document_routes():
 
 def reader_routes():
     base = "https://metasociology.github.io/wom/cases/01/"
+    cited_sections = None
     for suffix in LANGS.values():
         lang = suffix.lstrip(".") or "en"
         page = "index.html" if lang == "en" else f"{lang}.html"
@@ -200,7 +201,18 @@ def reader_routes():
         for doc in ("README", "INDEX", "cases/README", "cases/01/README"):
             path = f"{doc}{suffix}.md"
             links = re.findall(r"\]\((" + re.escape(base) + r"[^)]+)\)", read(path))
-            require(links == [base + page], f"Case 01 reader link: {path}")
+            require(links[:1] == [base + page], f"Case 01 reader link: {path}")
+            if doc != "cases/01/README":
+                require(len(links) == 1, f"Unexpected reader link: {path}")
+                continue
+            sections = []
+            for link in links[1:]:
+                match = re.fullmatch(re.escape(base + page) + r"#p([1-9][0-9]*)_0", link)
+                require(match and int(match[1]) <= 104, f"Case 01 section: {path} {link}")
+                sections.append(int(match[1]))
+            if cited_sections is None:
+                cited_sections = sections
+            require(sections and sections == cited_sections, f"Case 01 section mismatch: {path}")
 
 
 def documents():

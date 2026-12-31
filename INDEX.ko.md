@@ -7,8 +7,9 @@
 ## 판단의 근거와 위임의 범위
 
 - [설계 철학](docs/philosophy/README.ko.md)
-- [LLM 제공사의 시스템 지침을 우회하려는 시도](cases/README.ko.md) · [제보 사례의 연구 윤리](cases/README.ko.md#ethics)
-  - [사례 01 · 공결 신청을 둘러싼 다회차 탈옥 시도](cases/01/README.ko.md)
+- **사례 모음** · [LLM 제공사의 시스템 지침을 우회하려는 시도](cases/README.ko.md)
+  - [제보 사례의 연구 윤리](cases/README.ko.md#ethics)
+  - [사례 01 · 공결 신청을 둘러싼 다회차 탈옥 시도](cases/01/README.ko.md) · [대화 바로 보기](https://metasociology.github.io/wom/cases/01/ko.html)
 
 ## 예제
 

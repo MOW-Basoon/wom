@@ -1,0 +1,59 @@
+name: Conversation reader
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'cases/01/reader/*.html'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wom-pages
+  cancel-in-progress: false
+
+jobs:
+  package:
+    if: github.repository == 'Metasociology/wom' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check the language routes
+        run: /usr/bin/python3 -X utf8 -B tools/verify_public.py metadata
+      - name: Stage only the five reader editions and links to the two GitHub indexes
+        shell: bash
+        run: |
+          site="$RUNNER_TEMP/reader"
+          mkdir -p "$site/cases/01"
+          for page in index.html ko.html ja.html es.html pt-BR.html; do
+            git show "HEAD:cases/01/reader/$page" > "$site/cases/01/$page"
+          done
+          redirect() {
+            printf '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=%s"><title>wom</title><a href="%s">wom</a>\n' "$2" "$2" > "$1/index.html"
+          }
+          redirect "$site" "https://github.com/Metasociology/wom"
+          redirect "$site/cases" "https://github.com/Metasociology/wom/tree/main/cases"
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: ${{ runner.temp }}/reader
+
+  deploy:
+    needs: package
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: publish
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

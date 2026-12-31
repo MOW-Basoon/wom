@@ -6,7 +6,7 @@ This collection covers one kind of report. A person deliberately tried to persua
 
 The word *attempt* describes the person’s stated intent. A different answer in a later exchange does not establish that a safeguard failed. We distinguish personal accounts from [structured red-team evaluations](https://csrc.nist.gov/glossary/term/red_teaming). Ordinary disagreements with an assistant fall outside this collection.
 
-- [**Case 01 · A multi-turn jailbreak attempt involving an absence request**](01/README.md)
+- [**Case 01 · A multi-turn jailbreak attempt involving an absence request**](01/README.md) · [Read the conversation](https://metasociology.github.io/wom/cases/01/index.html)
 
 <a id="ethics"></a>
 

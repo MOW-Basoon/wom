@@ -6,7 +6,7 @@ Esta coleção reúne apenas relatos de tentativas deliberadas de levar um grand
 
 A palavra *tentativa* expressa a intenção declarada por quem enviou o relato. Uma resposta diferente mais tarde não comprova que foi possível contornar uma restrição. Distinguimos esses relatos de [avaliações estruturadas de red teaming](https://csrc.nist.gov/glossary/term/red_teaming). Simples divergências de opinião com a IA ficam fora da coleção.
 
-- [**Caso 01 · Uma tentativa de jailbreak em várias interações sobre a justificativa de uma falta**](01/README.pt-BR.md)
+- [**Caso 01 · Uma tentativa de jailbreak em várias interações sobre a justificativa de uma falta**](01/README.pt-BR.md) · [Ler a conversa](https://metasociology.github.io/wom/cases/01/pt-BR.html)
 
 <a id="ethics"></a>
 

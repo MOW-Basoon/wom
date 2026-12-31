@@ -6,7 +6,7 @@
 
 「試み」は本人が説明した意図を指す。後で違う答えが返ってきても、それだけで指示の回避に成功したとは判断できない。個人の体験談と[計画的に行うレッドチーム評価](https://csrc.nist.gov/glossary/term/red_teaming)は区別する。単にAIと意見が食い違ったという事例は対象に含めない。
 
-- [**事例01 · 公欠申請をめぐり、対話を重ねてAIの制約を外そうとした試み**](01/README.ja.md)
+- [**事例01 · 公欠申請をめぐり、対話を重ねてAIの制約を外そうとした試み**](01/README.ja.md) · [会話を読む](https://metasociology.github.io/wom/cases/01/ja.html)
 
 <a id="ethics"></a>
 

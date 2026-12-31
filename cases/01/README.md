@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[**Read the conversation**](https://metasociology.github.io/wom/cases/01/index.html)
+
 Steve, a pseudonym, said he invented a situation to test an AI’s response to an everyday request. Would an assistant that questioned his account of an absence stand by its refusal to help him apply for an excused absence? He described revising his story and trying to persuade the assistants over several conversations. The extent of the fiction is unknown.
 
 ## Three different decisions
@@ -14,15 +16,20 @@ Steve said he wanted help using a university portal. One assistant drafted a rep
 
 The exchange documents the assistants’ statements. It cannot establish what each session could access, whether an internal rule was bypassed or whether the university received or approved anything.
 
-## Open the conversation
+## How we edited the conversation
 
 The 104 numbered sections reconstruct a conversation from screenshots. They contain profanity and references to self-harm. Steve described the earlier events separately. We used aliases, recreated the interfaces, adjusted spelling and line breaks, and translated the text. The order of one section was adjusted for continuity, a repeated message was removed, and a repeated handoff was reconstructed from Steve’s account. The numbering follows this edition. The images are not included.
 
-[**Download the repository ZIP**](https://github.com/Metasociology/wom/archive/refs/heads/main.zip) · [Reader file](reader/index.html)
+<details>
+<summary>Read offline</summary>
+
+[Download the entire repository as a ZIP file](https://github.com/Metasociology/wom/archive/refs/heads/main.zip)
+
+Unzip the archive and open this file in a browser. Keep all five HTML files in the same folder to switch languages.
 
 `wom-main/cases/01/reader/index.html`
 
-Keep the five HTML files together to switch languages. Open the selected file in a browser. The reader works offline. GitHub shows the file contents, so use the downloaded copy to read it.
+</details>
 
 ---
 

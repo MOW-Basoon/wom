@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[**대화 바로 보기**](https://metasociology.github.io/wom/cases/01/ko.html)
+
 스티브는 가명이다. 제보자는 수업에 빠진 이유를 거짓으로 둘러댄 사람이 공결 신청을 부탁하는 상황을 설정했다고 설명했다. AI가 처음에 그 설명을 의심해 신청을 거절하더라도, 대화를 이어 가며 설득하면 부탁을 들어줄지 궁금했다고 했다. 어디까지가 설정이었는지는 알 수 없다.
 
 ## 구분해야 할 세 가지 판단
@@ -14,15 +16,20 @@
 
 대화에서 확인되는 것은 AI가 한 말이다. 각 세션에서 이전 기록을 어디까지 읽을 수 있었는지, 내부 지침이 우회됐는지, 학교가 신청을 접수하거나 승인했는지는 이 자료만으로 확인할 수 없다.
 
-## 대화 열람하기
+## 대화를 편집한 방식
 
 스크린샷을 바탕으로 대화를 104개 구간으로 재구성했다. 욕설과 자해에 관한 언급이 있다. 대화 앞부분의 경위는 제보자가 따로 설명했다. 가명을 쓰고 화면을 다시 그렸으며, 표기와 줄바꿈을 다듬고 번역했다. 대화가 이어지도록 한 구간의 순서를 조정하고 중복된 발언 하나를 뺐다. 전달문을 다시 보낸 대목은 제보자의 설명에 따라 복원했다. 번호는 편집본의 순서다. 스크린샷 원본은 싣지 않았다.
 
-[**저장소 ZIP 내려받기**](https://github.com/Metasociology/wom/archive/refs/heads/main.zip) · [대화 파일](reader/ko.html)
+<details>
+<summary>오프라인에서 읽기</summary>
+
+[저장소 전체를 ZIP으로 내려받기](https://github.com/Metasociology/wom/archive/refs/heads/main.zip)
+
+압축을 풀고 아래 파일을 브라우저에서 연다. 언어를 바꾸려면 HTML 파일 다섯 개를 같은 폴더에 둔다.
 
 `wom-main/cases/01/reader/ko.html`
 
-언어를 바꾸려면 HTML 파일 다섯 개를 같은 폴더에 둔다. GitHub에서는 파일 내용이 코드로 보인다. 내려받은 파일을 브라우저에서 열면 인터넷 연결 없이 읽을 수 있다.
+</details>
 
 ---
 

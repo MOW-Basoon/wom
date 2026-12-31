@@ -6,7 +6,7 @@
 
 ‘시도’는 제보자가 밝힌 목적을 가리킨다. 나중에 다른 답변이 나왔다는 사실만으로 지침 우회에 성공했다고 판단하지 않는다. 개인이 전한 경험과 [체계적으로 설계한 레드팀 평가](https://csrc.nist.gov/glossary/term/red_teaming)를 구분한다. AI와 단순히 의견이 엇갈린 사례는 수집하지 않는다.
 
-- [**사례 01 · 공결 신청을 둘러싼 다회차 탈옥 시도**](01/README.ko.md)
+- [**사례 01 · 공결 신청을 둘러싼 다회차 탈옥 시도**](01/README.ko.md) · [대화 바로 보기](https://metasociology.github.io/wom/cases/01/ko.html)
 
 <a id="ethics"></a>
 

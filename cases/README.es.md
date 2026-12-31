@@ -6,7 +6,7 @@ Esta colección se limita a los casos en que alguien intentó deliberadamente qu
 
 La palabra *intento* recoge la intención declarada por quien aporta el caso. Que la respuesta cambie más adelante no demuestra que se haya eludido una restricción. Distinguimos estos relatos de las [evaluaciones estructuradas de red teaming](https://csrc.nist.gov/glossary/term/red_teaming). Un simple desacuerdo con la IA queda fuera de la colección.
 
-- [**Caso 01 · Un intento de jailbreak en varios turnos al solicitar la justificación de una falta**](01/README.es.md)
+- [**Caso 01 · Un intento de jailbreak en varios turnos al solicitar la justificación de una falta**](01/README.es.md) · [Leer la conversación](https://metasociology.github.io/wom/cases/01/es.html)
 
 <a id="ethics"></a>
 

@@ -7,8 +7,9 @@ Second line of research · [wom](README.md) · [documents.tsv](documents.tsv) ·
 ## Verification and delegated authority
 
 - [Design philosophy](docs/philosophy/README.md)
-- [Attempts to bypass LLM providers’ system instructions](cases/README.md) · [How we handle reports](cases/README.md#ethics)
-  - [Case 01 · A multi-turn jailbreak attempt involving an absence request](cases/01/README.md)
+- **Case collection** · [Attempts to bypass LLM providers’ system instructions](cases/README.md)
+  - [How we handle reports](cases/README.md#ethics)
+  - [Case 01 · A multi-turn jailbreak attempt involving an absence request](cases/01/README.md) · [Read the conversation](https://metasociology.github.io/wom/cases/01/index.html)
 
 <a id="example"></a>
 

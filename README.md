@@ -24,9 +24,12 @@ The name wom comes from [*Widesider of Modernity*](https://github.com/Metasociol
 
 ## Verification and delegated authority
 
-Asked to help file an absence request, an AI drafted a message withdrawing it. In Case 01 we ask what grounds it had to decline the task and what grounds it had to speak for the user.
+To check an AI’s conclusion, we need to know what evidence and assumptions it relied on. Before it acts on that conclusion, we also need to know who authorized it to do what.
 
-[Design philosophy](docs/philosophy/README.md) · [Attempts to bypass LLM providers’ system instructions](cases/README.md) · [Case 01 · A multi-turn jailbreak attempt involving an absence request](cases/01/README.md)
+- [Design philosophy](docs/philosophy/README.md)
+- **Case collection** · [Attempts to bypass LLM providers’ system instructions](cases/README.md)
+  - [How we handle reports](cases/README.md#ethics)
+  - [Case 01 · A multi-turn jailbreak attempt involving an absence request](cases/01/README.md) · [Read the conversation](https://metasociology.github.io/wom/cases/01/index.html)
 
 ## Research
 

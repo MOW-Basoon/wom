@@ -24,9 +24,12 @@ El nombre wom proviene de [*Widesider of Modernity*](https://github.com/Metasoci
 
 ## Fundamentos de la decisión y alcance de la autorización
 
-Una persona pidió ayuda a una IA para justificar una falta. La IA redactó una respuesta en la que la persona retiraba su solicitud. En el caso 01 examinamos por separado los motivos para rechazar la petición y los motivos para atribuirle esa intención.
+Para evaluar la conclusión de una IA, necesitamos saber en qué datos y supuestos se basó. Si la IA va a actuar a partir de esa conclusión, también debemos comprobar quién la autorizó y para qué.
 
-[Filosofía de diseño](docs/philosophy/README.es.md) · [Intentos de eludir las instrucciones del sistema de los proveedores de modelos de lenguaje](cases/README.es.md) · [Caso 01 · Un intento de jailbreak en varios turnos al solicitar la justificación de una falta](cases/01/README.es.md)
+- [Filosofía de diseño](docs/philosophy/README.es.md)
+- **Colección de casos** · [Intentos de eludir las instrucciones del sistema de los proveedores de modelos de lenguaje](cases/README.es.md)
+  - [Ética de la investigación con casos aportados por terceros](cases/README.es.md#ethics)
+  - [Caso 01 · Un intento de jailbreak en varios turnos al solicitar la justificación de una falta](cases/01/README.es.md) · [Leer la conversación](https://metasociology.github.io/wom/cases/01/es.html)
 
 ## Estudios
 

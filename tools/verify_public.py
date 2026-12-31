@@ -188,6 +188,21 @@ def document_routes():
     require(not pending, f"Missing documents.tsv entries: {sorted(pending)}")
 
 
+def reader_routes():
+    base = "https://metasociology.github.io/wom/cases/01/"
+    for suffix in LANGS.values():
+        lang = suffix.lstrip(".") or "en"
+        page = "index.html" if lang == "en" else f"{lang}.html"
+        target = ROOT / "cases/01/reader" / page
+        require(target.is_file() and not target.is_symlink(), f"Missing reader: {page}")
+        with target.open(encoding="utf-8") as stream:
+            require(f'<html lang="{lang}"' in stream.read(256), f"Reader language: {page}")
+        for doc in ("README", "INDEX", "cases/README", "cases/01/README"):
+            path = f"{doc}{suffix}.md"
+            links = re.findall(r"\]\((" + re.escape(base) + r"[^)]+)\)", read(path))
+            require(links == [base + page], f"Case 01 reader link: {path}")
+
+
 def documents():
     links = 0
     docs = [*ROOT.glob("*.md")]
@@ -218,6 +233,7 @@ def documents():
     nested = {f"{SERIES}/study-{i}" for i in range(69, 76)}
     require(actual == set(GROUPS) | nested, "Check the list of public examples and studies")
     document_routes()
+    reader_routes()
     indexes = {name.replace("README", "INDEX") for name in EDITIONS}
     for path in [Path("INDEX.md"), *(Path(group) / "README.md" for group in (".", *GUIDES))]:
         mirror = path.with_suffix(".en.md")

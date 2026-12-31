@@ -7,8 +7,9 @@ Segunda linha de pesquisa · [wom](README.pt-BR.md) · [documents.tsv](documents
 ## Fundamentos da decisão e limites da autorização
 
 - [Filosofia de projeto](docs/philosophy/README.pt-BR.md)
-- [Tentativas de contornar as instruções de sistema dos provedores de modelos de linguagem](cases/README.pt-BR.md) · [Ética na pesquisa com relatos de terceiros](cases/README.pt-BR.md#ethics)
-  - [Caso 01 · Uma tentativa de jailbreak em várias interações sobre a justificativa de uma falta](cases/01/README.pt-BR.md)
+- **Coletânea de casos** · [Tentativas de contornar as instruções de sistema dos provedores de modelos de linguagem](cases/README.pt-BR.md)
+  - [Ética na pesquisa com relatos de terceiros](cases/README.pt-BR.md#ethics)
+  - [Caso 01 · Uma tentativa de jailbreak em várias interações sobre a justificativa de uma falta](cases/01/README.pt-BR.md) · [Ler a conversa](https://metasociology.github.io/wom/cases/01/pt-BR.html)
 
 <a id="exemplo"></a>
 

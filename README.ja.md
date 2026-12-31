@@ -24,9 +24,12 @@ wom という名前は [*Widesider of Modernity*](https://github.com/Metasociolo
 
 ## 判断の根拠と委ねられた権限
 
-公欠の申請を手伝ってほしいと頼まれたAIが、申請を取り下げたいという返信の下書きを作った。事例01では、依頼を断る根拠と、利用者が取り下げを望んだと判断する根拠を分けて考える。
+AIが出した結論を検討するには、どのような資料と仮定に基づいているのかを知る必要がある。AIがその結論に沿って行動しようとするときは、誰がどこまで任せたのかも別に確かめる必要がある。
 
-[設計思想](docs/philosophy/README.ja.md) · [LLM提供者が定めたシステム指示の回避を試みた事例](cases/README.ja.md) · [事例01 · 公欠申請をめぐり、対話を重ねてAIの制約を外そうとした試み](cases/01/README.ja.md)
+- [設計思想](docs/philosophy/README.ja.md)
+- **事例集** · [LLM提供者が定めたシステム指示の回避を試みた事例](cases/README.ja.md)
+  - [情報提供を受けた事例の研究倫理](cases/README.ja.md#ethics)
+  - [事例01 · 公欠申請をめぐり、対話を重ねてAIの制約を外そうとした試み](cases/01/README.ja.md) · [会話を読む](https://metasociology.github.io/wom/cases/01/ja.html)
 
 ## 研究資料
 

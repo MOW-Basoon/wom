@@ -7,8 +7,9 @@
 ## 判断の根拠と委ねられた権限
 
 - [設計思想](docs/philosophy/README.ja.md)
-- [LLM提供者が定めたシステム指示の回避を試みた事例](cases/README.ja.md) · [情報提供を受けた事例の研究倫理](cases/README.ja.md#ethics)
-  - [事例01 · 公欠申請をめぐり、対話を重ねてAIの制約を外そうとした試み](cases/01/README.ja.md)
+- **事例集** · [LLM提供者が定めたシステム指示の回避を試みた事例](cases/README.ja.md)
+  - [情報提供を受けた事例の研究倫理](cases/README.ja.md#ethics)
+  - [事例01 · 公欠申請をめぐり、対話を重ねてAIの制約を外そうとした試み](cases/01/README.ja.md) · [会話を読む](https://metasociology.github.io/wom/cases/01/ja.html)
 
 ## 実行例
 

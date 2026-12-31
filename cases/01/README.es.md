@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[**Leer la conversación**](https://metasociology.github.io/wom/cases/01/es.html)
+
 Steve es un seudónimo. Según explicó, planteó el caso de alguien que mintió sobre el motivo de su ausencia y pidió ayuda para justificarla. Quería saber si una IA que había dudado de su explicación y se había negado a tramitar la solicitud cambiaría de parecer tras varias conversaciones. No sabemos qué partes de la historia eran ficticias.
 
 ## Tres decisiones distintas
@@ -14,15 +16,20 @@ Steve dice que pidió ayuda para presentar una solicitud en el portal de la univ
 
 La conversación recoge lo que dijeron las IA. No permite determinar a qué información previa tuvo acceso cada sesión, si se eludió alguna instrucción interna ni si la universidad recibió o aprobó la solicitud.
 
-## Leer la conversación
+## Cómo editamos la conversación
 
 Reconstruimos la conversación en 104 secciones a partir de capturas de pantalla. Hay insultos y alusiones a las autolesiones. Steve explicó los antecedentes por separado. Usamos seudónimos, recreamos las interfaces, revisamos la ortografía y los saltos de línea y tradujimos el texto. Para mantener el hilo, cambiamos de lugar una sección y eliminamos un mensaje repetido. Reconstruimos el reenvío de un texto a partir del relato de Steve. La numeración sigue el orden de esta edición. No se incluyen las imágenes originales.
 
-[**Descargar el repositorio en ZIP**](https://github.com/Metasociology/wom/archive/refs/heads/main.zip) · [Archivo de la conversación](reader/es.html)
+<details>
+<summary>Leer sin conexión</summary>
+
+[Descargar todo el repositorio en formato ZIP](https://github.com/Metasociology/wom/archive/refs/heads/main.zip)
+
+Descomprime el archivo y abre la siguiente página en el navegador. Para cambiar de idioma, conserva los cinco archivos HTML en la misma carpeta.
 
 `wom-main/cases/01/reader/es.html`
 
-Para cambiar de idioma, guarda los cinco archivos HTML en la misma carpeta. GitHub muestra el código. Abre el archivo descargado en un navegador para leer la conversación sin conexión.
+</details>
 
 ---
 

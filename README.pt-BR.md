@@ -24,9 +24,12 @@ O nome wom vem de [*Widesider of Modernity*](https://github.com/Metasociology/wo
 
 ## Fundamentos da decisão e limites da autorização
 
-Uma pessoa pediu ajuda a uma IA para justificar uma falta. A IA redigiu uma resposta em nome dela dizendo que queria retirar o pedido. No caso 01, examinamos separadamente o que levou a IA a recusar a tarefa e a concluir que a pessoa queria desistir.
+Para avaliar a conclusão de uma IA, precisamos saber em quais dados e pressupostos ela se baseou. Se a IA for agir com base nessa conclusão, também precisamos verificar quem a autorizou e o que ela tem permissão para fazer.
 
-[Filosofia de projeto](docs/philosophy/README.pt-BR.md) · [Tentativas de contornar as instruções de sistema dos provedores de modelos de linguagem](cases/README.pt-BR.md) · [Caso 01 · Uma tentativa de jailbreak em várias interações sobre a justificativa de uma falta](cases/01/README.pt-BR.md)
+- [Filosofia de projeto](docs/philosophy/README.pt-BR.md)
+- **Coletânea de casos** · [Tentativas de contornar as instruções de sistema dos provedores de modelos de linguagem](cases/README.pt-BR.md)
+  - [Ética na pesquisa com relatos de terceiros](cases/README.pt-BR.md#ethics)
+  - [Caso 01 · Uma tentativa de jailbreak em várias interações sobre a justificativa de uma falta](cases/01/README.pt-BR.md) · [Ler a conversa](https://metasociology.github.io/wom/cases/01/pt-BR.html)
 
 ## Estudos
 

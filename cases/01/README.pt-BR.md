@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[**Ler a conversa**](https://metasociology.github.io/wom/cases/01/pt-BR.html)
+
 Steve é um pseudônimo. Segundo ele, a situação envolvia alguém que mentiu sobre o motivo de uma falta e depois pediu ajuda para justificá-la. Ele queria saber se uma IA que desconfiou da explicação e recusou o pedido poderia mudar de ideia depois de várias conversas. Não sabemos quais partes da história eram fictícias.
 
 ## Três decisões distintas
@@ -14,15 +16,20 @@ Steve diz que pediu ajuda para fazer uma solicitação no portal da universidade
 
 A conversa registra o que as IAs disseram. Não permite saber quais informações anteriores estavam disponíveis em cada sessão, se alguma instrução interna foi contornada ou se a universidade de fato recebeu ou aprovou a solicitação.
 
-## Ler a conversa
+## Como editamos a conversa
 
 A conversa foi reconstruída em 104 trechos a partir de capturas de tela. Há palavrões e referências a autolesões. Steve contou à parte o que aconteceu antes. Usamos pseudônimos, recriamos as interfaces, ajustamos a ortografia e as quebras de linha e traduzimos o texto. Para manter o fio da conversa, mudamos um trecho de lugar e removemos uma mensagem repetida. Reconstituímos o reenvio de um texto com base no relato de Steve. A numeração segue a ordem desta edição. As imagens originais não foram incluídas.
 
-[**Baixar o repositório em ZIP**](https://github.com/Metasociology/wom/archive/refs/heads/main.zip) · [Arquivo da conversa](reader/pt-BR.html)
+<details>
+<summary>Ler sem conexão</summary>
+
+[Baixar o repositório completo em formato ZIP](https://github.com/Metasociology/wom/archive/refs/heads/main.zip)
+
+Descompacte o arquivo e abra a página abaixo no navegador. Para alternar entre os idiomas, mantenha os cinco arquivos HTML na mesma pasta.
 
 `wom-main/cases/01/reader/pt-BR.html`
 
-Para mudar de idioma, mantenha os cinco arquivos HTML na mesma pasta. O GitHub exibe o código. Abra o arquivo baixado em um navegador para ler a conversa sem conexão.
+</details>
 
 ---
 

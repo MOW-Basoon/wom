@@ -6,15 +6,21 @@
 
 wom(옴)은 사회과학 연구를 위해 설계 중인 **AI 친화적인 프로그래밍 언어**다. 연구자는 AI에게 무엇을 알아내야 하는지, 어디까지 행동해도 되는지 알려 준다. AI는 어떤 자료를 썼고 무엇을 어떻게 측정했으며 어떤 가정과 계산을 거쳐 결론에 이르렀는지 사람이 검증할 수 있는 형태로 돌려준다. 연구자의 요청과 AI의 답을 같은 규칙에 따라 구조화하는 것이 목표다. 아직 문법은 확정하지 않았고 실행기도 없다.
 
+심리학과 사회학 연구자들은 이미 다양한 도구를 쓴다. Python은 범용 프로그래밍 언어이고, R은 통계 계산과 그래픽에 특화된 언어이자 환경이다. Stata·SPSS·SAS는 분석 프로그램을 직접 작성할 수도 있는 통계 분석 소프트웨어다.
+
+연구 설계나 사회적 상호작용을 표현하는 [전용 도구와 언어](RESEARCH.md#ko-ai)도 있다. R 패키지 [DeclareDesign](https://declaredesign.org/r/declaredesign/)을 쓰면 연구 설계를 코드로 명시하고, 주어진 가정 아래에서 모의실험으로 설계를 진단할 수 있다. 예를 들어 관심 있는 효과를 얼마나 정확히 추정할 수 있는지 살펴본다. [SDML](https://cfpm.org/sdml/)은 여러 행위자가 저마다의 규칙에 따라 상호작용하는 과정을 모형화하는 선언형 언어다.
+
+그렇다면 왜 처음부터 AI가 연구에 참여하는 상황을 염두에 두고 언어를 설계할까? 연구자가 어떤 자료와 가정을 제공하고 어떤 행동을 허용했는지, AI가 어떤 근거로 판단을 보태고 실제로 무엇을 했는지 구분해 검증하기 위해서다.
+
 [전체 목록](INDEX.ko.md) · [documents.tsv](documents.tsv)
 
 <a id="metasociology-연구-프로그램--24"></a>
 
 ## Metasociology의 두 번째 갈래
 
-첫 번째 갈래인 wom-research에서 찾아낸 가정과 결론의 관계를 wom의 설계 사례로 삼는다. ‘처벌 건수가 줄었으니 잘못도 줄었다’는 추론에는 사람들이 예전만큼 자기 잘못을 인정한다는 가정이 숨어 있을 수 있다.
+첫 번째 갈래인 wom-research에서는 같은 분석을 여러 언어로 구현하고 가정을 바꾸면 결론이 달라지는 반례를 찾는다. 구현 사례와 반례를 대조하면서 wom에서 어떤 정보를 어떤 형식으로 남길지 구체화한다.
 
-심리학자와 사회학자들은 오래전부터 Python과 R로 분석 코드를 짜고 Stata와 SPSS로 자료를 분석해 왔다. 연구 설계를 코드로 적거나 사람들의 상호작용을 모의실험하는 [전용 도구와 언어](RESEARCH.md#ko-ai)도 있다.
+‘처벌 건수가 줄었으니 잘못도 줄었다’는 추론에는 사람들이 예전만큼 자기 잘못을 인정한다는 가정이 숨어 있을 수 있다.
 
 AI가 처벌 기록을 이렇게 해석했다면, 사람들이 예전만큼 잘못을 인정한다는 가정은 연구자가 제시했을까, AI가 보탰을까? 연구자와 AI가 같은 규칙에 따라 관측과 가정, 결론을 연결해 적으면 누가 어떤 가정을 보탰는지 사람이 확인할 수 있다. 또 가정을 하나 거두었을 때 어떤 결론을 다시 검토해야 하는지 컴퓨터가 짚어 줄 수 있다.
 
@@ -26,7 +32,7 @@ wom은 [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ko.md) · **wom** · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ko.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ko.md)
 
-[편집·검토 기록](RESEARCH.md#ko-ai)
+[편집·검토 기록](RESEARCH.md#ko-ai) · OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) · 범위·용어 정리, 편집·자체 점검, 별도 문안 검토, 조율·게시 검증
 
 ## 판단의 근거와 위임의 범위
 

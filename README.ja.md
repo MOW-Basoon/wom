@@ -6,15 +6,21 @@
 
 wom は、**AI が使うことを当初から想定した、社会科学研究のためのプログラミング言語**だ。研究者は AI にどの問いを託し、どこまでの行動を認めるのかを書く。AI は、どの資料を使い、何をどう測り、どんな仮定と計算を経て結論を得たのかを、人が検証できる形で返す。依頼と回答の両方を同じ言語で記述できるようにしたい。構文はまだ決まっておらず、実行環境もない。
 
+心理学や社会学の研究者は、すでにさまざまなツールを使っている。Python は汎用プログラミング言語で、R は統計計算とグラフィックスに特化した言語であり、実行環境でもある。Stata、SPSS、SAS は、研究者が自分でプログラムを書くこともできる統計解析ソフトウェアだ。
+
+研究計画や社会的相互作用を記述する[専用のツールや言語](RESEARCH.md#ja-ai)もある。R パッケージの [DeclareDesign](https://declaredesign.org/r/declaredesign/) では、研究計画をコードで明示し、設定した仮定のもとでシミュレーションを繰り返して、その計画で目的の効果をどの程度正確に推定できるかを診断する。[SDML](https://cfpm.org/sdml/) は、複数の行為者がそれぞれの規則に従って相互作用する過程をモデル化する宣言型言語だ。
+
+では、なぜ最初から AI による利用を想定して言語を設計するのか。研究者が提供したデータと仮定、許可した行動を、AI が加えた判断とその根拠、実際に取った行動と区別して検証できるようにするためだ。
+
 [一覧](INDEX.ja.md) · [documents.tsv](documents.tsv)
 
 <a id="metasociology-研究プログラム--24"></a>
 
 ## Metasociologyの第二の柱
 
-第一の柱である wom-research で見つけた仮定と結論の関係を、wom の設計に生かす。処罰の件数が減ったから実際の過ちも減ったという推論には、人が自分の過ちを認める確率は以前と同じだという仮定が隠れているかもしれない。
+第一の柱である wom-research では、同じ分析を複数の言語で実装し、仮定を変えると結論が変わる反例を探す。実装例と反例を照らし合わせ、wom で何をどのような形式で記録するかを具体化する。
 
-心理学や社会学の研究者は、以前から Python や R でコードを書き、Stata や SPSS でデータを分析してきた。研究計画をコードで記述したり、人と人との相互作用をシミュレートしたりするための[専用のツールや言語](RESEARCH.md#ja-ai)もある。
+処罰の件数が減ったから実際の過ちも減ったという推論には、人が自分の過ちを認める確率は以前と同じだという仮定が隠れているかもしれない。
 
 AI がこの分析を示したとき、人が過ちを認める確率は以前と変わらないと仮定したのは、研究者だろうか。それとも AI だろうか。研究者と AI が共通の規則に従って観測事実、仮定、結論を結び付けて記述すれば、人は誰がどの仮定を加えたのかをたどれる。仮定を取り下げたときに見直すべき結論は、コンピュータが示せるようにしたい。
 
@@ -26,7 +32,7 @@ wom という名前は [*Widesider of Modernity*](https://github.com/Metasociolo
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ja.md) · **wom** · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ja.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ja.md)
 
-[編集・検討の記録](RESEARCH.md#ja-ai)
+[編集・検討の記録](RESEARCH.md#ja-ai) · OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) · 範囲と用語の整理、編集と自己点検、別担当による文面の検討、調整と公開時の確認
 
 ## 判断の根拠と委ねられた権限
 

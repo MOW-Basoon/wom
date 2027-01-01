@@ -14,7 +14,9 @@ In Python, [Tisane](https://tisane-stats.org/about/home/) helps researchers buil
 
 The researcher chose to design wom for AI use from the outset so that people could examine both the task entrusted to the AI and the argument it returns. To tell whether a researcher instructed the AI to code a missing response as zero or the AI made that choice, for example, we need the original request as well as the analysis. Cases from wom-research will help us decide how far we can get by combining existing tools and what the language itself should support.
 
-The researcher asked us to explain the goal of an AI-friendly language in the context of existing social science practice. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) wrote and checked the five language editions. This account describes a design goal. No performance comparison or independent review of the new wording was conducted.
+**Initial wording** · The researcher asked us to explain the goal of an AI-friendly language in the context of existing social science practice. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) wrote and checked the five language editions. This account describes a design goal. No performance comparison or independent review of the new wording was conducted.
+
+**Revised introduction** · At the researcher’s request, the introduction distinguishes the tools and explains why people should be able to compare what they authorized with what the AI actually did. Four OpenAI Codex Desktop sessions use `gpt-6.3-astra` (`ultra`). The adviser defined the scope and terminology. The editor revised and checked all five language editions. A separate reviewer is responsible for comparing meaning, sources and links across the five editions. The coordinator oversees the work and verifies publication.
 
 <a id="en-research-design"></a>
 
@@ -264,7 +266,9 @@ Python의 [Tisane](https://tisane-stats.org/about/home/)은 연구자가 변수 
 
 연구자가 처음부터 AI 친화적인 언어를 만들려는 이유는 AI에 맡기는 일과 AI가 돌려주는 논증을 모두 검토할 수 있게 하기 위해서다. 예를 들어 무응답을 0으로 처리하라고 연구자가 지시했는지, AI가 그 방법을 택했는지 확인하려면 분석 결과와 함께 원래 요청도 남아 있어야 한다. 기존 도구를 조합하면 어디까지 가능하고 무엇을 언어 자체에서 지원할지는 wom-research의 사례를 바탕으로 판단한다.
 
-연구자는 기존 도구를 사용해 온 사회과학의 연구 관행과 AI 친화적 언어를 만들려는 목적을 함께 설명하도록 했다. OpenAI Codex Desktop `gpt-6.3-astra`(`ultra`)가 다섯 언어의 문안을 작성하고 자체 점검했다. 이 설명은 설계 목표를 밝힌다. 기존 도구와의 성능 비교나 새 문안의 독립 검토는 하지 않았다.
+**첫 문안** · 연구자는 기존 도구를 사용해 온 사회과학의 연구 관행과 AI 친화적 언어를 만들려는 목적을 함께 설명하도록 했다. OpenAI Codex Desktop `gpt-6.3-astra`(`ultra`)가 다섯 언어의 문안을 작성하고 자체 점검했다. 이 설명은 설계 목표를 밝힌다. 기존 도구와의 성능 비교나 새 문안의 독립 검토는 하지 않았다.
+
+**첫 소개 보완** · 연구자의 요청에 따라 기존 도구의 쓰임을 구분하고, 연구자가 허용한 일과 AI가 실제로 한 일을 대조하는 설계 목표를 설명했다. OpenAI Codex Desktop `gpt-6.3-astra`(`ultra`)의 네 세션이 역할을 나누었다. 고문은 범위와 용어를 정리하고, 작성자는 다섯 언어의 문안을 편집하고 자체 점검했다. 별도 검토자는 다섯 언어의 의미와 출처, 링크 대조를 맡고, 총괄은 작업 조율과 게시 검증을 맡는다.
 
 <a id="ko-research-design"></a>
 
@@ -512,7 +516,9 @@ Python の [Tisane](https://tisane-stats.org/about/home/) は、研究者が指�
 
 研究者が当初から AI による利用を想定して wom を設計するのは、AI に託した仕事と AI が返した論証の両方を人が検討できるようにするためだ。たとえば無回答を 0 として扱うよう研究者が指示したのか、AI がそう判断したのかを確かめるには、分析結果とともに元の依頼も残す必要がある。既存のツールの組み合わせでどこまで対応でき、何を言語自体で支えるべきかは、wom-research の事例をもとに判断する。
 
-研究者の意向に沿って、社会科学の既存の研究手法を踏まえ、AI が使う言語を設計する目的を明記した。OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）が5言語の文章を作成し、自己点検した。ここで述べたのは設計の目標であり、既存のツールとの性能比較や今回の文面の独立した査読は行っていない。
+**初稿** · 研究者の意向に沿って、社会科学の既存の研究手法を踏まえ、AI が使う言語を設計する目的を明記した。OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）が5言語の文章を作成し、自己点検した。ここで述べたのは設計の目標であり、既存のツールとの性能比較や今回の文面の独立した査読は行っていない。
+
+**冒頭の説明の改訂** · 研究者の要望を受け、冒頭で既存のツールの用途を区別し、研究者が許可した行動と AI が実際に取った行動を照合できるようにするという設計目標を示した。OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）の四つのセッションで分担した。助言担当が範囲と用語を整理し、編集担当が5言語の文面を整えて自己点検した。別の検討担当が5言語の意味、出典、リンクの照合を受け持ち、統括担当が作業の調整と公開時の確認を受け持つ。
 
 <a id="ja-research-design"></a>
 
@@ -760,7 +766,9 @@ En Python, [Tisane](https://tisane-stats.org/about/home/) ayuda a construir mode
 
 El investigador decidió diseñar wom pensando desde el principio en su uso por la IA para que las personas puedan examinar tanto el encargo como el razonamiento que la IA presenta. Para saber si el investigador le indicó que registrara una falta de respuesta como cero o si lo decidió la IA, hace falta conservar el encargo original junto con el análisis. Los casos de wom-research nos ayudarán a determinar hasta dónde podemos llegar combinando herramientas existentes y qué debe ofrecer el propio lenguaje.
 
-El investigador pidió explicar el propósito de diseñar un lenguaje para la IA en el contexto de las prácticas actuales de las ciencias sociales. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) redactó y revisó las cinco versiones. Se describe un objetivo de diseño. No se comparó el rendimiento de las herramientas ni se hizo una revisión independiente del nuevo texto.
+**Redacción inicial** · El investigador pidió explicar el propósito de diseñar un lenguaje para la IA en el contexto de las prácticas actuales de las ciencias sociales. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) redactó y revisó las cinco versiones. Se describe un objetivo de diseño. No se comparó el rendimiento de las herramientas ni se hizo una revisión independiente del nuevo texto.
+
+**Revisión de la introducción** · A petición del investigador, la introducción distingue los usos de las herramientas y explica el objetivo de contrastar lo autorizado con lo que hizo la IA. Las cuatro sesiones de OpenAI Codex Desktop utilizan `gpt-6.3-astra` (`ultra`). La sesión de asesoramiento delimitó el alcance y precisó la terminología. La de edición revisó y comprobó las cinco versiones. Una sesión independiente se encarga de cotejar el sentido, las fuentes y los enlaces en los cinco idiomas. La cuarta coordina el trabajo y verifica la publicación.
 
 <a id="es-research-design"></a>
 
@@ -1008,7 +1016,9 @@ Em Python, [Tisane](https://tisane-stats.org/about/home/) ajuda a construir mode
 
 O pesquisador decidiu projetar wom desde o início para uso pela IA a fim de que as pessoas possam examinar tanto a tarefa que lhe confiaram quanto o raciocínio apresentado na resposta. Para saber se o pesquisador orientou a IA a registrar uma ausência de resposta como zero ou se a própria IA fez essa escolha, por exemplo, é preciso guardar o pedido original junto com a análise. Os casos de wom-research vão nos ajudar a avaliar até onde podemos chegar combinando ferramentas existentes e o que a própria linguagem deve oferecer.
 
-O pesquisador pediu que se explicasse a finalidade de uma linguagem pensada para uso pela IA no contexto das práticas atuais das ciências sociais. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) redigiu e conferiu as cinco versões. O texto apresenta um objetivo de projeto. Não houve comparação de desempenho nem revisão independente do novo texto.
+**Redação inicial** · O pesquisador pediu que se explicasse a finalidade de uma linguagem pensada para uso pela IA no contexto das práticas atuais das ciências sociais. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) redigiu e conferiu as cinco versões. O texto apresenta um objetivo de projeto. Não houve comparação de desempenho nem revisão independente do novo texto.
+
+**Revisão da introdução** · A pedido do pesquisador, a introdução distingue os usos das ferramentas e explica o objetivo de comparar o que foi autorizado com o que a IA fez de fato. As quatro sessões do OpenAI Codex Desktop usam `gpt-6.3-astra` (`ultra`). A sessão de assessoria delimitou o escopo e definiu a terminologia. A de edição revisou e conferiu as cinco versões. Uma sessão independente fica responsável por comparar o sentido, as fontes e os links nos cinco idiomas. A quarta coordena o trabalho e verifica a publicação.
 
 <a id="pt-br-research-design"></a>
 

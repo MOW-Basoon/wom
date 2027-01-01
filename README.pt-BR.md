@@ -6,15 +6,21 @@
 
 Estamos projetando wom, uma linguagem de programação para a pesquisa em ciências sociais **pensada desde o início para ser usada pela IA**. A ideia é usar a mesma linguagem para formular o pedido e apresentar a resposta. Quem pesquisa especifica a pergunta que quer investigar e o que autoriza a IA a fazer. A IA descreve os dados que usou, o que mediu e como, as premissas que adotou e os cálculos que a levaram à conclusão, de modo que uma pessoa possa conferir cada etapa. A sintaxe ainda está em discussão e ainda não há um ambiente de execução.
 
+Quem pesquisa em psicologia e sociologia já usa diversas ferramentas. Python é uma linguagem de programação de propósito geral. R é uma linguagem e um ambiente voltados para a computação estatística e a produção de gráficos. Stata, SPSS e SAS são softwares de análise estatística que também permitem escrever programas próprios.
+
+Há ainda [ferramentas e linguagens especializadas](RESEARCH.md#pt-br-ai) para descrever desenhos de pesquisa e interações sociais. Com o pacote [DeclareDesign](https://declaredesign.org/r/declaredesign/) do R, é possível especificar o desenho de uma pesquisa em código e avaliar, por meio de simulações, com que exatidão se pode estimar o efeito de interesse sob determinadas premissas. [SDML](https://cfpm.org/sdml/) é uma linguagem declarativa para modelar como vários agentes interagem, cada um seguindo suas próprias regras.
+
+Por que, então, projetar uma linguagem pensando desde o início no uso pela IA? Queremos que as pessoas possam verificar quais dados e premissas a equipe de pesquisa forneceu e quais ações autorizou. Também queremos que possam identificar as decisões que a IA tomou, em que se baseou e o que fez de fato.
+
 [Índice completo](INDEX.pt-BR.md) · [documents.tsv](documents.tsv)
 
 <a id="programa-de-pesquisa-metasociology--24"></a>
 
 ## Segunda linha de pesquisa da Metasociology
 
-Para projetar wom, partimos das relações entre premissas e conclusões que identificamos na primeira linha de pesquisa, wom-research. Quem deduz da queda no número de punições que houve menos faltas talvez suponha que as pessoas continuem tão dispostas quanto antes a admiti-las.
+Na primeira linha de pesquisa, wom-research, implementamos a mesma análise em várias linguagens e buscamos contraexemplos em que mudar uma premissa altera a conclusão. Ao comparar essas implementações e esses contraexemplos, definimos quais informações wom deve registrar e em que formato.
 
-Pesquisadores da psicologia e da sociologia há muito tempo escrevem código em Python e R e analisam dados com Stata e SPSS. Também contam com [ferramentas e linguagens especializadas](RESEARCH.md#pt-br-ai) para descrever o desenho de uma pesquisa em código ou simular interações sociais.
+Quem deduz da queda no número de punições que houve menos faltas talvez suponha que as pessoas continuem tão dispostas quanto antes a admiti-las.
 
 Se uma IA apresentar a análise acima, quem terá suposto que as pessoas continuavam tão dispostas quanto antes a admitir suas faltas? Queremos que a IA e a equipe de pesquisa sigam as mesmas regras para relacionar observações, premissas e conclusões. Assim, as pessoas poderão identificar quem introduziu cada premissa e o computador poderá indicar quais conclusões precisam ser revistas se essa premissa for retirada.
 
@@ -26,7 +32,7 @@ O nome wom vem de [*Widesider of Modernity*](https://github.com/Metasociology/wo
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.pt-BR.md) · **wom** · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.pt-BR.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.pt-BR.md)
 
-[Registro de edição e revisão](RESEARCH.md#pt-br-ai)
+[Registro de edição e revisão](RESEARCH.md#pt-br-ai) · OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) · Escopo e terminologia, edição e conferência própria, revisão em separado, coordenação e verificação da publicação
 
 ## Fundamentos da decisão e limites da autorização
 

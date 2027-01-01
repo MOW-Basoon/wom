@@ -6,15 +6,21 @@
 
 We are designing wom as an **AI-friendly programming language for social science research**. The aim is to use one language for both sides of a research task. Researchers specify the question they are asking an AI system to investigate and what they authorize it to do. The AI returns an account of the data, measurements, assumptions and calculations behind its conclusion in a form people can check. The syntax is still open, and there is no runtime yet.
 
+Psychologists and sociologists already use a range of tools. Python is a general-purpose programming language. R is a language and environment for statistical computing and graphics. Stata, SPSS and SAS are statistical software packages that also let researchers write their own programs.
+
+Researchers also use [specialized tools and languages](RESEARCH.md#en-ai) to describe research designs and social interactions. With [DeclareDesign](https://declaredesign.org/r/declaredesign/), an R package, they can specify a study design in code and run simulations to assess how accurately it would estimate an effect under stated assumptions. [SDML](https://cfpm.org/sdml/) is a declarative language for modeling how multiple agents interact as each follows its own rules.
+
+Why design a language with AI in mind from the outset? We want people to be able to check the data and assumptions the researcher supplied and the actions they authorized, then see which judgments the AI added, what evidence it used and what it actually did.
+
 [Full index](INDEX.md) · [documents.tsv](documents.tsv)
 
 <a id="metasociology-research-programme--24"></a>
 
 ## Metasociology · Second line of research
 
-The links between assumptions and conclusions we uncover in wom-research, our first line of research, guide the design of wom. Consider the inference that fewer punishments mean fewer offenses. It may rest on the assumption that people are as likely as before to admit fault.
+In wom-research, our first line of research, we implement the same analysis in several languages and look for counterexamples where changing an assumption changes the conclusion. Comparing the implementations and counterexamples helps us decide what wom should record and in what form.
 
-Psychologists and sociologists have long written code in Python and R and analyzed data with Stata and SPSS. They also have [specialized tools and languages](RESEARCH.md#en-ai) for describing research designs in code and simulating social interactions.
+Consider the inference that fewer punishments mean fewer offenses. It may rest on the assumption that people are as likely as before to admit fault.
 
 Suppose an AI system produces the analysis above. Who assumed that people were as likely as before to admit fault? We want researchers and AI systems to use the same rules to link observations, assumptions and conclusions. That would let people see who introduced each assumption and let a computer flag the conclusions to revisit if we withdraw it.
 
@@ -26,7 +32,7 @@ The name wom comes from [*Widesider of Modernity*](https://github.com/Metasociol
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.md) · **wom** · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.md)
 
-[Editorial and review record](RESEARCH.md#en-ai)
+[Editorial and review record](RESEARCH.md#en-ai) · OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) · Scope and terminology, editing and self-checks, separate review, coordination and publication checks
 
 ## Verification and delegated authority
 

@@ -6,15 +6,21 @@
 
 Estamos diseñando wom, un lenguaje de programación para la investigación en ciencias sociales **concebido desde el principio para que lo use la IA**. Queremos que ambas partes puedan expresarse en el mismo lenguaje. Quien investiga indica qué pregunta le encarga a la IA y qué le autoriza a hacer. La IA expone qué datos utilizó, qué midió y cómo, y en qué supuestos y cálculos basó su conclusión, de modo que una persona pueda comprobarlo. La sintaxis sigue abierta y aún no existe un entorno de ejecución.
 
+Quienes investigan en psicología y sociología ya utilizan diversas herramientas. Python es un lenguaje de programación de propósito general. R es un lenguaje y un entorno especializados en cálculo estadístico y gráficos. Stata, SPSS y SAS son paquetes de análisis estadístico que también permiten escribir programas propios.
+
+Hay además [herramientas y lenguajes especializados](RESEARCH.md#es-ai) para describir diseños de investigación e interacciones sociales. El paquete de R [DeclareDesign](https://declaredesign.org/r/declaredesign/) permite especificar en código el diseño de un estudio y evaluar mediante simulaciones con qué exactitud se podría estimar el efecto de interés bajo determinados supuestos. [SDML](https://cfpm.org/sdml/) es un lenguaje declarativo para modelar cómo interactúan varios agentes, cada uno según sus propias reglas.
+
+¿Por qué diseñar entonces un lenguaje pensando desde el principio en su uso por la IA? Queremos que sea posible comprobar qué datos y supuestos aportó el equipo de investigación y qué acciones autorizó. También queremos identificar qué decisiones tomó la IA, en qué se basó y qué hizo en la práctica.
+
 [Índice completo](INDEX.es.md) · [documents.tsv](documents.tsv)
 
 <a id="programa-de-investigación-metasociology--24"></a>
 
 ## Segunda línea de investigación de Metasociology
 
-Para diseñar wom, partimos de los vínculos entre supuestos y conclusiones que identificamos en la primera línea de investigación, wom-research. Quien deduce de la caída del número de sanciones que se cometieron menos faltas quizá dé por hecho que la gente sigue igual de dispuesta a reconocerlas.
+En la primera línea de investigación, wom-research, implementamos el mismo análisis en varios lenguajes y buscamos contraejemplos en los que cambiar un supuesto altere la conclusión. Al comparar las implementaciones y los contraejemplos, concretamos qué información debe registrar wom y en qué formato.
 
-Quienes investigan en psicología y sociología llevan años programando en Python y R y analizando datos con Stata y SPSS. También disponen de [herramientas y lenguajes especializados](RESEARCH.md#es-ai) para expresar en código el diseño de un estudio o simular interacciones sociales.
+Quien deduce de la caída del número de sanciones que se cometieron menos faltas quizá dé por hecho que la gente sigue igual de dispuesta a reconocerlas.
 
 Si una IA presenta el análisis anterior, ¿quién supuso que la gente seguía igual de dispuesta a reconocer sus faltas? Queremos que la IA y el equipo de investigación sigan las mismas reglas para vincular observaciones, supuestos y conclusiones. Así, las personas podrán ver quién introdujo cada supuesto y el programa podrá señalar qué conclusiones hay que revisar si se retira ese supuesto.
 
@@ -26,7 +32,7 @@ El nombre wom proviene de [*Widesider of Modernity*](https://github.com/Metasoci
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.es.md) · **wom** · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.es.md)
 
-[Registro de edición y revisión](RESEARCH.md#es-ai)
+[Registro de edición y revisión](RESEARCH.md#es-ai) · OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) · Alcance y terminología, edición y comprobación propia, revisión por separado, coordinación y verificación de la publicación
 
 ## Fundamentos de la decisión y alcance de la autorización
 

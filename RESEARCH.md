@@ -18,6 +18,10 @@ The researcher chose to design wom for AI use from the outset so that people cou
 
 **Revised introduction** · At the researcher’s request, the introduction relates the role of AI to existing research practices. Four OpenAI Codex Desktop sessions using `gpt-6.3-astra` (`ultra`) share the work. The adviser sets the scope and terminology, the editor revises and checks all five editions, a separate reviewer compares their meaning, sources and links, and the coordinator oversees the work and verifies publication.
 
+[Representation and the cost of verification](docs/design.md#en-expression) · Survey 01 illustrates the two design perspectives raised by the researcher. Four OpenAI Codex Desktop sessions using `gpt-6.3-astra` (`ultra`) divide the work. The adviser guides the design discussion, checks terminology and prior work, and advises on editing. The author writes and checks all five editions. A separate reviewer checks meaning, sources and links on the same revision. The coordinator manages the work and verifies the Git revision. Training, performance tests and human review of translations are outside this scope.
+
+[Rattle](https://github.com/anthropics/rattle) turns function contracts into proof obligations over the compiler’s intermediate representation. In [Blood](https://github.com/anomalyco/blood), `blood check` reuses results from earlier checks. Both use compilation. They illustrate how to specify what to verify and how to narrow the scope of rechecking, respectively. Neither establishes how wom would perform.
+
 <a id="en-research-design"></a>
 
 ### Why design a language for social science? · 2027-01-01
@@ -270,6 +274,10 @@ Python의 [Tisane](https://tisane-stats.org/about/home/)은 연구자가 변수 
 
 **첫 소개 보완** · 연구자의 요청에 따라 기존 연구 도구를 쓰는 맥락에서 AI와의 분업을 설명했다. OpenAI Codex Desktop `gpt-6.3-astra`(`ultra`)의 네 세션이 각각 범위·용어 정리, 다섯 언어 편집·자체 점검, 별도 검토(의미·출처·링크 대조), 조율·게시 검증을 맡는다.
 
+[표현과 검증 비용](docs/design.md#ko-expression) · 연구자가 제기한 두 설계 관점을 조사 01에 적용했다. OpenAI Codex Desktop `gpt-6.3-astra`(`ultra`) 네 세션의 분담은 방향·용어와 선행 자료 대조 및 편집 자문, 다섯 언어 저술·자체 점검, 동일 문안의 별도 검토(의미·출처·링크), 조율·Git 판본 검증이다. 실제 학습·성능 시험과 사람의 번역 감수는 이 범위에 포함되지 않는다.
+
+[Rattle](https://github.com/anthropics/rattle)은 함수의 계약을 컴파일러의 중간 표현에서 증명해야 할 조건으로 바꾼다. [Blood](https://github.com/anomalyco/blood)의 `blood check`는 변경 전 검사 결과를 재사용한다. 둘 다 컴파일을 사용한다. 각각 검증 대상을 정하는 방식과 다시 검사할 범위를 좁히는 방식의 선례이며, wom의 성능을 뒷받침하는 자료로 쓰지 않는다.
+
 <a id="ko-research-design"></a>
 
 ### 사회과학 연구를 위한 언어를 설계하는 이유 · 2027-01-01
@@ -519,6 +527,10 @@ Python の [Tisane](https://tisane-stats.org/about/home/) は、研究者が指�
 **初稿** · 研究者の意向に沿って、社会科学の既存の研究手法を踏まえ、AI が使う言語を設計する目的を明記した。OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）が5言語の文章を作成し、自己点検した。ここで述べたのは設計の目標であり、既存のツールとの性能比較や今回の文面の独立した査読は行っていない。
 
 **冒頭の説明の改訂** · 研究者の要望を受け、従来の研究手法に即して AI との分担を説明した。OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）の四つのセッションが、範囲と用語の整理、5言語の編集と自己点検、別担当による意味・出典・リンクの照合、全体の調整と公開時の確認をそれぞれ担う。
+
+[表現と検証の費用](docs/design.md#ja-expression) · 研究者が示した二つの設計の観点を調査01に適用した。OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）の四つのセッションが、方向性と用語の整理・先行資料の照合・編集助言、5言語での執筆と自己点検、同一版の意味・出典・リンクの別担当による照合、全体の調整と Git の版の確認をそれぞれ担う。実際の学習、性能試験、人による翻訳の監修は範囲に含めない。
+
+[Rattle](https://github.com/anthropics/rattle) は関数の契約をコンパイラの中間表現に対する証明義務に変換する。[Blood](https://github.com/anomalyco/blood) の `blood check` は変更前の検査結果を再利用する。どちらもコンパイルを用いる。前者は検証対象の定め方、後者は再検査の範囲を絞る方法の先例であり、wom の性能を示すものではない。
 
 <a id="ja-research-design"></a>
 
@@ -770,6 +782,10 @@ El investigador decidió diseñar wom pensando desde el principio en su uso por 
 
 **Revisión de la introducción** · A petición del investigador, la introducción sitúa el papel de la IA en las prácticas de investigación existentes. Cuatro sesiones de OpenAI Codex Desktop con `gpt-6.3-astra` (`ultra`) se reparten las tareas. Una delimita el alcance y precisa los términos, otra edita y comprueba las cinco versiones, una tercera coteja por separado el sentido, las fuentes y los enlaces, y la cuarta coordina el trabajo y verifica la publicación.
 
+[Representación y coste de la verificación](docs/design.md#es-expression) · La encuesta 01 ilustra las dos perspectivas de diseño planteadas por el investigador. Cuatro sesiones de OpenAI Codex Desktop con `gpt-6.3-astra` (`ultra`) se reparten el trabajo. Una orienta el diseño, contrasta términos y antecedentes y asesora en la edición. Otra redacta y comprueba las cinco versiones. Una tercera revisa por separado el significado, las fuentes y los enlaces de la misma versión. La cuarta coordina el trabajo y verifica la versión en Git. Quedan fuera el entrenamiento, las pruebas de rendimiento y la revisión humana de las traducciones.
+
+[Rattle](https://github.com/anthropics/rattle) convierte los contratos de las funciones en obligaciones de prueba sobre la representación intermedia del compilador. En [Blood](https://github.com/anomalyco/blood), `blood check` reutiliza resultados de comprobaciones anteriores. Ambos lenguajes usan compilación. Ilustran, respectivamente, cómo especificar qué se debe verificar y cómo acotar lo que hay que volver a comprobar. No permiten deducir el rendimiento de wom.
+
 <a id="es-research-design"></a>
 
 ### Por qué diseñar un lenguaje para la investigación en ciencias sociales · 2027-01-01
@@ -1019,6 +1035,10 @@ O pesquisador decidiu projetar wom desde o início para uso pela IA a fim de que
 **Redação inicial** · O pesquisador pediu que se explicasse a finalidade de uma linguagem pensada para uso pela IA no contexto das práticas atuais das ciências sociais. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) redigiu e conferiu as cinco versões. O texto apresenta um objetivo de projeto. Não houve comparação de desempenho nem revisão independente do novo texto.
 
 **Revisão da introdução** · A pedido do pesquisador, a introdução relaciona o papel da IA às práticas de pesquisa existentes. Quatro sessões do OpenAI Codex Desktop com `gpt-6.3-astra` (`ultra`) dividem as tarefas. Uma delimita o escopo e define os termos, outra edita e confere as cinco versões, a terceira compara em separado o sentido, as fontes e os links, e a quarta coordena o trabalho e verifica a publicação.
+
+[Representação e custo da verificação](docs/design.md#pt-br-expression) · O levantamento 01 ilustra as duas perspectivas de projeto apresentadas pelo pesquisador. Quatro sessões do OpenAI Codex Desktop com `gpt-6.3-astra` (`ultra`) dividem o trabalho. Uma orienta o projeto, confere a terminologia e os trabalhos anteriores e presta assessoria editorial. Outra redige e verifica as cinco versões. A terceira confere em separado o sentido, as fontes e os links da mesma versão. A quarta coordena o trabalho e verifica a versão no Git. Ficam de fora o treinamento, os testes de desempenho e a revisão humana das traduções.
+
+[Rattle](https://github.com/anthropics/rattle) transforma os contratos das funções em obrigações de prova sobre a representação intermediária do compilador. Em [Blood](https://github.com/anomalyco/blood), `blood check` reutiliza resultados de verificações anteriores. Ambas as linguagens usam compilação. A primeira exemplifica como definir o que verificar e a segunda, como limitar o que precisa ser verificado de novo. Esses exemplos não demonstram o desempenho de wom.
 
 <a id="pt-br-research-design"></a>
 

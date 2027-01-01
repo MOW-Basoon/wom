@@ -10,6 +10,8 @@ En las ciencias sociales, los investigadores escriben desde hace años código e
 
 Cuando la IA participa en estas investigaciones, también importa quién tomó cada decisión. Si se registran los datos y supuestos que aportó el equipo y las acciones que autorizó, se puede comprobar qué decisiones tomó la IA, en qué se basó y qué hizo en la práctica. Por eso diseñamos wom pensando desde el principio en su uso por la IA.
 
+Estudiamos a la vez qué necesitan expresar quienes investigan en ciencias sociales y qué formas de expresión puede aprender, combinar y corregir la IA con precisión y eficiencia. Incluso en un mismo análisis, la forma de escribirlo puede influir en los errores que comete la IA y en el coste computacional de corregirlos. [Diseño de un lenguaje que tenga en cuenta el aprendizaje y la inferencia de la IA](docs/design.md#es-expression)
+
 [Índice completo](INDEX.es.md) · [documents.tsv](documents.tsv)
 
 <a id="programa-de-investigación-metasociology--24"></a>

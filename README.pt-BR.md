@@ -10,6 +10,8 @@ Nas ciências sociais, há muito tempo os pesquisadores escrevem código em Pyth
 
 Quando a IA participa dessas pesquisas, também importa saber quem tomou cada decisão. Ao registrar os dados e as premissas que a equipe forneceu e as ações que autorizou, podemos verificar quais decisões a IA tomou, em que se baseou e o que fez de fato. Por isso, projetamos wom desde o início pensando no uso pela IA.
 
+Estudamos tanto o que cientistas sociais precisam expressar quanto as formas de expressão que a IA consegue aprender, combinar e corrigir com precisão e eficiência. Mesmo em uma única análise, a forma de escrevê-la pode influenciar os erros que a IA comete e o custo computacional de corrigi-los. [Como considerar a aprendizagem e a inferência da IA no projeto da linguagem](docs/design.md#pt-br-expression)
+
 [Índice completo](INDEX.pt-BR.md) · [documents.tsv](documents.tsv)
 
 <a id="programa-de-pesquisa-metasociology--24"></a>

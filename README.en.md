@@ -10,6 +10,8 @@ In the social sciences, researchers have long written analysis code in Python or
 
 When AI takes part in this work, it matters who made each judgment. A record of the data and assumptions researchers supplied and the actions they authorized lets people check which judgments the AI added, what evidence it used and what it actually did. That is why we are designing wom with AI in mind from the outset.
 
+We study what social scientists need to express and which forms of expression AI can learn, combine and revise accurately and efficiently. Even for the same analysis, the way it is written may affect where AI makes mistakes and how much computation it takes to correct them. [Designing a language with AI learning and inference in mind](docs/design.md#en-expression)
+
 [Full index](INDEX.md) · [documents.tsv](documents.tsv)
 
 <a id="metasociology-research-programme--24"></a>

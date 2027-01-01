@@ -12,7 +12,11 @@ wom は、社会科学の研究に使うために設計を進めているプロ�
 
 ## Metasociologyの第二の柱
 
-第一の柱である wom-research で見つけた仮定と結論の関係を、wom の設計に生かす。処罰の件数が減ったから実際の過ちも減ったという推論には、人が自分の過ちを認める確率は以前と同じだという仮定が隠れているかもしれない。この仮定を取り下げたら、その結論を引用した論文のうち、どれを読み直す必要があるだろうか。この問いが第三の柱、Black Box et al. につながる。
+第一の柱である wom-research で見つけた仮定と結論の関係を、wom の設計に生かす。処罰の件数が減ったから実際の過ちも減ったという推論には、人が自分の過ちを認める確率は以前と同じだという仮定が隠れているかもしれない。
+
+既存の言語でも処罰の件数を集計し、仮定をコードに残すことはできる。ただし、仮定の書き方が研究者ごとに違えば、推論を検証する人はまず、その研究での書き方を読み解く必要がある。そこで、どの観察と仮定からどの結論を導いたかを誰もが共通の方法で記述し、確かめられるように、社会科学の研究に特化した言語を設計している。
+
+人が過ちを認める確率は変わらないという仮定を取り下げたら、「過ちが減った」という結論を引用した論文のうち、どれを読み直す必要があるだろうか。この問いが第三の柱、Black Box et al. につながる。
 
 wom という名前は [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ja.md#name-and-scope) に由来する。
 
@@ -20,11 +24,11 @@ wom という名前は [*Widesider of Modernity*](https://github.com/Metasociolo
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ja.md) · **wom** · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ja.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ja.md)
 
-[編集・検討の記録](RESEARCH.md#ja-dec31-edit)
+[編集・検討の記録](RESEARCH.md#ja-research-design)
 
 ## 判断の根拠と委ねられた権限
 
-AIが出した結論を検討するには、どのような資料と仮定に基づいているのかを知る必要がある。AIがその結論に沿って行動しようとするときは、誰がどこまで任せたのかも別に確かめる必要がある。
+AIに研究を任せるときにも、同じように根拠を確かめる必要がある。AIが出した結論を検討するには、どのような資料と仮定に基づいているのかを知る必要がある。AIがその結論に沿って行動しようとするときは、誰がどこまで任せたのかも別に確かめる必要がある。
 
 - [設計思想](docs/philosophy/README.ja.md)
 - **事例集** · [LLM提供者が定めたシステム指示の回避を試みた事例](cases/README.ja.md)

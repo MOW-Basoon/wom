@@ -12,7 +12,11 @@ Estamos projetando wom, uma linguagem de programação para a pesquisa em ciênc
 
 ## Segunda linha de pesquisa da Metasociology
 
-Para projetar wom, partimos das relações entre premissas e conclusões que identificamos na primeira linha de pesquisa, wom-research. Quem deduz da queda no número de punições que houve menos faltas talvez suponha que as pessoas continuem tão dispostas quanto antes a admiti-las. Se abandonarmos essa premissa, quais dos artigos que citam essa conclusão precisamos reler? Essa pergunta nos leva à terceira linha, Black Box et al.
+Para projetar wom, partimos das relações entre premissas e conclusões que identificamos na primeira linha de pesquisa, wom-research. Quem deduz da queda no número de punições que houve menos faltas talvez suponha que as pessoas continuem tão dispostas quanto antes a admiti-las.
+
+As linguagens atuais permitem contar as punições e registrar as premissas no código. Se cada pesquisador faz isso à sua maneira, quem revisa o raciocínio precisa primeiro entender as convenções de cada estudo. Por isso, queremos que uma linguagem voltada para as ciências sociais ofereça uma forma comum de registrar e verificar como cada conclusão decorre das observações e das premissas.
+
+Se já não podemos supor que as pessoas estão tão dispostas quanto antes a admitir suas faltas, quais dos artigos que citam a conclusão de que houve menos faltas precisamos reler? Essa pergunta nos leva à terceira linha, Black Box et al.
 
 O nome wom vem de [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.pt-BR.md#name-and-scope).
 
@@ -20,11 +24,11 @@ O nome wom vem de [*Widesider of Modernity*](https://github.com/Metasociology/wo
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.pt-BR.md) · **wom** · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.pt-BR.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.pt-BR.md)
 
-[Registro de edição e revisão](RESEARCH.md#pt-br-dec31-edit)
+[Registro de edição e revisão](RESEARCH.md#pt-br-research-design)
 
 ## Fundamentos da decisão e limites da autorização
 
-Para avaliar a conclusão de uma IA, precisamos saber em quais dados e pressupostos ela se baseou. Se a IA for agir com base nessa conclusão, também precisamos verificar quem a autorizou e o que ela tem permissão para fazer.
+Quando encarregamos uma IA de fazer a pesquisa, também precisamos conhecer esses fundamentos. Para avaliar a conclusão de uma IA, precisamos saber em quais dados e pressupostos ela se baseou. Se a IA for agir com base nessa conclusão, também precisamos verificar quem a autorizou e o que ela tem permissão para fazer.
 
 - [Filosofia de projeto](docs/philosophy/README.pt-BR.md)
 - **Coletânea de casos** · [Tentativas de contornar as instruções de sistema dos provedores de modelos de linguagem](cases/README.pt-BR.md)

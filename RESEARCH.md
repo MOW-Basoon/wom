@@ -6,6 +6,16 @@
 
 ## English · Research record
 
+<a id="en-research-design"></a>
+
+### Why design a language for social science? · 2027-01-01
+
+In the [survey example](docs/design.md#en), a respondent who named no one reported zero nominations. If the analyst also enters zero for someone who did not respond, that second zero is the analyst’s choice. We want to be able to identify which conclusions relied on it if the analyst reverses that choice.
+
+Other languages can record this distinction. The [comparison in our first line of research](https://github.com/Metasociology/wom-research/blob/main/examples/nine-languages/README.md#design) helps us decide what the language should support so that researchers can preserve such distinctions without inventing a new way to record them for each study. Reducing verification time is a [design goal](docs/philosophy/README.md#verification-time). We have yet to measure the effect.
+
+The researcher explained how the two lines of research fit together and why reducing the time needed for verification matters. Anthropic Claude Code `claude-fable-5-2` (`medium`, as reported by the researcher) identified gaps in the previous public text. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) checked the research record and examples, wrote the five editions and reviewed its own work. The new text has had no independent review or native-speaker editing.
+
 <a id="en-delegation"></a>
 
 ### [Verification and delegated authority](docs/philosophy/README.md) · 2027-01-01
@@ -236,6 +246,16 @@ Reviewed the underlying experiments and summaries and independently recalculated
 
 ## 한국어 · 연구 기록
 
+<a id="ko-research-design"></a>
+
+### 사회과학 연구를 위한 언어를 설계하는 이유 · 2027-01-01
+
+[설계안](docs/design.md#ko)에 나오는 설문에서 한 사람은 아무도 지명하지 않았다고 답했고, 다른 한 사람은 응답하지 않았다. 분석표에 둘 다 0으로 적었다면 첫 번째 0은 응답에서 나왔고 두 번째 0은 연구자가 채워 넣었다. 무응답을 0으로 처리한다는 가정을 거둘 때는 두 번째 0에 기댄 결론을 찾을 수 있어야 한다.
+
+다른 언어로도 이 구별을 기록할 수 있다. [첫 번째 갈래의 구현 비교](https://github.com/Metasociology/wom-research/blob/main/examples/nine-languages/README.ko.md#design)를 바탕으로, 연구자가 매번 기록 방식을 새로 만들지 않아도 이런 차이를 보존하려면 언어가 무엇을 지원해야 할지 검토한다. [설계 철학](docs/philosophy/README.ko.md#verification-time)에서 설명한 검증 시간 단축은 목표이며 아직 그 효과를 측정하지 않았다.
+
+연구자가 두 갈래의 관계와 검증에 드는 시간을 줄이려는 목적을 설명했다. Anthropic Claude Code `claude-fable-5-2`(`medium`, 연구자 제공 정보)가 이전 공개본을 읽고 설명이 빠진 곳을 지적했다. OpenAI Codex Desktop `gpt-6.3-astra`(`ultra`)가 연구 기록과 사례를 대조하고 다섯 언어로 문안을 작성해 자체 점검했다. 이번 문안은 별도의 독립 검토나 원어민 감수를 받지 않았다.
+
 <a id="ko-delegation"></a>
 
 ### [판단의 근거와 위임의 범위](docs/philosophy/README.ko.md) · 2027-01-01
@@ -463,6 +483,16 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 <a name="ja"></a>
 
 ## 日本語 · 研究記録
+
+<a id="ja-research-design"></a>
+
+### 社会科学の研究に特化した言語を設計する理由 · 2027-01-01
+
+[設計案](docs/design.md#ja)の調査で、誰も指名しなかったと答えた人の指名数は0だ。無回答の人の指名数も分析で0とした場合、後者の0は研究者が補った値だ。その処理を取り消したときに、後者の0に依存していた結論を特定できるようにしたい。
+
+既存の言語でもこの区別は記録できる。研究ごとに記録の仕方を一から考えなくてもこうした違いを残せるように、言語自体に何が必要かを[第一の柱での実装比較](https://github.com/Metasociology/wom-research/blob/main/examples/nine-languages/README.ja.md#design)から探っている。検証時間の短縮は[設計上の目標](docs/philosophy/README.ja.md#verification-time)であり、効果はまだ測定していない。
+
+研究者は、二つの柱がどうつながるか、検証にかかる時間をなぜ短縮したいのかを説明した。Anthropic Claude Code `claude-fable-5-2`（`medium`、研究者の申告による）が以前の公開版で説明が足りない箇所を指摘した。OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）が研究記録と事例を照合し、5言語の原稿を作成して自ら点検した。今回の原稿は独立した査読や母語話者による校閲を受けていない。
 
 <a id="ja-delegation"></a>
 
@@ -692,6 +722,16 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 ## Español · Registro de investigación
 
+<a id="es-research-design"></a>
+
+### Por qué diseñar un lenguaje para la investigación en ciencias sociales · 2027-01-01
+
+En la [encuesta de ejemplo](docs/design.md#es), si alguien responde que no nombró a nadie, el número de personas que nombró es cero. Si se asigna también un cero a quien no respondió, ese segundo valor lo ha introducido quien analiza los datos. Al deshacer esa operación, queremos poder identificar las conclusiones que dependían del segundo cero.
+
+Otros lenguajes permiten registrar esta diferencia. La [comparación de la primera línea de investigación](https://github.com/Metasociology/wom-research/blob/main/examples/nine-languages/README.es.md#design) nos ayuda a determinar qué debe ofrecer el lenguaje para conservar estas distinciones sin tener que idear una forma de registrarlas en cada estudio. Reducir el tiempo de verificación es un [objetivo de diseño](docs/philosophy/README.es.md#verification-time). Aún no hemos medido el efecto.
+
+El investigador explicó cómo se relacionan las dos líneas de investigación y por qué se busca reducir el tiempo de verificación. Anthropic Claude Code `claude-fable-5-2` (`medium`, según el investigador) señaló lagunas en la versión pública anterior. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) contrastó los ejemplos con el registro de investigación y redactó y revisó las cinco versiones. El nuevo texto no ha pasado por una revisión independiente ni por una corrección de hablantes nativos.
+
 <a id="es-delegation"></a>
 
 ### [Fundamentos de la decisión y alcance de la autorización](docs/philosophy/README.es.md) · 2027-01-01
@@ -919,6 +959,16 @@ Revisó los experimentos y resúmenes originales y recalculó por separado los r
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
+
+<a id="pt-br-research-design"></a>
+
+### Por que projetar uma linguagem para a pesquisa em ciências sociais · 2027-01-01
+
+Na [pesquisa usada como exemplo](docs/design.md#pt-br), quem responde que não indicou ninguém fez zero indicações. Se o pesquisador também atribuir zero a quem não respondeu, esse segundo valor terá sido introduzido por ele. Ao desfazer essa escolha, queremos poder identificar quais conclusões dependiam do segundo zero.
+
+Outras linguagens permitem registrar essa diferença. A [comparação na primeira linha de pesquisa](https://github.com/Metasociology/wom-research/blob/main/examples/nine-languages/README.pt-BR.md#design) nos ajuda a identificar o que a linguagem precisa oferecer para preservar essas distinções sem que seja preciso criar uma forma de registrá-las a cada estudo. Reduzir o tempo de verificação é um [objetivo do projeto](docs/philosophy/README.pt-BR.md#verification-time). Ainda não medimos esse efeito.
+
+O pesquisador explicou como as duas linhas de pesquisa se relacionam e por que é importante reduzir o tempo de verificação. O Anthropic Claude Code `claude-fable-5-2` (`medium`, segundo o pesquisador) apontou lacunas na versão pública anterior. O OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) conferiu os exemplos e os registros da pesquisa, redigiu as cinco versões e fez a própria revisão. O novo texto ainda não passou por revisão independente nem por revisão de falantes nativos.
 
 <a id="pt-br-delegation"></a>
 

@@ -16,6 +16,12 @@ Si en el primer período hubo 100 infracciones, se sancionó el 40 %. En el segu
 
 Si retiramos el supuesto de que se sancionó la misma proporción de infracciones, los recuentos siguen en pie. Lo que debemos revisar es la conclusión de que las infracciones se redujeron a la mitad. Queremos que una IA pueda expresar en wom qué observó, cómo midió cada concepto y en qué supuestos y cálculos basa su conclusión. Así, otra persona podrá cambiar un supuesto y buscar un contraejemplo en los mismos datos.
 
+<a id="verification-time"></a>
+
+Supongamos que una IA analiza los registros de sanciones de muchas regiones. Para saber en cuáles dio por hecho que la proporción de infracciones sancionadas se mantuvo constante, quizá haya que leer los análisis uno por uno. Si desde el principio se vincula cada conclusión con los supuestos en que se apoya, el ordenador podrá señalar qué conclusiones hay que revisar al retirar uno de ellos.
+
+El ordenador se encargaría de repetir los cálculos y localizar las conclusiones afectadas. Las personas podrían examinar los datos de cada región y evaluar si en verdad se mantuvo la proporción de infracciones sancionadas. Así queremos reducir el tiempo que lleva verificar las explicaciones de la IA.
+
 Reproducir ese argumento no demuestra que el modelo siguiera internamente los mismos pasos. La fidelidad de los datos a la realidad y el valor que atribuimos a los resultados requieren juicios propios.
 
 ## De «¡Izquierda, ar!» al ordenador humano de *El problema de los tres cuerpos*
@@ -40,7 +46,7 @@ Creo que pronto reconoceremos a la IA como un actor social por derecho propio. C
 
 Para ello, me propongo estructurar tanto la entrada como la salida de la IA. En la entrada se indica quién encargó la tarea, en qué consiste y hasta dónde llega la autorización. En la salida se indica qué decidió la IA, en qué se basó y qué se propone hacer a partir de esa decisión.
 
-Volvamos al ejemplo anterior. Supongamos que solo encargamos a la IA analizar los registros de sanciones. A partir del análisis, la IA podría recomendar que se cambiaran los criterios para imponer sanciones. ¿Qué ocurriría si el siguiente programa recibiera esa recomendación como entrada y la interpretara como una orden de cambiar los criterios?
+Volvamos al ejemplo anterior. Supongamos que solo encargamos a la IA analizar los registros de sanciones. A partir del análisis, la IA podría recomendar que se cambiaran los criterios para imponer sanciones. ¿Qué ocurriría si el siguiente programa interpretara esa recomendación como una voz de mando para cambiar los criterios?
 
 El programa encargado de ejecutar el cambio debe cotejar la petición de la IA con lo que la persona autorizó. Si la autorización se limita al análisis, el programa debe dejar los criterios intactos. Lo mismo ocurre si la persona había autorizado el cambio y después revocó el permiso. Tanto si alguien engañó a la IA a propósito como si hubo un malentendido involuntario, el formato de la petición no basta para autorizar su ejecución.
 

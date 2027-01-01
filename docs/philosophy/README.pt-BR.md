@@ -16,6 +16,12 @@ Se houve 100 infrações no primeiro período, 40% delas foram punidas. No segun
 
 Se retirarmos a hipótese de que a proporção de infrações punidas se manteve, a contagem das punições continua válida. Precisamos rever a conclusão de que as infrações caíram pela metade. Queremos que a IA registre em wom o que observou, como mediu cada conceito e em quais premissas e cálculos baseia a conclusão. Assim, outra pessoa pode alterar uma premissa e procurar um contraexemplo nos mesmos dados.
 
+<a id="verification-time"></a>
+
+Suponha que uma IA analise os registros de punição de várias regiões. Para descobrir em quais delas a IA supôs que a proporção de infrações punidas se manteve constante, talvez seja preciso ler cada análise. Se cada conclusão estiver ligada desde o início às premissas em que se apoia, o computador poderá indicar quais conclusões precisam ser revistas quando uma premissa for retirada.
+
+O computador ficaria encarregado de refazer os cálculos e localizar as conclusões afetadas. Caberia às pessoas examinar os dados de cada região e avaliar se a proporção de infrações punidas de fato se manteve estável. É assim que pretendemos reduzir o tempo necessário para verificar as explicações da IA.
+
 Reproduzir esse argumento não demonstra que o modelo tenha seguido internamente os mesmos passos. Ainda cabe avaliar em que medida os dados representam a realidade e quais resultados consideramos desejáveis.
 
 ## De “Esquerda, volver!” ao computador humano de *O problema dos três corpos*
@@ -40,7 +46,7 @@ Acredito que em breve vamos reconhecer a IA como um ator social. Quanto mais aut
 
 Para isso, a ideia é estruturar tanto a entrada quanto a saída da IA. A entrada registra quem pediu a tarefa, em que ela consiste e até onde vai a autorização. A saída registra a decisão da IA, os fundamentos que ela apresenta para essa decisão e o que pretende fazer a partir dela.
 
-Voltemos ao exemplo anterior. Suponha que uma pessoa tenha pedido à IA apenas uma análise dos registros de punição. Com base na análise, a IA pode recomendar uma mudança nos critérios de punição. O que acontece se o programa seguinte receber essa recomendação como entrada e entendê-la como uma ordem para mudar os critérios?
+Voltemos ao exemplo anterior. Suponha que uma pessoa tenha pedido à IA apenas uma análise dos registros de punição. Com base na análise, a IA pode recomendar uma mudança nos critérios de punição. O que acontece se o programa seguinte receber essa recomendação como entrada e a interpretar como uma voz de comando para mudar os critérios?
 
 O programa responsável pela execução precisa comparar o pedido da IA com o que a pessoa de fato autorizou. Se a autorização se limita à análise, o programa deve manter os critérios em vigor. O mesmo vale se a pessoa autorizou a mudança e depois revogou a autorização. Tanto nos casos de engano involuntário quanto naqueles em que alguém induz a IA ao erro de propósito, o formato do pedido por si só não basta para autorizar a execução.
 

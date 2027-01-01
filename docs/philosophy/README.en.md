@@ -16,6 +16,12 @@ If there were 100 offenses in the first period, 40% were punished. In the second
 
 Withdraw the assumption that the proportion punished stayed constant and the counts still stand. What needs another look is the conclusion that offenses fell by half. We want an AI to use wom to state what it observed, how it measured each concept and which assumptions and calculations support its conclusion. Someone else could then change an assumption and look for a counterexample in the same data.
 
+<a id="verification-time"></a>
+
+Suppose an AI analyzes punishment records for many regions. To find out where it assumed that the proportion of offenses punished stayed constant, a reviewer might have to read every analysis. If each conclusion is linked to the assumptions behind it from the start, a computer could flag the conclusions to revisit when we withdraw one of those assumptions.
+
+The computer could repeat the calculations and trace the affected conclusions. The reviewer could then examine the evidence from each region to judge whether the proportion really did stay constant. This is how we hope to reduce the time people need to check the explanations AI produces.
+
 Reproducing that argument cannot establish that the model arrived at its answer by the same route. How well the data represent the world and what outcomes we value remain separate questions.
 
 ## From “Left, face!” to the human computer in *The Three-Body Problem*
@@ -40,7 +46,7 @@ I expect that we will soon recognize AI as an actor in society in its own right.
 
 That means giving both the input and the output of an AI a structure. The input records who assigned the task, what it was and how far the authorization extended. The output records the AI’s judgment, the grounds it gives for that judgment and the action it proposes to take.
 
-Suppose the only task we assigned in the earlier example was to analyze punishment records. The AI might recommend changing the criteria for punishment. What happens if the next program receives that recommendation as input and takes it as an order to change the criteria?
+Suppose the only task we assigned in the earlier example was to analyze punishment records. The AI might recommend changing the criteria for punishment. What happens if the next program mistakes that recommendation for a drill command to change the criteria?
 
 The program that would carry out the change must check the AI’s request against what a person actually authorized. If the authorization covers analysis alone, the program must leave the criteria in place. The same applies if permission to change them has since been withdrawn. Whether someone deliberately misled the AI or a misunderstanding arose that no one intended, the format of the request alone cannot establish permission.
 

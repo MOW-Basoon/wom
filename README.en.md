@@ -12,7 +12,11 @@ We are designing wom, a programming language for social science research. We wan
 
 ## Metasociology · Second line of research
 
-The links between assumptions and conclusions we uncover in wom-research, our first line of research, guide the design of wom. Consider the inference that fewer punishments mean fewer offenses. It may rest on the assumption that people are as likely as before to admit fault. If we drop that assumption, which papers citing the conclusion need another look? That question leads to our third line of research, Black Box et al.
+The links between assumptions and conclusions we uncover in wom-research, our first line of research, guide the design of wom. Consider the inference that fewer punishments mean fewer offenses. It may rest on the assumption that people are as likely as before to admit fault.
+
+Existing languages let us count punishments and record assumptions in code. If every researcher does this differently, reviewers have to learn each study’s conventions before they can check the argument. We are designing a language specifically for social science so that researchers can use a common form to record and check how each conclusion follows from observations and assumptions.
+
+Suppose we can no longer assume that people are as likely as before to admit fault. Which papers that cite the finding of fewer offenses should we revisit? That question leads to our third line of research, Black Box et al.
 
 The name wom comes from [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md#name-and-scope).
 
@@ -20,11 +24,11 @@ The name wom comes from [*Widesider of Modernity*](https://github.com/Metasociol
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.md) · **wom** · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.md)
 
-[Editorial and review record](RESEARCH.md#en-dec31-edit)
+[Editorial and review record](RESEARCH.md#en-research-design)
 
 ## Verification and delegated authority
 
-To check an AI’s conclusion, we need to know what evidence and assumptions it relied on. Before it acts on that conclusion, we also need to know who authorized it to do what.
+We need the same evidence when we ask AI to do the research. To check an AI’s conclusion, we need to know what evidence and assumptions it relied on. Before it acts on that conclusion, we also need to know who authorized it to do what.
 
 - [Design philosophy](docs/philosophy/README.md)
 - **Case collection** · [Attempts to bypass LLM providers’ system instructions](cases/README.md)

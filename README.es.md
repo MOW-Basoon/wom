@@ -12,7 +12,11 @@ Estamos diseñando wom, un lenguaje de programación para la investigación en c
 
 ## Segunda línea de investigación de Metasociology
 
-Para diseñar wom, partimos de los vínculos entre supuestos y conclusiones que identificamos en la primera línea de investigación, wom-research. Quien deduce de la caída del número de sanciones que se cometieron menos faltas quizá dé por hecho que la gente sigue igual de dispuesta a reconocerlas. Si retiramos ese supuesto, ¿cuáles de los artículos que citan esa conclusión debemos releer? Esta pregunta nos lleva a la tercera línea, Black Box et al.
+Para diseñar wom, partimos de los vínculos entre supuestos y conclusiones que identificamos en la primera línea de investigación, wom-research. Quien deduce de la caída del número de sanciones que se cometieron menos faltas quizá dé por hecho que la gente sigue igual de dispuesta a reconocerlas.
+
+Con los lenguajes actuales podemos contar las sanciones y dejar constancia de los supuestos en el código. Si cada investigador lo hace a su manera, quien revisa el razonamiento tiene que descifrar primero las convenciones de cada estudio. Por eso queremos que un lenguaje diseñado para las ciencias sociales ofrezca una forma común de expresar y comprobar cómo se llega a cada conclusión a partir de las observaciones y los supuestos.
+
+Si ya no podemos suponer que la gente está igual de dispuesta a reconocer sus faltas, ¿qué artículos debemos releer entre los que citan la conclusión de que se cometieron menos faltas? Esta pregunta nos lleva a la tercera línea, Black Box et al.
 
 El nombre wom proviene de [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.es.md#name-and-scope).
 
@@ -20,11 +24,11 @@ El nombre wom proviene de [*Widesider of Modernity*](https://github.com/Metasoci
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.es.md) · **wom** · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.es.md)
 
-[Registro de edición y revisión](RESEARCH.md#es-dec31-edit)
+[Registro de edición y revisión](RESEARCH.md#es-research-design)
 
 ## Fundamentos de la decisión y alcance de la autorización
 
-Para evaluar la conclusión de una IA, necesitamos saber en qué datos y supuestos se basó. Si la IA va a actuar a partir de esa conclusión, también debemos comprobar quién la autorizó y para qué.
+Cuando encargamos una investigación a una IA, seguimos necesitando esos fundamentos. Para evaluar la conclusión de una IA, necesitamos saber en qué datos y supuestos se basó. Si la IA va a actuar a partir de esa conclusión, también debemos comprobar quién la autorizó y para qué.
 
 - [Filosofía de diseño](docs/philosophy/README.es.md)
 - **Colección de casos** · [Intentos de eludir las instrucciones del sistema de los proveedores de modelos de lenguaje](cases/README.es.md)

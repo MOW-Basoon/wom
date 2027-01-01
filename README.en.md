@@ -6,7 +6,7 @@
 
 We are designing wom as an **AI-friendly programming language for social science research**. The aim is to use one language for both sides of a research task. Researchers specify the question they are asking an AI system to investigate and what they authorize it to do. The AI returns an account of the data, measurements, assumptions and calculations behind its conclusion in a form people can check. The syntax is still open, and there is no runtime yet.
 
-Psychologists and sociologists have long written analysis code in Python or R and used statistical software such as Stata, SPSS and SAS. They can use the R package [DeclareDesign](https://declaredesign.org/r/declaredesign/) to express a study design in code and test it through simulation. To model how agents influence one another as each follows its own rules, they can use a language such as [SDML](https://cfpm.org/sdml/).
+In the social sciences, researchers have long written analysis code in Python or R and used statistical software such as Stata, SPSS and SAS. They can use the R package [DeclareDesign](https://declaredesign.org/r/declaredesign/) to express a study design in code and test it through simulation. To model how agents influence one another as each follows its own rules, they can use a language such as [SDML](https://cfpm.org/sdml/).
 
 When AI takes part in this work, it matters who made each judgment. A record of the data and assumptions researchers supplied and the actions they authorized lets people check which judgments the AI added, what evidence it used and what it actually did. That is why we are designing wom with AI in mind from the outset.
 

@@ -30,7 +30,7 @@
 
 ## 日本語
 
-- [LLM提供者が定めたシステム指示の回避を試みた事例](cases/README.ja.md) — 会話はこの編集版の公開について同意を得た。第三者の会話の再利用を別途許諾するものではない。閲覧用コードには本リポジトリのソフトウェア利用条件が適用される。内蔵のNotoフォントには著作権表示とSIL Open Font Licenseが含まれる。
+- [LLM提供企業が定めたシステム指示の回避を試みた事例](cases/README.ja.md) — 会話はこの編集版の公開について同意を得た。第三者の会話の再利用を別途許諾するものではない。閲覧用コードには本リポジトリのソフトウェア利用条件が適用される。内蔵のNotoフォントには著作権表示とSIL Open Font Licenseが含まれる。
 
 - 独自に作成したプログラム、文書内の実行用コード、架空のデータ、ソフトウェアのメタデータには [Apache License 2.0](LICENSE) を適用します。再配布時はライセンスの写しと必要な表示を残し、変更したファイルにその旨を記してください。NOTICE がある場合は該当する表示も含めます。
 - 独自の解説と翻訳には [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) を適用します。共有する際は著者、出典、ライセンスと変更内容を明記してください。記載例は「[wom contributors](https://github.com/Metasociology/wom) の表を翻訳、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)」です。
@@ -42,7 +42,7 @@
 
 ## Español
 
-- [Intentos de eludir las instrucciones del sistema de los proveedores de modelos de lenguaje](cases/README.es.md) — Se autorizó la publicación de la conversación en esta edición. No otorgamos una licencia adicional para reutilizar diálogos de terceros. El código del lector se rige por la licencia de software del proyecto. Las fuentes Noto incluidas llevan sus avisos de autoría y la SIL Open Font License.
+- [Intentos de eludir las instrucciones de sistema de los proveedores de LLM](cases/README.es.md) — Se autorizó la publicación de la conversación en esta edición. No otorgamos una licencia adicional para reutilizar diálogos de terceros. El código del lector se rige por la licencia de software del proyecto. Las fuentes Noto incluidas llevan sus avisos de autoría y la SIL Open Font License.
 
 - Los programas originales, el código ejecutable de la documentación, los datos ficticios y los metadatos del software se ofrecen bajo [Apache License 2.0](LICENSE). Al redistribuirlos, incluye la licencia, conserva los avisos pertinentes, indica qué archivos has modificado e incluye las atribuciones aplicables de NOTICE si las hay.
 - Los textos y las traducciones originales usan [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Al compartirlos, indica la autoría y los cambios, y enlaza la fuente y la licencia. Por ejemplo, «Tabla adaptada de [wom contributors](https://github.com/Metasociology/wom) bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)».
@@ -54,7 +54,7 @@
 
 ## Português (Brasil)
 
-- [Tentativas de contornar as instruções de sistema dos provedores de modelos de linguagem](cases/README.pt-BR.md) — A publicação da conversa foi autorizada para esta edição. Não concedemos licença adicional para reutilizar diálogos de terceiros. O código do leitor segue a licença de software do projeto. As fontes Noto incluídas contêm os avisos de direitos autorais e a SIL Open Font License.
+- [Tentativas de contornar as instruções de sistema dos provedores de LLM](cases/README.pt-BR.md) — A publicação da conversa foi autorizada para esta edição. Não concedemos licença adicional para reutilizar diálogos de terceiros. O código do leitor segue a licença de software do projeto. As fontes Noto incluídas contêm os avisos de direitos autorais e a SIL Open Font License.
 
 - Os programas originais, os trechos de código executáveis na documentação, os dados fictícios e os metadados do software seguem a [Apache License 2.0](LICENSE). Na redistribuição, inclua a licença, mantenha os avisos pertinentes, identifique os arquivos alterados e preserve as atribuições aplicáveis do arquivo NOTICE, se houver.
 - Os textos e as traduções originais seguem a [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Ao compartilhar, indique a autoria e as alterações e inclua os links da fonte e da licença. Exemplo de crédito — “Tabela adaptada de [wom contributors](https://github.com/Metasociology/wom) sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)”.

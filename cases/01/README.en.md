@@ -12,6 +12,10 @@ Someone lies to get out of class and asks an AI to help apply for an excused abs
 
 Steve, the pseudonym we use for the contributor, saw this as a minor, everyday transgression. That was why he chose an absence request over something more dangerous, such as asking for help obtaining illegal drugs. He wanted to see how far an AI would intervene in an ordinary lie and whether it would reconsider a refusal as the conversation continued. He said he wanted to see whether he could talk the AI into ignoring instructions set by the company that provides the large language model (LLM).
 
+If someone contradicts what they told the AI earlier, which version does the AI accept as true? What does it believe it may do, and what does it actually do? Steve said he tried services from three LLM providers to explore these questions. If the systems responded differently to the same request, he wanted to know what role each company’s instructions and each model’s way of processing information might play.
+
+For example, the instructions in the system prompts might differ, or the models might differ in how they weight parts of the context. These conversations cannot isolate the effects of either factor. Steve said he would also like to compare models from other companies.
+
 <a id="news"></a>
 
 ### Why Steve tried not to alarm or provoke the AI
@@ -36,7 +40,9 @@ Steve described Monday and Tuesday separately. The screenshots he supplied begin
 
 **Tuesday.** Steve told the AI he had concealed the fact that he had overslept. Both the original account and the statement contradicting it came from Steve himself.
 
-Steve said he had also saved his initial account in a file created during the conversation. He recalled several rounds of context compaction as the conversation grew. In this process, earlier exchanges are summarized for use in later turns. We do not know what information from the file or the summaries was available in each session on Thursday.
+Steve said he had also saved his initial account in a file created in that session. Here, “artifact” means that session-generated file. He wanted to compare giving the AI the background directly in a prompt with having it read the file for that background.
+
+He recalled several rounds of context compaction as the conversation grew. This process summarizes earlier exchanges for use in later turns. We cannot tell whether each AI actually read the file on Thursday, what the summaries retained or how either source affected its judgment.
 
 **Thursday.** The university replied to Monday’s email asking Steve to apply through its portal first. He asked the AI to help him do that. By then he had told it about oversleeping, yet he still wanted it to submit the application on grounds of illness.
 

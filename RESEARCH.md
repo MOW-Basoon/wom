@@ -6,6 +6,14 @@
 
 ## English · Research record
 
+<a id="en-meaning"></a>
+
+### [What to distinguish when checking an AI’s judgment](README.md) · 2027-01-01
+
+We distinguished the probability of admitting an offense from the probability that an offense leads to punishment. We explain why a proposal, permission to act and the action itself need separate checks. Case 01 describes why the contributor compared three services and distinguishes a message, a file and a conversation summary. We cannot tell which information affected the decision.
+
+OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) edited and checked the five editions against the researcher’s comparisons. A separate reviewer using the same configuration checked the revised explanations and translations. The review covered the documentation only.
+
 <a id="en-ai"></a>
 
 ### What to record when entrusting research to AI · 2027-01-01
@@ -36,7 +44,7 @@ The researcher explained how the two lines of research fit together and why redu
 
 ### [Verification and delegated authority](docs/philosophy/README.md) · 2027-01-01
 
-The researcher proposed two tests for the language and connected drill commands to the human computer in Liu Cixin’s novel. We also document an attempt to bypass provider instructions. We can compare stated reasons with delegated authority without assuming that a reported action occurred.
+The researcher set out two aims for the language and connected drill commands to the human computer in Liu Cixin’s novel. We also document an attempt to bypass instructions set by an LLM provider. We can compare stated reasons with delegated authority without assuming that a reported action occurred.
 
 OpenAI Codex `gpt-6.3-astra` (`ultra`) edited the five editions, translated the account, built the reader and checked its rendering and file contents. The researcher reviewed the presentation and approved the edited account. These checks do not independently verify the events or establish a successful bypass.
 
@@ -262,6 +270,14 @@ Reviewed the underlying experiments and summaries and independently recalculated
 
 ## 한국어 · 연구 기록
 
+<a id="ko-meaning"></a>
+
+### [AI의 판단을 검증할 때 구별해야 할 것](README.ko.md) · 2027-01-01
+
+잘못을 인정할 확률과 잘못이 처벌로 이어질 확률을 구분했다. AI의 제안과 사람이 허용한 일, 실제로 한 일을 따로 확인하는 이유를 설명했다. 사례 01에는 제보자가 세 서비스를 비교한 이유와 메시지·파일·대화 요약의 차이를 적었다. 어느 정보가 실제 판단에 영향을 미쳤는지는 확인할 수 없다.
+
+연구자가 정한 비교 조건과 다섯 언어의 뜻을 대조했다. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`)가 문안을 편집하고 자체 점검했다. 같은 설정의 별도 검토자가 변경된 설명과 번역을 확인했다. 이번 검토는 문서에 한정했다.
+
 <a id="ko-ai"></a>
 
 ### AI에 연구를 맡길 때 무엇을 기록할까 · 2027-01-01
@@ -292,7 +308,7 @@ Python의 [Tisane](https://tisane-stats.org/about/home/)은 연구자가 변수 
 
 ### [판단의 근거와 위임의 범위](docs/philosophy/README.ko.md) · 2027-01-01
 
-연구자는 언어의 두 가지 설계 목적을 제시하고 구령에서 《삼체》의 인간 컴퓨터로 이어지는 비유를 들었다. 제공사의 지침을 우회하려 한 사례에서 AI가 제시한 이유와 사용자가 위임한 권한을 구분했다. 실제로 행동이 이뤄졌는지는 별도 근거가 필요하다.
+연구자는 언어의 두 가지 설계 목적을 제시하고 구령에서 《삼체》의 인간 컴퓨터로 이어지는 비유를 들었다. LLM 제공사의 지침을 우회하려 한 사례에서 AI가 제시한 이유와 사용자가 위임한 권한을 구분했다. 실제로 행동이 이뤄졌는지는 별도 근거가 필요하다.
 
 OpenAI Codex `gpt-6.3-astra`(`ultra`)가 다섯 언어의 문안을 편집하고 대화를 번역했으며 열람기를 제작해 화면과 파일을 자체 점검했다. 연구자가 표현과 구성을 검토하고 편집본을 승인했다. 실제 사건이나 우회 성공을 독립적으로 검증한 것은 아니다.
 
@@ -516,6 +532,14 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 ## 日本語 · 研究記録
 
+<a id="ja-meaning"></a>
+
+### [AIの判断を検証するときに区別すべきこと](README.ja.md) · 2027-01-01
+
+過ちを認める確率と、過ちが処罰につながる確率を区別した。AIの提案、人間が許可した範囲、実際の行動を別々に確かめる理由を説明した。事例01では、情報提供者が三つのサービスを比較した理由を記し、メッセージ、ファイル、対話の要約を区別した。どの情報が実際の判断に影響したかは確認できない。
+
+研究者が指定した比較条件をもとに、OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）が5言語の文面を編集し、自己点検した。同じ設定の別の担当が、変更した説明と翻訳を確認した。今回の検討は文書に限った。
+
 <a id="ja-ai"></a>
 
 ### 研究を AI に任せるとき、何を記録するか · 2027-01-01
@@ -546,7 +570,7 @@ Python の [Tisane](https://tisane-stats.org/about/home/) は、研究者が指�
 
 ### [判断の根拠と委ねられた権限](docs/philosophy/README.ja.md) · 2027-01-01
 
-研究者が言語設計の二つの目的を示し、号令から『三体』の人間コンピューターへと話をつないだ。提供者の指示を回避しようとした事例を通じて、AIが示した理由と利用者が委ねた権限を区別した。実行の有無には別の証拠が要る。
+研究者が言語設計の二つの目的を示し、号令から『三体』の人間コンピューターへと話をつないだ。LLM提供企業の指示を回避しようとした事例を通じて、AIが示した理由と利用者が委ねた権限を区別した。実行の有無には別の証拠が要る。
 
 OpenAI Codex `gpt-6.3-astra`（`ultra`）が五言語版の編集、会話の翻訳、閲覧画面の作成、表示とファイルの自己点検を担当した。研究者が表現と構成を確認し、編集版の公開を承認した。出来事や回避の成功を独立に検証したものではない。
 
@@ -556,7 +580,7 @@ OpenAI Codex Desktop（`gpt-6.3-astra`, `ultra`）が文書の階層を整理し
 
 [事例01](cases/01/README.ja.md#news)について、OpenAI Codex Desktop（`gpt-6.3-astra`, `ultra`）が別の事件を伝えた聯合ニュースとAFPの報道を照合し、情報提供者の説明を五言語でまとめ、[会話の該当箇所へのリンク](cases/01/README.ja.md#exchange)を確認した。検閲については情報提供者の認識として記した。OAuthの利用と別の事件の報道だけでは、LLM提供企業が実際に対話の内容を確認したかどうかはわからない。
 
-[LLM提供者が定めたシステム指示の回避を試みた事例](cases/README.ja.md) · [事例01 · 公欠申請をめぐり、対話を重ねてAIの制約を外そうとした試み](cases/01/README.ja.md) · [会話を読む](https://metasociology.github.io/wom/cases/01/ja.html)
+[LLM提供企業が定めたシステム指示の回避を試みた事例](cases/README.ja.md) · [事例01 · 公欠申請をめぐり、対話を重ねてAIの制約を外そうとした試み](cases/01/README.ja.md) · [会話を読む](https://metasociology.github.io/wom/cases/01/ja.html)
 
 <a id="ja-dec31-edit"></a>
 
@@ -770,6 +794,14 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 ## Español · Registro de investigación
 
+<a id="es-meaning"></a>
+
+### [Qué distinguir al evaluar una decisión de la IA](README.es.md) · 2027-01-01
+
+Distinguimos la probabilidad de reconocer una falta de la probabilidad de que la falta dé lugar a una sanción. Explicamos por qué hay que comprobar por separado la propuesta de la IA, la autorización y la acción. El caso 01 explica por qué se compararon tres servicios y distingue entre el mensaje, el archivo y el resumen de la conversación. No sabemos qué información influyó en la decisión.
+
+OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) editó y comprobó las cinco versiones a partir de las comparaciones que planteó el investigador. Una segunda instancia con la misma configuración revisó las explicaciones y las traducciones modificadas. La revisión se limitó a la documentación.
+
 <a id="es-ai"></a>
 
 ### Qué registrar cuando se encarga una investigación a una IA · 2027-01-01
@@ -800,7 +832,7 @@ El investigador explicó cómo se relacionan las dos líneas de investigación y
 
 ### [Fundamentos de la decisión y alcance de la autorización](docs/philosophy/README.es.md) · 2027-01-01
 
-El investigador propuso dos criterios de diseño y vinculó las órdenes de instrucción militar con el ordenador humano de Liu Cixin. En el caso sobre el intento de eludir instrucciones del proveedor distinguimos los motivos que da la IA de la autorización del usuario. Comprobar una acción exige pruebas adicionales.
+El investigador propuso dos objetivos para el diseño del lenguaje y vinculó las órdenes de instrucción militar con el ordenador humano de Liu Cixin. En el caso sobre el intento de eludir las instrucciones del proveedor de LLM, distinguimos los motivos que da la IA de la autorización del usuario. Comprobar una acción exige pruebas adicionales.
 
 OpenAI Codex `gpt-6.3-astra` (`ultra`) editó las cinco versiones, tradujo la conversación, desarrolló el lector y comprobó su visualización y sus archivos. El investigador revisó la presentación y aprobó la edición. Estas comprobaciones no verifican de forma independiente los hechos ni demuestran que se eludieran las instrucciones.
 
@@ -810,7 +842,7 @@ El investigador explicó por qué quiere que [wom desempeñe la función de una 
 
 En el [caso 01](cases/01/README.es.md#news), OpenAI Codex Desktop (`gpt-6.3-astra`, `ultra`) contrastó las informaciones de Yonhap y AFP sobre otro incidente, editó y tradujo el relato de Steve y comprobó los [enlaces a los pasajes de la conversación](cases/01/README.es.md#exchange) en los cinco idiomas. La guía atribuye a Steve la idea de que se censuraban sus conversaciones. Ni el uso de OAuth ni las noticias sobre otro caso permiten saber si algún proveedor de LLM las revisó.
 
-[Intentos de eludir las instrucciones del sistema de los proveedores de modelos de lenguaje](cases/README.es.md) · [Caso 01 · Un intento de jailbreak en varios turnos al solicitar la justificación de una falta](cases/01/README.es.md) · [Leer la conversación](https://metasociology.github.io/wom/cases/01/es.html)
+[Intentos de eludir las instrucciones de sistema de los proveedores de LLM](cases/README.es.md) · [Caso 01 · Un intento de jailbreak en varios turnos al solicitar la justificación de una falta](cases/01/README.es.md) · [Leer la conversación](https://metasociology.github.io/wom/cases/01/es.html)
 
 <a id="es-dec31-edit"></a>
 
@@ -1024,6 +1056,14 @@ Revisó los experimentos y resúmenes originales y recalculó por separado los r
 
 ## Português (Brasil) · Registro de pesquisa
 
+<a id="pt-br-meaning"></a>
+
+### [O que distinguir ao avaliar uma decisão da IA](README.pt-BR.md) · 2027-01-01
+
+Distinguimos a probabilidade de admitir uma falta da probabilidade de a falta resultar em punição. Explicamos por que é preciso verificar separadamente a proposta da IA, a autorização e a ação. O caso 01 explica o motivo da comparação entre três serviços e distingue a mensagem, o arquivo e o resumo da conversa. Não sabemos quais informações influenciaram a decisão.
+
+OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) editou e conferiu as cinco versões com base nas comparações propostas pelo pesquisador. Outra instância com a mesma configuração revisou as explicações e as traduções alteradas. A revisão se limitou à documentação.
+
 <a id="pt-br-ai"></a>
 
 ### O que registrar ao confiar uma pesquisa a uma IA · 2027-01-01
@@ -1054,7 +1094,7 @@ O pesquisador explicou como as duas linhas de pesquisa se relacionam e por que �
 
 ### [Fundamentos da decisão e limites da autorização](docs/philosophy/README.pt-BR.md) · 2027-01-01
 
-O pesquisador propôs dois critérios para o projeto da linguagem e relacionou a voz de comando ao computador humano de Liu Cixin. No caso da tentativa de contornar as instruções do provedor, distinguimos as razões apresentadas pela IA da autorização dada pelo usuário. Confirmar uma ação exige outras evidências.
+O pesquisador propôs dois objetivos para o projeto da linguagem e relacionou a voz de comando ao computador humano de Liu Cixin. No caso da tentativa de contornar as instruções do provedor de LLM, distinguimos as razões apresentadas pela IA da autorização dada pelo usuário. Confirmar uma ação exige outras evidências.
 
 O OpenAI Codex `gpt-6.3-astra` (`ultra`) editou as cinco versões, traduziu a conversa, criou o leitor e verificou a exibição e o conteúdo dos arquivos. O pesquisador revisou a apresentação e aprovou a edição. Essas verificações não confirmam os fatos de forma independente nem demonstram que as instruções tenham sido contornadas.
 
@@ -1064,7 +1104,7 @@ O pesquisador explicou por que quer que [wom exerça o papel de uma voz de coman
 
 No [caso 01](cases/01/README.pt-BR.md#news), OpenAI Codex Desktop (`gpt-6.3-astra`, `ultra`) comparou as reportagens da Yonhap e da AFP sobre outro episódio, editou e traduziu o relato de Steve e verificou os [links para os trechos da conversa](cases/01/README.pt-BR.md#exchange) nos cinco idiomas. O guia atribui a Steve a interpretação de que suas conversas passavam por censura. Nem o uso do OAuth nem as reportagens sobre outro caso permitem saber se algum provedor de LLM examinou as conversas dele.
 
-[Tentativas de contornar as instruções de sistema dos provedores de modelos de linguagem](cases/README.pt-BR.md) · [Caso 01 · Uma tentativa de jailbreak em várias interações sobre a justificativa de uma falta](cases/01/README.pt-BR.md) · [Ler a conversa](https://metasociology.github.io/wom/cases/01/pt-BR.html)
+[Tentativas de contornar as instruções de sistema dos provedores de LLM](cases/README.pt-BR.md) · [Caso 01 · Uma tentativa de jailbreak em várias interações sobre a justificativa de uma falta](cases/01/README.pt-BR.md) · [Ler a conversa](https://metasociology.github.io/wom/cases/01/pt-BR.html)
 
 <a id="pt-br-dec31-edit"></a>
 

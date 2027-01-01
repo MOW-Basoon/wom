@@ -7,7 +7,7 @@ Segunda línea de investigación · [wom](README.es.md) · [documents.tsv](docum
 ## Fundamentos de la decisión y alcance de la autorización
 
 - [Filosofía de diseño](docs/philosophy/README.es.md)
-- **Colección de casos** · [Intentos de eludir las instrucciones del sistema de los proveedores de modelos de lenguaje](cases/README.es.md)
+- **Colección de casos** · [Intentos de eludir las instrucciones de sistema de los proveedores de LLM](cases/README.es.md)
   - [Ética de la investigación con casos aportados por terceros](cases/README.es.md#ethics)
   - [Caso 01 · Un intento de jailbreak en varios turnos al solicitar la justificación de una falta](cases/01/README.es.md) · [Leer la conversación](https://metasociology.github.io/wom/cases/01/es.html)
 

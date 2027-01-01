@@ -56,4 +56,4 @@ Decidí crear wom para que podamos verificar las conclusiones de la IA y decidir
 
 ---
 
-[Propuesta de diseño](../design.md#es) · [Intentos de eludir las instrucciones del sistema de los proveedores de modelos de lenguaje](../../cases/README.es.md) · [Registro de investigación](../../RESEARCH.md#es-delegation)
+[Propuesta de diseño](../design.md#es) · [Intentos de eludir las instrucciones de sistema de los proveedores de LLM](../../cases/README.es.md) · [Registro de investigación](../../RESEARCH.md#es-delegation)

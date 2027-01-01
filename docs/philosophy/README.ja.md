@@ -56,4 +56,4 @@ AIが導いた結論を人が検証し、その結論に基づいてAIがどこ�
 
 ---
 
-[設計案](../design.md#ja) · [LLM提供者が定めたシステム指示の回避を試みた事例](../../cases/README.ja.md) · [研究記録](../../RESEARCH.md#ja-delegation)
+[設計案](../design.md#ja) · [LLM提供企業が定めたシステム指示の回避を試みた事例](../../cases/README.ja.md) · [研究記録](../../RESEARCH.md#ja-delegation)

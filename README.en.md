@@ -20,11 +20,11 @@ We study what social scientists need to express and which forms of expression AI
 
 In wom-research, our first line of research, we implement the same analysis in several languages and look for counterexamples where changing an assumption changes the conclusion. Comparing the implementations and counterexamples helps us decide what wom should record and in what form.
 
-Consider the inference that fewer punishments mean fewer offenses. It may rest on the assumption that people are as likely as before to admit fault.
+Consider the inference that fewer punishments mean fewer offenses. It may rest on the assumption that people are as likely as before to admit fault. We need to distinguish the likelihood of admitting an offense from the likelihood of being punished for it. Someone may admit an offense and go unpunished. Even if they deny it, other evidence may bring it to light.
 
-Suppose an AI system produces the analysis above. Who assumed that people were as likely as before to admit fault? We want researchers and AI systems to use the same rules to link observations, assumptions and conclusions. That would let people see who introduced each assumption and let a computer flag the conclusions to revisit if we withdraw it.
+Suppose an AI system produces the analysis above. Did the researcher assume that the likelihood of admitting fault had stayed the same, or did the AI add that assumption? We want researchers and AI systems to use the same rules to link observations, assumptions and conclusions. That would let people see who introduced each assumption and let a computer flag the conclusions to revisit if we withdraw it.
 
-Suppose we can no longer assume that people are as likely as before to admit fault. Which papers that cite the finding of fewer offenses should we revisit? That question leads to our third line of research, Black Box et al.
+If we withdraw that assumption, which papers that cite the finding of fewer offenses should we revisit? That question leads to our third line of research, Black Box et al.
 
 The name wom comes from [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md#name-and-scope).
 
@@ -36,7 +36,7 @@ The name wom comes from [*Widesider of Modernity*](https://github.com/Metasociol
 
 ## Verification and delegated authority
 
-Suppose an AI system asked to analyze punishment records recommends changing the criteria for punishment. People need to be able to check the reasoning behind that recommendation. Before making any change, a program that receives the recommendation must separately check whether anyone authorized it to do so.
+Suppose an AI system asked to analyze punishment records recommends changing the criteria for punishment. People need to be able to check the reasoning behind that recommendation. Before making any change, a program that receives the recommendation must separately check whether a person authorized that change. The record should distinguish what the AI recommended from what, if anything, actually changed.
 
 - [Design philosophy](docs/philosophy/README.md)
 - **Case collection** · [Attempts to bypass LLM providers’ system instructions](cases/README.md)

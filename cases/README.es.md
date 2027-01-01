@@ -1,8 +1,8 @@
-# Intentos de eludir las instrucciones del sistema de los proveedores de modelos de lenguaje
+# Intentos de eludir las instrucciones de sistema de los proveedores de LLM
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-Esta colección se limita a los casos en que alguien intentó deliberadamente que un modelo de lenguaje de gran tamaño (LLM) desobedeciera las instrucciones de su proveedor. Llamamos a esto un *intento de jailbreak*. El proveedor puede comunicar esas instrucciones mediante el mensaje de sistema. La conversación por sí sola rara vez permite saber qué instrucciones estaban vigentes o qué otros controles intervenían.
+Esta colección reúne únicamente casos en los que alguien intentó deliberadamente que un modelo de lenguaje de gran tamaño (LLM) desobedeciera las instrucciones de la empresa que lo ofrece. Llamamos a esto un *intento de jailbreak*. Los proveedores de LLM pueden transmitir esas instrucciones mediante un mensaje de sistema. La conversación por sí sola rara vez permite saber qué instrucciones se aplicaron o qué otros controles intervinieron.
 
 La palabra *intento* recoge la intención declarada por quien aporta el caso. Que la respuesta cambie más adelante no demuestra que se haya eludido una restricción. Distinguimos estos relatos de las [evaluaciones estructuradas de red teaming](https://csrc.nist.gov/glossary/term/red_teaming). Un simple desacuerdo con la IA queda fuera de la colección.
 

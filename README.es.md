@@ -20,11 +20,11 @@ Estudiamos a la vez qué necesitan expresar quienes investigan en ciencias socia
 
 En la primera línea de investigación, wom-research, implementamos el mismo análisis en varios lenguajes y buscamos contraejemplos en los que cambiar un supuesto altere la conclusión. Al comparar las implementaciones y los contraejemplos, concretamos qué información debe registrar wom y en qué formato.
 
-Quien deduce de la caída del número de sanciones que se cometieron menos faltas quizá dé por hecho que la gente sigue igual de dispuesta a reconocerlas.
+Quien deduce de la caída del número de sanciones que se cometieron menos faltas quizá suponga que la probabilidad de reconocer una falta sigue siendo la misma. Conviene distinguir esa probabilidad de la de recibir una sanción por la falta. Una persona puede reconocerla sin recibir una sanción. Aunque la niegue, otras pruebas pueden sacarla a la luz.
 
-Si una IA presenta el análisis anterior, ¿quién supuso que la gente seguía igual de dispuesta a reconocer sus faltas? Queremos que la IA y el equipo de investigación sigan las mismas reglas para vincular observaciones, supuestos y conclusiones. Así, las personas podrán ver quién introdujo cada supuesto y el programa podrá señalar qué conclusiones hay que revisar si se retira ese supuesto.
+Si una IA presenta el análisis anterior, ¿fue el equipo de investigación o la IA quien supuso que la probabilidad de reconocer una falta no había cambiado? Queremos que la IA y el equipo de investigación sigan las mismas reglas para vincular observaciones, supuestos y conclusiones. Así, las personas podrán ver quién introdujo cada supuesto y el programa podrá señalar qué conclusiones hay que revisar si se retira ese supuesto.
 
-Si ya no podemos suponer que la gente está igual de dispuesta a reconocer sus faltas, ¿qué artículos debemos releer entre los que citan la conclusión de que se cometieron menos faltas? Esta pregunta nos lleva a la tercera línea, Black Box et al.
+Si retiramos ese supuesto, ¿qué artículos debemos releer entre los que citan la conclusión de que se cometieron menos faltas? Esta pregunta nos lleva a la tercera línea, Black Box et al.
 
 El nombre wom proviene de [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.es.md#name-and-scope).
 
@@ -36,10 +36,10 @@ El nombre wom proviene de [*Widesider of Modernity*](https://github.com/Metasoci
 
 ## Fundamentos de la decisión y alcance de la autorización
 
-Supongamos que una IA recibe el encargo de analizar registros de sanciones y propone cambiar los criterios para sancionar. Las personas deben poder examinar los fundamentos de la propuesta. Antes de aplicar el cambio, el programa que la recibe debe comprobar por separado si se le ha dado autorización para hacerlo.
+Supongamos que una IA recibe el encargo de analizar registros de sanciones y propone cambiar los criterios para sancionar. Las personas deben poder examinar los fundamentos de la propuesta. Antes de aplicar el cambio, el programa que la recibe debe comprobar si una persona autorizó ese cambio. Debe quedar constancia por separado de lo que la IA propuso y de si los criterios cambiaron en la práctica.
 
 - [Filosofía de diseño](docs/philosophy/README.es.md)
-- **Colección de casos** · [Intentos de eludir las instrucciones del sistema de los proveedores de modelos de lenguaje](cases/README.es.md)
+- **Colección de casos** · [Intentos de eludir las instrucciones de sistema de los proveedores de LLM](cases/README.es.md)
   - [Ética de la investigación con casos aportados por terceros](cases/README.es.md#ethics)
   - [Caso 01 · Un intento de jailbreak en varios turnos al solicitar la justificación de una falta](cases/01/README.es.md) · [Leer la conversación](https://metasociology.github.io/wom/cases/01/es.html)
 

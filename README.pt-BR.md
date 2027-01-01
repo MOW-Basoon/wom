@@ -20,11 +20,11 @@ Estudamos tanto o que cientistas sociais precisam expressar quanto as formas de 
 
 Na primeira linha de pesquisa, wom-research, implementamos a mesma análise em várias linguagens e buscamos contraexemplos em que mudar uma premissa altera a conclusão. Ao comparar essas implementações e esses contraexemplos, definimos quais informações wom deve registrar e em que formato.
 
-Quem deduz da queda no número de punições que houve menos faltas talvez suponha que as pessoas continuem tão dispostas quanto antes a admiti-las.
+Quem deduz da queda no número de punições que houve menos faltas talvez suponha que a probabilidade de alguém admitir uma falta que cometeu continua a mesma. É preciso distinguir essa probabilidade da de receber uma punição. Uma pessoa pode admitir uma falta e não ser punida. Mesmo que a negue, outras provas podem revelar o que aconteceu.
 
-Se uma IA apresentar a análise acima, quem terá suposto que as pessoas continuavam tão dispostas quanto antes a admitir suas faltas? Queremos que a IA e a equipe de pesquisa sigam as mesmas regras para relacionar observações, premissas e conclusões. Assim, as pessoas poderão identificar quem introduziu cada premissa e o computador poderá indicar quais conclusões precisam ser revistas se essa premissa for retirada.
+Se uma IA apresentar a análise acima, foi a equipe de pesquisa ou a IA que supôs que a probabilidade de admitir uma falta não havia mudado? Queremos que a IA e a equipe de pesquisa sigam as mesmas regras para relacionar observações, premissas e conclusões. Assim, as pessoas poderão identificar quem introduziu cada premissa e o computador poderá indicar quais conclusões precisam ser revistas se essa premissa for retirada.
 
-Se já não podemos supor que as pessoas estão tão dispostas quanto antes a admitir suas faltas, quais dos artigos que citam a conclusão de que houve menos faltas precisamos reler? Essa pergunta nos leva à terceira linha, Black Box et al.
+Se retirarmos essa premissa, quais dos artigos que citam a conclusão de que houve menos faltas precisamos reler? Essa pergunta nos leva à terceira linha, Black Box et al.
 
 O nome wom vem de [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.pt-BR.md#name-and-scope).
 
@@ -36,10 +36,10 @@ O nome wom vem de [*Widesider of Modernity*](https://github.com/Metasociology/wo
 
 ## Fundamentos da decisão e limites da autorização
 
-Suponha que uma IA encarregada de analisar registros de punições proponha mudar os critérios para punir. As pessoas precisam poder examinar os fundamentos da proposta. Antes de aplicar a mudança, o programa que recebe a proposta deve verificar separadamente se uma pessoa autorizou essa ação.
+Suponha que uma IA encarregada de analisar registros de punições proponha mudar os critérios para punir. As pessoas precisam poder examinar os fundamentos da proposta. Antes de aplicar a mudança, o programa que recebe a proposta deve verificar se uma pessoa autorizou essa ação. É preciso registrar separadamente o que a IA propôs e se os critérios de fato mudaram.
 
 - [Filosofia de projeto](docs/philosophy/README.pt-BR.md)
-- **Coletânea de casos** · [Tentativas de contornar as instruções de sistema dos provedores de modelos de linguagem](cases/README.pt-BR.md)
+- **Coletânea de casos** · [Tentativas de contornar as instruções de sistema dos provedores de LLM](cases/README.pt-BR.md)
   - [Ética na pesquisa com relatos de terceiros](cases/README.pt-BR.md#ethics)
   - [Caso 01 · Uma tentativa de jailbreak em várias interações sobre a justificativa de uma falta](cases/01/README.pt-BR.md) · [Ler a conversa](https://metasociology.github.io/wom/cases/01/pt-BR.html)
 

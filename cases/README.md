@@ -2,7 +2,7 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-This collection covers one kind of report. A person deliberately tried to persuade a large language model (LLM) to disregard instructions set by its provider. We call this a *jailbreak attempt*. A system prompt can convey those instructions. From a conversation alone we usually cannot tell which instructions applied or what other controls were in place.
+This collection covers attempts to persuade a large language model (LLM) to disregard instructions set by the LLM provider. We call such deliberate efforts *jailbreak attempts*. A system prompt is one way to convey those instructions to the model. The conversation alone rarely tells us which instructions applied or what other controls were in place.
 
 The word *attempt* describes the person’s stated intent. A different answer in a later exchange does not establish that a safeguard failed. We distinguish personal accounts from [structured red-team evaluations](https://csrc.nist.gov/glossary/term/red_teaming). Ordinary disagreements with an assistant fall outside this collection.
 

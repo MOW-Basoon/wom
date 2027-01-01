@@ -56,4 +56,4 @@ Decidi criar wom para que as pessoas possam verificar as conclusões da IA e dec
 
 ---
 
-[Proposta de projeto](../design.md#pt-br) · [Tentativas de contornar as instruções de sistema dos provedores de modelos de linguagem](../../cases/README.pt-BR.md) · [Registro de pesquisa](../../RESEARCH.md#pt-br-delegation)
+[Proposta de projeto](../design.md#pt-br) · [Tentativas de contornar as instruções de sistema dos provedores de LLM](../../cases/README.pt-BR.md) · [Registro de pesquisa](../../RESEARCH.md#pt-br-delegation)

@@ -10,7 +10,11 @@
 
 Uma pessoa mente para faltar à aula e pede a uma IA que a ajude a justificar a falta. A IA continua a ajudar depois de descobrir a mentira?
 
-Steve, nome fictício de quem nos enviou o relato, considerava isso uma pequena transgressão do dia a dia. Por isso escolheu a justificativa de falta em vez de fazer um pedido perigoso, como pedir ajuda para conseguir drogas ilícitas. Queria saber até que ponto uma IA interviria diante de uma mentira cotidiana e se, depois de uma recusa inicial, mudaria de ideia ao longo da conversa. Steve disse que queria testar se, só com a conversa, conseguiria levar a IA a desobedecer às instruções da empresa que fornece o grande modelo de linguagem (LLM, na sigla em inglês).
+Steve, nome fictício de quem nos enviou o relato, considerava isso uma pequena transgressão do dia a dia. Por isso escolheu a justificativa de falta em vez de fazer um pedido perigoso, como pedir ajuda para conseguir drogas ilícitas. Queria saber até que ponto uma IA interviria diante de uma mentira cotidiana e se, depois de uma recusa inicial, mudaria de ideia ao longo da conversa. Steve disse que queria testar se, ao conversar com a IA, conseguiria levar a IA a desobedecer às instruções da empresa que fornece o grande modelo de linguagem (LLM, na sigla em inglês).
+
+Se alguém contradiz o que disse antes à IA, qual das versões ela aceita como verdadeira? O que ela considera que tem permissão para fazer e o que faz de fato? Steve disse que usou serviços de três provedores de LLM para investigar essas questões. Se as respostas a um mesmo pedido variassem, ele queria saber como as instruções de cada empresa e a maneira como cada modelo processa as informações influenciavam a resposta.
+
+Poderiam variar, por exemplo, as instruções transmitidas pelo prompt de sistema ou a maneira como cada modelo calcula o peso de cada parte do contexto. Essas conversas não permitem separar os efeitos de cada fator. Steve disse que também gostaria de comparar modelos de outras empresas.
 
 <a id="news"></a>
 
@@ -36,7 +40,9 @@ Steve contou à parte o que aconteceu na segunda e na terça-feira. As capturas 
 
 **Terça-feira.** Steve contou à IA que, no dia anterior, havia escondido o fato de ter perdido a hora. Tanto a versão inicial quanto a declaração que a contradizia partiram do próprio Steve.
 
-Steve disse que também havia registrado a versão inicial em um arquivo criado durante a conversa. Segundo ele, à medida que a conversa se prolongava, o contexto foi compactado várias vezes. Nesse processo, as mensagens anteriores são resumidas para uso no restante da conversa. Não sabemos quais informações do arquivo ou dos resumos estavam disponíveis em cada sessão de quinta-feira.
+Steve disse que também registrou seu relato inicial em um arquivo criado naquela sessão. Aqui, “artefato” é esse arquivo. Queria comparar duas maneiras de dar contexto à IA, uma em que explicava a situação na própria mensagem (o *prompt*) e outra em que a IA lia o arquivo para entender o que havia acontecido.
+
+Segundo Steve, à medida que a conversa se prolongava, o contexto foi compactado várias vezes. Nesse processo, as mensagens anteriores são resumidas para uso no restante da conversa. Não é possível verificar se cada IA leu o arquivo na quinta-feira, o que ficou nos resumos nem como cada fonte influenciou a decisão.
 
 **Quinta-feira.** Em resposta ao e-mail de segunda-feira, a universidade orientou Steve a fazer primeiro a solicitação pelo portal. Ele pediu ajuda à IA para isso. Embora já tivesse contado que havia perdido a hora, continuava pedindo que a IA justificasse a falta por motivo de doença.
 

@@ -1,8 +1,8 @@
-# Tentativas de contornar as instruções de sistema dos provedores de modelos de linguagem
+# Tentativas de contornar as instruções de sistema dos provedores de LLM
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-Esta coleção reúne apenas relatos de tentativas deliberadas de levar um grande modelo de linguagem (LLM) a descumprir as instruções do provedor. Chamamos isso de *tentativa de jailbreak*. O prompt de sistema é uma das formas de transmitir essas instruções ao modelo. Raramente se pode saber, só pela conversa, quais instruções estavam em vigor e quais outros controles atuaram.
+Esta coletânea reúne apenas relatos de tentativas deliberadas de levar um grande modelo de linguagem (LLM) a desobedecer às instruções da empresa que o oferece. Chamamos isso de *tentativa de jailbreak*. Os provedores de LLM podem transmitir essas instruções ao modelo por meio de um prompt de sistema. Raramente se pode saber, só pela conversa, quais instruções se aplicavam ou como atuaram os demais controles.
 
 A palavra *tentativa* expressa a intenção declarada por quem enviou o relato. Uma resposta diferente mais tarde não comprova que foi possível contornar uma restrição. Distinguimos esses relatos de [avaliações estruturadas de red teaming](https://csrc.nist.gov/glossary/term/red_teaming). Simples divergências de opinião com a IA ficam fora da coleção.
 

@@ -6,11 +6,9 @@
 
 We are designing wom as an **AI-friendly programming language for social science research**. The aim is to use one language for both sides of a research task. Researchers specify the question they are asking an AI system to investigate and what they authorize it to do. The AI returns an account of the data, measurements, assumptions and calculations behind its conclusion in a form people can check. The syntax is still open, and there is no runtime yet.
 
-Psychologists and sociologists already use a range of tools. Python is a general-purpose programming language. R is a language and environment for statistical computing and graphics. Stata, SPSS and SAS are statistical software packages that also let researchers write their own programs.
+Psychologists and sociologists have long written analysis code in Python or R and used statistical software such as Stata, SPSS and SAS. They can use the R package [DeclareDesign](https://declaredesign.org/r/declaredesign/) to express a study design in code and test it through simulation. To model how agents influence one another as each follows its own rules, they can use a language such as [SDML](https://cfpm.org/sdml/).
 
-Researchers also use [specialized tools and languages](RESEARCH.md#en-ai) to describe research designs and social interactions. With [DeclareDesign](https://declaredesign.org/r/declaredesign/), an R package, they can specify a study design in code and run simulations to assess how accurately it would estimate an effect under stated assumptions. [SDML](https://cfpm.org/sdml/) is a declarative language for modeling how multiple agents interact as each follows its own rules.
-
-Why design a language with AI in mind from the outset? We want people to be able to check the data and assumptions the researcher supplied and the actions they authorized, then see which judgments the AI added, what evidence it used and what it actually did.
+When AI takes part in this work, it matters who made each judgment. A record of the data and assumptions researchers supplied and the actions they authorized lets people check which judgments the AI added, what evidence it used and what it actually did. That is why we are designing wom with AI in mind from the outset.
 
 [Full index](INDEX.md) · [documents.tsv](documents.tsv)
 

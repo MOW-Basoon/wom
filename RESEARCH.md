@@ -16,7 +16,7 @@ The researcher chose to design wom for AI use from the outset so that people cou
 
 **Initial wording** · The researcher asked us to explain the goal of an AI-friendly language in the context of existing social science practice. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) wrote and checked the five language editions. This account describes a design goal. No performance comparison or independent review of the new wording was conducted.
 
-**Revised introduction** · At the researcher’s request, the introduction distinguishes the tools and explains why people should be able to compare what they authorized with what the AI actually did. Four OpenAI Codex Desktop sessions use `gpt-6.3-astra` (`ultra`). The adviser defined the scope and terminology. The editor revised and checked all five language editions. A separate reviewer is responsible for comparing meaning, sources and links across the five editions. The coordinator oversees the work and verifies publication.
+**Revised introduction** · At the researcher’s request, the introduction relates the role of AI to existing research practices. Four OpenAI Codex Desktop sessions using `gpt-6.3-astra` (`ultra`) share the work. The adviser sets the scope and terminology, the editor revises and checks all five editions, a separate reviewer compares their meaning, sources and links, and the coordinator oversees the work and verifies publication.
 
 <a id="en-research-design"></a>
 
@@ -268,7 +268,7 @@ Python의 [Tisane](https://tisane-stats.org/about/home/)은 연구자가 변수 
 
 **첫 문안** · 연구자는 기존 도구를 사용해 온 사회과학의 연구 관행과 AI 친화적 언어를 만들려는 목적을 함께 설명하도록 했다. OpenAI Codex Desktop `gpt-6.3-astra`(`ultra`)가 다섯 언어의 문안을 작성하고 자체 점검했다. 이 설명은 설계 목표를 밝힌다. 기존 도구와의 성능 비교나 새 문안의 독립 검토는 하지 않았다.
 
-**첫 소개 보완** · 연구자의 요청에 따라 기존 도구의 쓰임을 구분하고, 연구자가 허용한 일과 AI가 실제로 한 일을 대조하는 설계 목표를 설명했다. OpenAI Codex Desktop `gpt-6.3-astra`(`ultra`)의 네 세션이 역할을 나누었다. 고문은 범위와 용어를 정리하고, 작성자는 다섯 언어의 문안을 편집하고 자체 점검했다. 별도 검토자는 다섯 언어의 의미와 출처, 링크 대조를 맡고, 총괄은 작업 조율과 게시 검증을 맡는다.
+**첫 소개 보완** · 연구자의 요청에 따라 기존 연구 도구를 쓰는 맥락에서 AI와의 분업을 설명했다. OpenAI Codex Desktop `gpt-6.3-astra`(`ultra`)의 네 세션이 각각 범위·용어 정리, 다섯 언어 편집·자체 점검, 별도 검토(의미·출처·링크 대조), 조율·게시 검증을 맡는다.
 
 <a id="ko-research-design"></a>
 
@@ -518,7 +518,7 @@ Python の [Tisane](https://tisane-stats.org/about/home/) は、研究者が指�
 
 **初稿** · 研究者の意向に沿って、社会科学の既存の研究手法を踏まえ、AI が使う言語を設計する目的を明記した。OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）が5言語の文章を作成し、自己点検した。ここで述べたのは設計の目標であり、既存のツールとの性能比較や今回の文面の独立した査読は行っていない。
 
-**冒頭の説明の改訂** · 研究者の要望を受け、冒頭で既存のツールの用途を区別し、研究者が許可した行動と AI が実際に取った行動を照合できるようにするという設計目標を示した。OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）の四つのセッションで分担した。助言担当が範囲と用語を整理し、編集担当が5言語の文面を整えて自己点検した。別の検討担当が5言語の意味、出典、リンクの照合を受け持ち、統括担当が作業の調整と公開時の確認を受け持つ。
+**冒頭の説明の改訂** · 研究者の要望を受け、従来の研究手法に即して AI との分担を説明した。OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）の四つのセッションが、範囲と用語の整理、5言語の編集と自己点検、別担当による意味・出典・リンクの照合、全体の調整と公開時の確認をそれぞれ担う。
 
 <a id="ja-research-design"></a>
 
@@ -768,7 +768,7 @@ El investigador decidió diseñar wom pensando desde el principio en su uso por 
 
 **Redacción inicial** · El investigador pidió explicar el propósito de diseñar un lenguaje para la IA en el contexto de las prácticas actuales de las ciencias sociales. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) redactó y revisó las cinco versiones. Se describe un objetivo de diseño. No se comparó el rendimiento de las herramientas ni se hizo una revisión independiente del nuevo texto.
 
-**Revisión de la introducción** · A petición del investigador, la introducción distingue los usos de las herramientas y explica el objetivo de contrastar lo autorizado con lo que hizo la IA. Las cuatro sesiones de OpenAI Codex Desktop utilizan `gpt-6.3-astra` (`ultra`). La sesión de asesoramiento delimitó el alcance y precisó la terminología. La de edición revisó y comprobó las cinco versiones. Una sesión independiente se encarga de cotejar el sentido, las fuentes y los enlaces en los cinco idiomas. La cuarta coordina el trabajo y verifica la publicación.
+**Revisión de la introducción** · A petición del investigador, la introducción sitúa el papel de la IA en las prácticas de investigación existentes. Cuatro sesiones de OpenAI Codex Desktop con `gpt-6.3-astra` (`ultra`) se reparten las tareas. Una delimita el alcance y precisa los términos, otra edita y comprueba las cinco versiones, una tercera coteja por separado el sentido, las fuentes y los enlaces, y la cuarta coordina el trabajo y verifica la publicación.
 
 <a id="es-research-design"></a>
 
@@ -1018,7 +1018,7 @@ O pesquisador decidiu projetar wom desde o início para uso pela IA a fim de que
 
 **Redação inicial** · O pesquisador pediu que se explicasse a finalidade de uma linguagem pensada para uso pela IA no contexto das práticas atuais das ciências sociais. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) redigiu e conferiu as cinco versões. O texto apresenta um objetivo de projeto. Não houve comparação de desempenho nem revisão independente do novo texto.
 
-**Revisão da introdução** · A pedido do pesquisador, a introdução distingue os usos das ferramentas e explica o objetivo de comparar o que foi autorizado com o que a IA fez de fato. As quatro sessões do OpenAI Codex Desktop usam `gpt-6.3-astra` (`ultra`). A sessão de assessoria delimitou o escopo e definiu a terminologia. A de edição revisou e conferiu as cinco versões. Uma sessão independente fica responsável por comparar o sentido, as fontes e os links nos cinco idiomas. A quarta coordena o trabalho e verifica a publicação.
+**Revisão da introdução** · A pedido do pesquisador, a introdução relaciona o papel da IA às práticas de pesquisa existentes. Quatro sessões do OpenAI Codex Desktop com `gpt-6.3-astra` (`ultra`) dividem as tarefas. Uma delimita o escopo e define os termos, outra edita e confere as cinco versões, a terceira compara em separado o sentido, as fontes e os links, e a quarta coordena o trabalho e verifica a publicação.
 
 <a id="pt-br-research-design"></a>
 

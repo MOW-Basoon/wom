@@ -6,11 +6,9 @@
 
 Estamos projetando wom, uma linguagem de programação para a pesquisa em ciências sociais **pensada desde o início para ser usada pela IA**. A ideia é usar a mesma linguagem para formular o pedido e apresentar a resposta. Quem pesquisa especifica a pergunta que quer investigar e o que autoriza a IA a fazer. A IA descreve os dados que usou, o que mediu e como, as premissas que adotou e os cálculos que a levaram à conclusão, de modo que uma pessoa possa conferir cada etapa. A sintaxe ainda está em discussão e ainda não há um ambiente de execução.
 
-Quem pesquisa em psicologia e sociologia já usa diversas ferramentas. Python é uma linguagem de programação de propósito geral. R é uma linguagem e um ambiente voltados para a computação estatística e a produção de gráficos. Stata, SPSS e SAS são softwares de análise estatística que também permitem escrever programas próprios.
+Há muito tempo, pesquisadores de psicologia e sociologia escrevem código em Python ou R para analisar dados e usam softwares estatísticos como Stata, SPSS e SAS. Com o pacote [DeclareDesign](https://declaredesign.org/r/declaredesign/) do R, podem descrever o desenho de uma pesquisa em código e avaliá-lo por meio de simulações. Para modelar como vários agentes influenciam uns aos outros enquanto seguem suas próprias regras, podem usar linguagens como [SDML](https://cfpm.org/sdml/).
 
-Há ainda [ferramentas e linguagens especializadas](RESEARCH.md#pt-br-ai) para descrever desenhos de pesquisa e interações sociais. Com o pacote [DeclareDesign](https://declaredesign.org/r/declaredesign/) do R, é possível especificar o desenho de uma pesquisa em código e avaliar, por meio de simulações, com que exatidão se pode estimar o efeito de interesse sob determinadas premissas. [SDML](https://cfpm.org/sdml/) é uma linguagem declarativa para modelar como vários agentes interagem, cada um seguindo suas próprias regras.
-
-Por que, então, projetar uma linguagem pensando desde o início no uso pela IA? Queremos que as pessoas possam verificar quais dados e premissas a equipe de pesquisa forneceu e quais ações autorizou. Também queremos que possam identificar as decisões que a IA tomou, em que se baseou e o que fez de fato.
+Quando a IA participa dessas pesquisas, também importa saber quem tomou cada decisão. Ao registrar os dados e as premissas que a equipe forneceu e as ações que autorizou, podemos verificar quais decisões a IA tomou, em que se baseou e o que fez de fato. Por isso, projetamos wom desde o início pensando no uso pela IA.
 
 [Índice completo](INDEX.pt-BR.md) · [documents.tsv](documents.tsv)
 

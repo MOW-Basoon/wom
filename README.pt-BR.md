@@ -4,7 +4,7 @@
 
 **Se abandonarmos uma das premissas iniciais, quais conclusões teremos de reexaminar?**
 
-Estamos projetando wom, uma linguagem de programação para a pesquisa em ciências sociais. Queremos registrar no código o que foi medido, como foi medido e em quais premissas cada conclusão se apoia. O objetivo é que, quando uma premissa mudar, o computador indique quais conclusões precisam ser revistas. A sintaxe está em aberto e ainda não há um ambiente de execução.
+Estamos projetando wom, uma linguagem de programação para a pesquisa em ciências sociais **pensada desde o início para ser usada pela IA**. A ideia é usar a mesma linguagem para formular o pedido e apresentar a resposta. Quem pesquisa especifica a pergunta que quer investigar e o que autoriza a IA a fazer. A IA descreve os dados que usou, o que mediu e como, as premissas que adotou e os cálculos que a levaram à conclusão, de modo que uma pessoa possa conferir cada etapa. A sintaxe ainda está em discussão e ainda não há um ambiente de execução.
 
 [Índice completo](INDEX.pt-BR.md) · [documents.tsv](documents.tsv)
 
@@ -14,7 +14,9 @@ Estamos projetando wom, uma linguagem de programação para a pesquisa em ciênc
 
 Para projetar wom, partimos das relações entre premissas e conclusões que identificamos na primeira linha de pesquisa, wom-research. Quem deduz da queda no número de punições que houve menos faltas talvez suponha que as pessoas continuem tão dispostas quanto antes a admiti-las.
 
-As linguagens atuais permitem contar as punições e registrar as premissas no código. Se cada pesquisador faz isso à sua maneira, quem revisa o raciocínio precisa primeiro entender as convenções de cada estudo. Por isso, queremos que uma linguagem voltada para as ciências sociais ofereça uma forma comum de registrar e verificar como cada conclusão decorre das observações e das premissas.
+Pesquisadores da psicologia e da sociologia há muito tempo escrevem código em Python e R e analisam dados com Stata e SPSS. Também contam com [ferramentas e linguagens especializadas](RESEARCH.md#pt-br-ai) para descrever o desenho de uma pesquisa em código ou simular interações sociais.
+
+Se uma IA apresentar a análise acima, quem terá suposto que as pessoas continuavam tão dispostas quanto antes a admitir suas faltas? Queremos que a IA e a equipe de pesquisa sigam as mesmas regras para relacionar observações, premissas e conclusões. Assim, as pessoas poderão identificar quem introduziu cada premissa e o computador poderá indicar quais conclusões precisam ser revistas se essa premissa for retirada.
 
 Se já não podemos supor que as pessoas estão tão dispostas quanto antes a admitir suas faltas, quais dos artigos que citam a conclusão de que houve menos faltas precisamos reler? Essa pergunta nos leva à terceira linha, Black Box et al.
 
@@ -24,11 +26,11 @@ O nome wom vem de [*Widesider of Modernity*](https://github.com/Metasociology/wo
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.pt-BR.md) · **wom** · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.pt-BR.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.pt-BR.md)
 
-[Registro de edição e revisão](RESEARCH.md#pt-br-research-design)
+[Registro de edição e revisão](RESEARCH.md#pt-br-ai)
 
 ## Fundamentos da decisão e limites da autorização
 
-Quando encarregamos uma IA de fazer a pesquisa, também precisamos conhecer esses fundamentos. Para avaliar a conclusão de uma IA, precisamos saber em quais dados e pressupostos ela se baseou. Se a IA for agir com base nessa conclusão, também precisamos verificar quem a autorizou e o que ela tem permissão para fazer.
+Suponha que uma IA encarregada de analisar registros de punições proponha mudar os critérios para punir. As pessoas precisam poder examinar os fundamentos da proposta. Antes de aplicar a mudança, o programa que recebe a proposta deve verificar separadamente se uma pessoa autorizou essa ação.
 
 - [Filosofia de projeto](docs/philosophy/README.pt-BR.md)
 - **Coletânea de casos** · [Tentativas de contornar as instruções de sistema dos provedores de modelos de linguagem](cases/README.pt-BR.md)

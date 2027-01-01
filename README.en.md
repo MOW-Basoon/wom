@@ -4,7 +4,7 @@
 
 **If we withdraw one of our original assumptions, which conclusions do we need to revisit?**
 
-We are designing wom, a programming language for social science research. We want researchers to be able to record in code what they measured, how they measured it and which assumptions each conclusion rests on. The goal is for a computer to flag the conclusions that need another look when an assumption changes. The syntax is still under discussion, and there is no runtime yet.
+We are designing wom as an **AI-friendly programming language for social science research**. The aim is to use one language for both sides of a research task. Researchers specify the question they are asking an AI system to investigate and what they authorize it to do. The AI returns an account of the data, measurements, assumptions and calculations behind its conclusion in a form people can check. The syntax is still open, and there is no runtime yet.
 
 [Full index](INDEX.md) · [documents.tsv](documents.tsv)
 
@@ -14,7 +14,9 @@ We are designing wom, a programming language for social science research. We wan
 
 The links between assumptions and conclusions we uncover in wom-research, our first line of research, guide the design of wom. Consider the inference that fewer punishments mean fewer offenses. It may rest on the assumption that people are as likely as before to admit fault.
 
-Existing languages let us count punishments and record assumptions in code. If every researcher does this differently, reviewers have to learn each study’s conventions before they can check the argument. We are designing a language specifically for social science so that researchers can use a common form to record and check how each conclusion follows from observations and assumptions.
+Psychologists and sociologists have long written code in Python and R and analyzed data with Stata and SPSS. They also have [specialized tools and languages](RESEARCH.md#en-ai) for describing research designs in code and simulating social interactions.
+
+Suppose an AI system produces the analysis above. Who assumed that people were as likely as before to admit fault? We want researchers and AI systems to use the same rules to link observations, assumptions and conclusions. That would let people see who introduced each assumption and let a computer flag the conclusions to revisit if we withdraw it.
 
 Suppose we can no longer assume that people are as likely as before to admit fault. Which papers that cite the finding of fewer offenses should we revisit? That question leads to our third line of research, Black Box et al.
 
@@ -24,11 +26,11 @@ The name wom comes from [*Widesider of Modernity*](https://github.com/Metasociol
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.md) · **wom** · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.md)
 
-[Editorial and review record](RESEARCH.md#en-research-design)
+[Editorial and review record](RESEARCH.md#en-ai)
 
 ## Verification and delegated authority
 
-We need the same evidence when we ask AI to do the research. To check an AI’s conclusion, we need to know what evidence and assumptions it relied on. Before it acts on that conclusion, we also need to know who authorized it to do what.
+Suppose an AI system asked to analyze punishment records recommends changing the criteria for punishment. People need to be able to check the reasoning behind that recommendation. Before making any change, a program that receives the recommendation must separately check whether anyone authorized it to do so.
 
 - [Design philosophy](docs/philosophy/README.md)
 - **Case collection** · [Attempts to bypass LLM providers’ system instructions](cases/README.md)

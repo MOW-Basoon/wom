@@ -6,6 +6,16 @@
 
 ## English · Research record
 
+<a id="en-ai"></a>
+
+### What to record when entrusting research to AI · 2027-01-01
+
+In Python, [Tisane](https://tisane-stats.org/about/home/) helps researchers build statistical models consistent with the relationships they specify between variables. In R, [DeclareDesign](https://declaredesign.org/r/declaredesign/) lets researchers express and evaluate research designs in code. Languages used for social simulation include [MIMOSE](https://www.jasss.org/4/3/1.html), [ML3](https://zenodo.org/records/5414747) and [SDML](https://cfpm.org/sdml/).
+
+The researcher chose to design wom for AI use from the outset so that people could examine both the task entrusted to the AI and the argument it returns. To tell whether a researcher instructed the AI to code a missing response as zero or the AI made that choice, for example, we need the original request as well as the analysis. Cases from wom-research will help us decide how far we can get by combining existing tools and what the language itself should support.
+
+The researcher asked us to explain the goal of an AI-friendly language in the context of existing social science practice. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) wrote and checked the five language editions. This account describes a design goal. No performance comparison or independent review of the new wording was conducted.
+
 <a id="en-research-design"></a>
 
 ### Why design a language for social science? · 2027-01-01
@@ -246,6 +256,16 @@ Reviewed the underlying experiments and summaries and independently recalculated
 
 ## 한국어 · 연구 기록
 
+<a id="ko-ai"></a>
+
+### AI에 연구를 맡길 때 무엇을 기록할까 · 2027-01-01
+
+Python의 [Tisane](https://tisane-stats.org/about/home/)은 연구자가 변수 사이의 관계를 명시하면 그에 맞는 통계 모형을 구성하도록 돕는다. R의 [DeclareDesign](https://declaredesign.org/r/declaredesign/)은 연구자가 연구 설계를 코드로 표현하고 평가할 수 있게 한다. 사회 현상을 모의실험하는 데 쓰이는 [MIMOSE](https://www.jasss.org/4/3/1.html), [ML3](https://zenodo.org/records/5414747), [SDML](https://cfpm.org/sdml/) 같은 언어도 있다.
+
+연구자가 처음부터 AI 친화적인 언어를 만들려는 이유는 AI에 맡기는 일과 AI가 돌려주는 논증을 모두 검토할 수 있게 하기 위해서다. 예를 들어 무응답을 0으로 처리하라고 연구자가 지시했는지, AI가 그 방법을 택했는지 확인하려면 분석 결과와 함께 원래 요청도 남아 있어야 한다. 기존 도구를 조합하면 어디까지 가능하고 무엇을 언어 자체에서 지원할지는 wom-research의 사례를 바탕으로 판단한다.
+
+연구자는 기존 도구를 사용해 온 사회과학의 연구 관행과 AI 친화적 언어를 만들려는 목적을 함께 설명하도록 했다. OpenAI Codex Desktop `gpt-6.3-astra`(`ultra`)가 다섯 언어의 문안을 작성하고 자체 점검했다. 이 설명은 설계 목표를 밝힌다. 기존 도구와의 성능 비교나 새 문안의 독립 검토는 하지 않았다.
+
 <a id="ko-research-design"></a>
 
 ### 사회과학 연구를 위한 언어를 설계하는 이유 · 2027-01-01
@@ -483,6 +503,16 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 <a name="ja"></a>
 
 ## 日本語 · 研究記録
+
+<a id="ja-ai"></a>
+
+### 研究を AI に任せるとき、何を記録するか · 2027-01-01
+
+Python の [Tisane](https://tisane-stats.org/about/home/) は、研究者が指定した変数間の関係に沿って統計モデルを組み立てる作業を支援する。R の [DeclareDesign](https://declaredesign.org/r/declaredesign/) では研究計画をコードで記述し、評価できる。社会シミュレーションには [MIMOSE](https://www.jasss.org/4/3/1.html)、[ML3](https://zenodo.org/records/5414747)、[SDML](https://cfpm.org/sdml/) などの言語も使われてきた。
+
+研究者が当初から AI による利用を想定して wom を設計するのは、AI に託した仕事と AI が返した論証の両方を人が検討できるようにするためだ。たとえば無回答を 0 として扱うよう研究者が指示したのか、AI がそう判断したのかを確かめるには、分析結果とともに元の依頼も残す必要がある。既存のツールの組み合わせでどこまで対応でき、何を言語自体で支えるべきかは、wom-research の事例をもとに判断する。
+
+研究者の意向に沿って、社会科学の既存の研究手法を踏まえ、AI が使う言語を設計する目的を明記した。OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）が5言語の文章を作成し、自己点検した。ここで述べたのは設計の目標であり、既存のツールとの性能比較や今回の文面の独立した査読は行っていない。
 
 <a id="ja-research-design"></a>
 
@@ -722,6 +752,16 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 ## Español · Registro de investigación
 
+<a id="es-ai"></a>
+
+### Qué registrar cuando se encarga una investigación a una IA · 2027-01-01
+
+En Python, [Tisane](https://tisane-stats.org/about/home/) ayuda a construir modelos estadísticos acordes con las relaciones entre variables que especifica quien investiga. En R, [DeclareDesign](https://declaredesign.org/r/declaredesign/) permite expresar y evaluar en código el diseño de un estudio. En la simulación social se han empleado lenguajes como [MIMOSE](https://www.jasss.org/4/3/1.html), [ML3](https://zenodo.org/records/5414747) y [SDML](https://cfpm.org/sdml/).
+
+El investigador decidió diseñar wom pensando desde el principio en su uso por la IA para que las personas puedan examinar tanto el encargo como el razonamiento que la IA presenta. Para saber si el investigador le indicó que registrara una falta de respuesta como cero o si lo decidió la IA, hace falta conservar el encargo original junto con el análisis. Los casos de wom-research nos ayudarán a determinar hasta dónde podemos llegar combinando herramientas existentes y qué debe ofrecer el propio lenguaje.
+
+El investigador pidió explicar el propósito de diseñar un lenguaje para la IA en el contexto de las prácticas actuales de las ciencias sociales. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) redactó y revisó las cinco versiones. Se describe un objetivo de diseño. No se comparó el rendimiento de las herramientas ni se hizo una revisión independiente del nuevo texto.
+
 <a id="es-research-design"></a>
 
 ### Por qué diseñar un lenguaje para la investigación en ciencias sociales · 2027-01-01
@@ -959,6 +999,16 @@ Revisó los experimentos y resúmenes originales y recalculó por separado los r
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
+
+<a id="pt-br-ai"></a>
+
+### O que registrar ao confiar uma pesquisa a uma IA · 2027-01-01
+
+Em Python, [Tisane](https://tisane-stats.org/about/home/) ajuda a construir modelos estatísticos compatíveis com as relações entre variáveis que o pesquisador especifica. Em R, [DeclareDesign](https://declaredesign.org/r/declaredesign/) permite descrever e avaliar o desenho de uma pesquisa em código. Entre as linguagens usadas em simulações sociais estão [MIMOSE](https://www.jasss.org/4/3/1.html), [ML3](https://zenodo.org/records/5414747) e [SDML](https://cfpm.org/sdml/).
+
+O pesquisador decidiu projetar wom desde o início para uso pela IA a fim de que as pessoas possam examinar tanto a tarefa que lhe confiaram quanto o raciocínio apresentado na resposta. Para saber se o pesquisador orientou a IA a registrar uma ausência de resposta como zero ou se a própria IA fez essa escolha, por exemplo, é preciso guardar o pedido original junto com a análise. Os casos de wom-research vão nos ajudar a avaliar até onde podemos chegar combinando ferramentas existentes e o que a própria linguagem deve oferecer.
+
+O pesquisador pediu que se explicasse a finalidade de uma linguagem pensada para uso pela IA no contexto das práticas atuais das ciências sociais. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) redigiu e conferiu as cinco versões. O texto apresenta um objetivo de projeto. Não houve comparação de desempenho nem revisão independente do novo texto.
 
 <a id="pt-br-research-design"></a>
 

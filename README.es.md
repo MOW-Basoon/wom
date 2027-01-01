@@ -4,7 +4,7 @@
 
 **Si retiramos uno de los supuestos iniciales, ¿qué conclusiones tendríamos que revisar?**
 
-Estamos diseñando wom, un lenguaje de programación para la investigación en ciencias sociales. Queremos que el código refleje qué se midió, cómo se midió y en qué supuestos se apoya cada conclusión. El objetivo es que, si cambia un supuesto, el sistema señale qué conclusiones hay que revisar. La sintaxis sigue sin definirse y todavía no hay un entorno de ejecución.
+Estamos diseñando wom, un lenguaje de programación para la investigación en ciencias sociales **concebido desde el principio para que lo use la IA**. Queremos que ambas partes puedan expresarse en el mismo lenguaje. Quien investiga indica qué pregunta le encarga a la IA y qué le autoriza a hacer. La IA expone qué datos utilizó, qué midió y cómo, y en qué supuestos y cálculos basó su conclusión, de modo que una persona pueda comprobarlo. La sintaxis sigue abierta y aún no existe un entorno de ejecución.
 
 [Índice completo](INDEX.es.md) · [documents.tsv](documents.tsv)
 
@@ -14,7 +14,9 @@ Estamos diseñando wom, un lenguaje de programación para la investigación en c
 
 Para diseñar wom, partimos de los vínculos entre supuestos y conclusiones que identificamos en la primera línea de investigación, wom-research. Quien deduce de la caída del número de sanciones que se cometieron menos faltas quizá dé por hecho que la gente sigue igual de dispuesta a reconocerlas.
 
-Con los lenguajes actuales podemos contar las sanciones y dejar constancia de los supuestos en el código. Si cada investigador lo hace a su manera, quien revisa el razonamiento tiene que descifrar primero las convenciones de cada estudio. Por eso queremos que un lenguaje diseñado para las ciencias sociales ofrezca una forma común de expresar y comprobar cómo se llega a cada conclusión a partir de las observaciones y los supuestos.
+Quienes investigan en psicología y sociología llevan años programando en Python y R y analizando datos con Stata y SPSS. También disponen de [herramientas y lenguajes especializados](RESEARCH.md#es-ai) para expresar en código el diseño de un estudio o simular interacciones sociales.
+
+Si una IA presenta el análisis anterior, ¿quién supuso que la gente seguía igual de dispuesta a reconocer sus faltas? Queremos que la IA y el equipo de investigación sigan las mismas reglas para vincular observaciones, supuestos y conclusiones. Así, las personas podrán ver quién introdujo cada supuesto y el programa podrá señalar qué conclusiones hay que revisar si se retira ese supuesto.
 
 Si ya no podemos suponer que la gente está igual de dispuesta a reconocer sus faltas, ¿qué artículos debemos releer entre los que citan la conclusión de que se cometieron menos faltas? Esta pregunta nos lleva a la tercera línea, Black Box et al.
 
@@ -24,11 +26,11 @@ El nombre wom proviene de [*Widesider of Modernity*](https://github.com/Metasoci
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.es.md) · **wom** · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.es.md)
 
-[Registro de edición y revisión](RESEARCH.md#es-research-design)
+[Registro de edición y revisión](RESEARCH.md#es-ai)
 
 ## Fundamentos de la decisión y alcance de la autorización
 
-Cuando encargamos una investigación a una IA, seguimos necesitando esos fundamentos. Para evaluar la conclusión de una IA, necesitamos saber en qué datos y supuestos se basó. Si la IA va a actuar a partir de esa conclusión, también debemos comprobar quién la autorizó y para qué.
+Supongamos que una IA recibe el encargo de analizar registros de sanciones y propone cambiar los criterios para sancionar. Las personas deben poder examinar los fundamentos de la propuesta. Antes de aplicar el cambio, el programa que la recibe debe comprobar por separado si se le ha dado autorización para hacerlo.
 
 - [Filosofía de diseño](docs/philosophy/README.es.md)
 - **Colección de casos** · [Intentos de eludir las instrucciones del sistema de los proveedores de modelos de lenguaje](cases/README.es.md)

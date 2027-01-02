@@ -1,4 +1,13 @@
-# wom
+<a id="wom"></a>
+<h1 align="center">
+  <a href="#logo">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/brand/wom-horizontal-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/brand/wom-horizontal.svg">
+      <img src="assets/brand/wom-horizontal.svg" alt="wom" width="255">
+    </picture>
+  </a>
+</h1>
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
@@ -25,8 +34,6 @@ Quem deduz da queda no número de punições que houve menos faltas talvez supon
 Se uma IA apresentar a análise acima, foi a equipe de pesquisa ou a IA que supôs que a probabilidade de admitir uma falta não havia mudado? Queremos que a IA e a equipe de pesquisa sigam as mesmas regras para relacionar observações, premissas e conclusões. Assim, as pessoas poderão identificar quem introduziu cada premissa e o computador poderá indicar quais conclusões precisam ser revistas se essa premissa for retirada.
 
 Se retirarmos essa premissa, quais dos artigos que citam a conclusão de que houve menos faltas precisamos reler? Essa pergunta nos leva à terceira linha, Black Box et al.
-
-O nome wom vem de [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.pt-BR.md#name-and-scope).
 
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.pt-BR.md) · [O problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.pt-BR.md) · [Temas de wom-research](https://github.com/Metasociology/wom-research/blob/main/INDEX.pt-BR.md)
 
@@ -66,6 +73,20 @@ No primeiro exemplo em Python, se C não respondeu, B pode ter recebido duas ou 
 [Como preservar as respostas e as evidências](examples/02-evidence/README.pt-BR.md) · [claims.tsv](examples/claims.tsv)
 
 </details>
+
+<a id="logo"></a>
+
+## O nome e a marca
+
+<img align="right" src="assets/brand/wom-symbol.svg" width="88" height="88" alt="Um retriever piscando um olho">
+
+O nome wom vem de [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.pt-BR.md#name-and-scope).
+
+Escolhi um retriever como símbolo de wom porque adoro esses cães. Espero que uma pessoa e a IA possam criar laços de afeto e se tornar indispensáveis uma para a outra, como um cão e a pessoa que cuida dele.
+
+O sorriso do retriever desenha um `w`, o nariz redondo, um `o`, e a orelha caída, um `m`. A piscadela, desenhada com os sinais `>` e `-`, lembra o prompt de comando de um terminal.
+
+[Símbolo](assets/brand/wom-symbol.svg) · [Marca horizontal](assets/brand/wom-horizontal.svg) · [Logotipo](assets/brand/wom-wordmark.svg) · [Créditos do design](RESEARCH.md#pt-br-logo)
 
 ## Créditos e contribuições
 

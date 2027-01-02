@@ -1,4 +1,13 @@
-# wom
+<a id="wom"></a>
+<h1 align="center">
+  <a href="#logo">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/brand/wom-horizontal-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/brand/wom-horizontal.svg">
+      <img src="assets/brand/wom-horizontal.svg" alt="wom" width="255">
+    </picture>
+  </a>
+</h1>
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
@@ -25,8 +34,6 @@ wom(옴)은 사회과학 연구를 위해 설계 중인 **AI 친화적인 프로
 AI가 처벌 기록을 이렇게 해석했다면, 잘못을 인정할 확률이 그대로라는 가정은 연구자가 제시했을까, AI가 보탰을까? 연구자와 AI가 같은 규칙에 따라 관측과 가정, 결론을 연결해 적으면 누가 어떤 가정을 보탰는지 사람이 확인할 수 있다. 또 가정을 하나 거두었을 때 어떤 결론을 다시 검토해야 하는지 컴퓨터가 짚어 줄 수 있다.
 
 이 가정을 거두면 ‘잘못이 줄었다’는 결론을 인용한 논문 중 어느 것을 다시 읽어야 할까? 이 질문은 세 번째 갈래인 Black Box et al.로 이어진다.
-
-wom은 [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ko.md#name-and-scope)에서 이름을 따왔다.
 
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [wom 문제](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ko.md) · [wom-research의 꼭지별 안내](https://github.com/Metasociology/wom-research/blob/main/INDEX.ko.md)
 
@@ -66,6 +73,20 @@ python -B examples/02-evidence/check.py
 [응답과 근거를 넘길 때](examples/02-evidence/README.ko.md) · [claims.tsv](examples/claims.tsv)
 
 </details>
+
+<a id="logo"></a>
+
+## 이름과 로고
+
+<img align="right" src="assets/brand/wom-symbol.svg" width="88" height="88" alt="한쪽 눈을 찡긋한 리트리버">
+
+wom은 [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ko.md#name-and-scope)에서 이름을 따왔다.
+
+내가 좋아하는 리트리버를 wom의 상징으로 삼았다. 사람과 반려견이 서로의 곁을 지키듯, 사람과 AI도 서로를 아끼고 서로에게 꼭 필요한 존재가 되기를 바란다.
+
+리트리버의 웃는 입매는 `w`, 동그란 코는 `o`, 늘어진 귀는 `m`이다. 한쪽 눈을 찡긋한 모습은 터미널의 명령 프롬프트를 떠올리게 하는 두 기호 `>`와 `-`로 그렸다.
+
+[심벌](assets/brand/wom-symbol.svg) · [가로형 로고](assets/brand/wom-horizontal.svg) · [워드마크](assets/brand/wom-wordmark.svg) · [디자인 기록](RESEARCH.md#ko-logo)
 
 ## 기록과 기여
 

@@ -1,4 +1,13 @@
-# wom
+<a id="wom"></a>
+<h1 align="center">
+  <a href="#logo">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/brand/wom-horizontal-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/brand/wom-horizontal.svg">
+      <img src="assets/brand/wom-horizontal.svg" alt="wom" width="255">
+    </picture>
+  </a>
+</h1>
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
@@ -25,8 +34,6 @@ wom は、**AI が使うことを当初から想定した、社会科学研究�
 AI がこの分析を示したとき、人が過ちを認める確率は以前と変わらないと仮定したのは、研究者だろうか。それとも AI だろうか。研究者と AI が共通の規則に従って観測事実、仮定、結論を結び付けて記述すれば、人は誰がどの仮定を加えたのかをたどれる。仮定を取り下げたときに見直すべき結論は、コンピュータが示せるようにしたい。
 
 この仮定を取り下げたら、「過ちが減った」という結論を引用した論文のうち、どれを読み直す必要があるだろうか。この問いが第三の柱、Black Box et al. につながる。
-
-wom という名前は [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ja.md#name-and-scope) に由来する。
 
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [wom問題](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ja.md) · [wom-researchの研究テーマ](https://github.com/Metasociology/wom-research/blob/main/INDEX.ja.md)
 
@@ -66,6 +73,20 @@ Pythonによる最初の例では、Cが無回答ならBの被指名回数は2�
 [回答と判断の根拠を引き継ぐとき](examples/02-evidence/README.ja.md) · [claims.tsv](examples/claims.tsv)
 
 </details>
+
+<a id="logo"></a>
+
+## 名前とロゴ
+
+<img align="right" src="assets/brand/wom-symbol.svg" width="88" height="88" alt="ウインクするレトリバー">
+
+wom という名前は [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ja.md#name-and-scope) に由来する。
+
+私の好きなレトリバーを wom のシンボルに選んだ。人と愛犬が寄り添って暮らすように、人と AI も互いを大切にし、互いにとってかけがえのない存在になってほしい。
+
+レトリバーの笑った口元は `w`、丸い鼻は `o`、垂れた耳は `m` をかたどっている。`>` と `-` で描いたウインクは、端末のコマンドプロンプトを思わせる。
+
+[シンボル](assets/brand/wom-symbol.svg) · [横組みのロゴ](assets/brand/wom-horizontal.svg) · [ワードマーク](assets/brand/wom-wordmark.svg) · [デザインの記録](RESEARCH.md#ja-logo)
 
 ## 記録と貢献
 

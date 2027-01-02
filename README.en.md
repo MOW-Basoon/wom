@@ -1,4 +1,13 @@
-# wom
+<a id="wom"></a>
+<h1 align="center">
+  <a href="#logo">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/brand/wom-horizontal-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/brand/wom-horizontal.svg">
+      <img src="assets/brand/wom-horizontal.svg" alt="wom" width="255">
+    </picture>
+  </a>
+</h1>
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
@@ -25,8 +34,6 @@ Consider the inference that fewer punishments mean fewer offenses. It may rest o
 Suppose an AI system produces the analysis above. Did the researcher assume that the likelihood of admitting fault had stayed the same, or did the AI add that assumption? We want researchers and AI systems to use the same rules to link observations, assumptions and conclusions. That would let people see who introduced each assumption and let a computer flag the conclusions to revisit if we withdraw it.
 
 If we withdraw that assumption, which papers that cite the finding of fewer offenses should we revisit? That question leads to our third line of research, Black Box et al.
-
-The name wom comes from [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md#name-and-scope).
 
 [Metasociology](https://github.com/Metasociology) · [The wom problem](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md) · [Topics in wom-research](https://github.com/Metasociology/wom-research/blob/main/INDEX.md)
 
@@ -66,6 +73,20 @@ In the first Python example, B may have received two or three nominations if C d
 [Passing on responses and evidence](examples/02-evidence/README.md) · [claims.tsv](examples/claims.tsv)
 
 </details>
+
+<a id="logo"></a>
+
+## The name and the logo
+
+<img align="right" src="assets/brand/wom-symbol.svg" width="88" height="88" alt="A winking retriever">
+
+The name wom comes from [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md#name-and-scope).
+
+I chose a retriever because I love these dogs. I hope people and AI will come to care for one another and become as indispensable to each other as a person and their faithful dog.
+
+The retriever’s smile traces a `w`, its round nose an `o`, and its floppy ear an `m`. The `>` and `-` form a wink that looks like a command prompt.
+
+[Symbol](assets/brand/wom-symbol.svg) · [Horizontal logo](assets/brand/wom-horizontal.svg) · [Wordmark](assets/brand/wom-wordmark.svg) · [Design credits](RESEARCH.md#en-logo)
 
 ## Credits and contributions
 

@@ -6,6 +6,14 @@
 
 ## English · Research record
 
+<a id="en-logo"></a>
+
+### [The wom logo](README.md#logo) · 2027-01-02
+
+The researcher chose the retriever and the lowercase serif lettering. The animal in profile and the use of keyboard symbols draw inspiration from [Herdr](https://herdr.dev/). Both the retriever and the lettering were drawn for wom.
+
+The lead session drew the retriever, refined the lettering, wrote the five editions and prepared the images for GitHub. Separate sessions proposed the serif letterforms, checked the files against the selected artwork and reviewed the illustrations and wording. All used OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`).
+
 <a id="en-meaning"></a>
 
 ### [What to distinguish when checking an AI’s judgment](README.md) · 2027-01-01
@@ -270,6 +278,14 @@ Reviewed the underlying experiments and summaries and independently recalculated
 
 ## 한국어 · 연구 기록
 
+<a id="ko-logo"></a>
+
+### [wom 로고](README.ko.md#logo) · 2027-01-02
+
+연구자가 리트리버와 소문자 세리프체를 골랐다. 동물의 옆모습에 키보드 기호를 쓰는 발상은 [Herdr](https://herdr.dev/)에서 얻었다. 리트리버와 글자는 wom을 위해 새로 그렸다.
+
+주 담당 세션은 리트리버를 그리고 글자를 다듬었으며, 다섯 언어로 소개문을 쓰고 GitHub용 이미지를 만들었다. 세리프체 제안, 배포 파일과 원본 대조, 그림과 문안 검토는 각각 별도 세션에서 진행했다. 모든 세션에서 OpenAI Codex Desktop `gpt-6.3-astra`(`ultra`)를 사용했다.
+
 <a id="ko-meaning"></a>
 
 ### [AI의 판단을 검증할 때 구별해야 할 것](README.ko.md) · 2027-01-01
@@ -531,6 +547,14 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 <a name="ja"></a>
 
 ## 日本語 · 研究記録
+
+<a id="ja-logo"></a>
+
+### [wom のロゴ](README.ja.md#logo) · 2027-01-02
+
+研究者はレトリバーと小文字のセリフ体を選んだ。動物の横顔にキーボードの記号を取り入れる着想は [Herdr](https://herdr.dev/) から得た。レトリバーも文字も wom のために描き起こした。
+
+主担当のセッションでレトリバーを描き、字形を整え、5 言語の紹介文と GitHub 用の画像を作成した。セリフ体の字形の提案、採用した原図と配布ファイルの照合、図と文章の確認は、それぞれ別のセッションで行った。いずれも OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）を使用した。
 
 <a id="ja-meaning"></a>
 
@@ -794,6 +818,14 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 ## Español · Registro de investigación
 
+<a id="es-logo"></a>
+
+### [El logotipo de wom](README.es.md#logo) · 2027-01-02
+
+El investigador eligió el retriever y las letras minúsculas con remates. La idea de incorporar signos del teclado al perfil de un animal surgió al ver el logotipo de [Herdr](https://herdr.dev/). Tanto el perro como las letras se dibujaron expresamente para wom.
+
+En la sesión principal se dibujó el retriever, se ajustó la forma de las letras y se prepararon los textos en cinco idiomas y las imágenes para GitHub. En tres sesiones distintas se propuso el diseño de las letras con remates, se cotejaron los archivos con los originales elegidos y se revisaron las ilustraciones y los textos. En todas se utilizó OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`).
+
 <a id="es-meaning"></a>
 
 ### [Qué distinguir al evaluar una decisión de la IA](README.es.md) · 2027-01-01
@@ -1055,6 +1087,14 @@ Revisó los experimentos y resúmenes originales y recalculó por separado los r
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
+
+<a id="pt-br-logo"></a>
+
+### [A marca de wom](README.pt-BR.md#logo) · 2027-01-02
+
+O pesquisador escolheu o retriever e as letras minúsculas com serifa. A ideia de incorporar sinais do teclado ao perfil de um animal veio da marca de [Herdr](https://herdr.dev/). Tanto o cão quanto as letras foram desenhados especialmente para wom.
+
+Na sessão principal, foram feitos o desenho do retriever, os ajustes nas letras, os textos em cinco idiomas e as imagens para o GitHub. Três outras sessões cuidaram, respectivamente, da proposta de letras com serifa, da comparação dos arquivos com os originais escolhidos e da revisão das ilustrações e dos textos. Todas usaram o OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`).
 
 <a id="pt-br-meaning"></a>
 

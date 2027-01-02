@@ -82,7 +82,7 @@ Pythonによる最初の例では、Cが無回答ならBの被指名回数は2�
 
 wom という名前は [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ja.md#name-and-scope) に由来する。
 
-私の好きなレトリバーを wom のシンボルに選んだ。人と愛犬が寄り添って暮らすように、人と AI も互いを大切にし、互いにとってかけがえのない存在になってほしい。
+レトリバーを wom のシンボルに選んだ。人と愛犬が寄り添って暮らすように、人と AI も互いを大切にし、互いにとってかけがえのない存在になってほしい。
 
 レトリバーの笑った口元は `w`、丸い鼻は `o`、垂れた耳は `m` をかたどっている。`>` と `-` で描いたウインクは、端末のコマンドプロンプトを思わせる。
 

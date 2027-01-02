@@ -82,7 +82,7 @@ En el primer ejemplo en Python, si C no respondió, B pudo recibir dos o tres no
 
 El nombre wom proviene de [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.es.md#name-and-scope).
 
-Elegí un retriever como símbolo de wom porque me encantan estos perros. Me gustaría que una persona y la IA llegaran a quererse y a ser tan indispensables la una para la otra como lo son una persona y su perro.
+Elegí un retriever como símbolo de wom. Me gustaría que una persona y la IA llegaran a quererse y a ser tan indispensables la una para la otra como lo son una persona y su perro.
 
 La sonrisa del retriever dibuja una `w`, la nariz redonda una `o` y la oreja caída una `m`. El guiño, trazado con los signos `>` y `-`, recuerda al indicador de comandos de una terminal.
 

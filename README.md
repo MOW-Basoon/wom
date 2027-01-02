@@ -82,7 +82,7 @@ In the first Python example, B may have received two or three nominations if C d
 
 The name wom comes from [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md#name-and-scope).
 
-I chose a retriever because I love these dogs. I hope people and AI will come to care for one another and become as indispensable to each other as a person and their faithful dog.
+I chose a retriever as the symbol of wom. I hope people and AI will come to care for one another and become as indispensable to each other as a person and their faithful dog.
 
 The retriever’s smile traces a `w`, its round nose an `o`, and its floppy ear an `m`. The `>` and `-` form a wink that looks like a command prompt.
 

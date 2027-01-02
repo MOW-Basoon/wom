@@ -82,7 +82,7 @@ python -B examples/02-evidence/check.py
 
 wom은 [*Widesider of Modernity*](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ko.md#name-and-scope)에서 이름을 따왔다.
 
-내가 좋아하는 리트리버를 wom의 상징으로 삼았다. 사람과 반려견이 서로의 곁을 지키듯, 사람과 AI도 서로를 아끼고 서로에게 꼭 필요한 존재가 되기를 바란다.
+리트리버를 wom의 상징으로 삼았다. 사람과 반려견이 서로의 곁을 지키듯, 사람과 AI도 서로를 아끼고 서로에게 꼭 필요한 존재가 되기를 바란다.
 
 리트리버의 웃는 입매는 `w`, 동그란 코는 `o`, 늘어진 귀는 `m`이다. 한쪽 눈을 찡긋한 모습은 터미널의 명령 프롬프트를 떠올리게 하는 두 기호 `>`와 `-`로 그렸다.
 
